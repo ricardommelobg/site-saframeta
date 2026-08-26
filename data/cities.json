@@ -1,0 +1,10002 @@
+[
+  {
+    "name": "Vila",
+    "lat": 42.53176,
+    "lon": 1.56654
+  },
+  {
+    "name": "El Tarter",
+    "lat": 42.57952,
+    "lon": 1.65362
+  },
+  {
+    "name": "Sant Julià de Lòria",
+    "lat": 42.46372,
+    "lon": 1.49129
+  },
+  {
+    "name": "Santa Coloma",
+    "lat": 42.49454,
+    "lon": 1.49897
+  },
+  {
+    "name": "Pas de la Casa",
+    "lat": 42.54277,
+    "lon": 1.73361
+  },
+  {
+    "name": "Ordino",
+    "lat": 42.55623,
+    "lon": 1.53319
+  },
+  {
+    "name": "les Escaldes",
+    "lat": 42.50729,
+    "lon": 1.53414
+  },
+  {
+    "name": "Les Bons",
+    "lat": 42.53873,
+    "lon": 1.58649
+  },
+  {
+    "name": "la Massana",
+    "lat": 42.54499,
+    "lon": 1.51483
+  },
+  {
+    "name": "Encamp",
+    "lat": 42.53474,
+    "lon": 1.58014
+  },
+  {
+    "name": "Canillo",
+    "lat": 42.5676,
+    "lon": 1.59756
+  },
+  {
+    "name": "Arinsal",
+    "lat": 42.57205,
+    "lon": 1.48453
+  },
+  {
+    "name": "Anyós",
+    "lat": 42.53465,
+    "lon": 1.5251
+  },
+  {
+    "name": "Andorra la Vella",
+    "lat": 42.50779,
+    "lon": 1.52109
+  },
+  {
+    "name": "Aixirivall",
+    "lat": 42.46245,
+    "lon": 1.50209
+  },
+  {
+    "name": "Warīsān",
+    "lat": 25.16744,
+    "lon": 55.40708
+  },
+  {
+    "name": "Umm Suqaym",
+    "lat": 25.15491,
+    "lon": 55.21015
+  },
+  {
+    "name": "Umm Al Quwain City",
+    "lat": 25.56473,
+    "lon": 55.55517
+  },
+  {
+    "name": "Ţarīf Kalbā",
+    "lat": 25.0695,
+    "lon": 56.33115
+  },
+  {
+    "name": "Ar Rāshidīyah",
+    "lat": 25.22499,
+    "lon": 55.38947
+  },
+  {
+    "name": "Ras Al Khaimah",
+    "lat": 25.78953,
+    "lon": 55.9432
+  },
+  {
+    "name": "Muzayri‘",
+    "lat": 23.14355,
+    "lon": 53.7881
+  },
+  {
+    "name": "Murbaḩ",
+    "lat": 25.27623,
+    "lon": 56.36256
+  },
+  {
+    "name": "Maşfūţ",
+    "lat": 24.81089,
+    "lon": 56.10657
+  },
+  {
+    "name": "Zayed City",
+    "lat": 23.65416,
+    "lon": 53.70522
+  },
+  {
+    "name": "Khawr Fakkān",
+    "lat": 25.33132,
+    "lon": 56.34199
+  },
+  {
+    "name": "Kalbā",
+    "lat": 25.0513,
+    "lon": 56.35422
+  },
+  {
+    "name": "Jumayrā",
+    "lat": 25.20795,
+    "lon": 55.24969
+  },
+  {
+    "name": "Al Jazīrah al Ḩamrā’",
+    "lat": 25.7091,
+    "lon": 55.80772
+  },
+  {
+    "name": "Dubai",
+    "lat": 25.07725,
+    "lon": 55.30927
+  },
+  {
+    "name": "Dibba Al-Fujairah",
+    "lat": 25.59246,
+    "lon": 56.26176
+  },
+  {
+    "name": "Dibba Al-Hisn",
+    "lat": 25.61955,
+    "lon": 56.27291
+  },
+  {
+    "name": "Dayrah",
+    "lat": 25.27143,
+    "lon": 55.30207
+  },
+  {
+    "name": "Sharjah",
+    "lat": 25.3342,
+    "lon": 55.41221
+  },
+  {
+    "name": "Ash Sha‘m",
+    "lat": 26.0279,
+    "lon": 56.08352
+  },
+  {
+    "name": "Ar Ruways",
+    "lat": 24.11028,
+    "lon": 52.73056
+  },
+  {
+    "name": "Al Manāmah",
+    "lat": 25.3299,
+    "lon": 56.02188
+  },
+  {
+    "name": "Al Ḩamrīyah",
+    "lat": 25.47819,
+    "lon": 55.53377
+  },
+  {
+    "name": "Ḩattā",
+    "lat": 24.80073,
+    "lon": 56.12726
+  },
+  {
+    "name": "Fujairah",
+    "lat": 25.11641,
+    "lon": 56.34141
+  },
+  {
+    "name": "Al Ain City",
+    "lat": 24.19167,
+    "lon": 55.76056
+  },
+  {
+    "name": "Ajman",
+    "lat": 25.40177,
+    "lon": 55.47878
+  },
+  {
+    "name": "Adh Dhayd",
+    "lat": 25.28812,
+    "lon": 55.88157
+  },
+  {
+    "name": "Abu Dhabi",
+    "lat": 24.45118,
+    "lon": 54.39696
+  },
+  {
+    "name": "Abū Hayl",
+    "lat": 25.28413,
+    "lon": 55.33153
+  },
+  {
+    "name": "As Saţwah",
+    "lat": 25.22192,
+    "lon": 55.27459
+  },
+  {
+    "name": "Margham",
+    "lat": 24.89952,
+    "lon": 55.62545
+  },
+  {
+    "name": "Abū Mūsá",
+    "lat": 25.86698,
+    "lon": 55.02363
+  },
+  {
+    "name": "Nadd al Ḩumr",
+    "lat": 25.20131,
+    "lon": 55.38388
+  },
+  {
+    "name": "Al Lusaylī",
+    "lat": 24.93138,
+    "lon": 55.47531
+  },
+  {
+    "name": "Suwayḩān",
+    "lat": 24.46235,
+    "lon": 55.33715
+  },
+  {
+    "name": "Al Ḩamīdīyah",
+    "lat": 25.40001,
+    "lon": 55.52925
+  },
+  {
+    "name": "Al Waheda",
+    "lat": 25.29173,
+    "lon": 55.33822
+  },
+  {
+    "name": "Al Twar First",
+    "lat": 25.27148,
+    "lon": 55.36165
+  },
+  {
+    "name": "AL Twar Second",
+    "lat": 25.26309,
+    "lon": 55.38028
+  },
+  {
+    "name": "Al Qusais Second",
+    "lat": 25.27148,
+    "lon": 55.38603
+  },
+  {
+    "name": "Al Karama",
+    "lat": 25.24004,
+    "lon": 55.30106
+  },
+  {
+    "name": "Al Hudaiba",
+    "lat": 25.24151,
+    "lon": 55.27805
+  },
+  {
+    "name": "Al Wasl",
+    "lat": 25.19881,
+    "lon": 55.25565
+  },
+  {
+    "name": "Knowledge Village",
+    "lat": 25.10223,
+    "lon": 55.16433
+  },
+  {
+    "name": "The Palm Jumeirah",
+    "lat": 25.11607,
+    "lon": 55.13506
+  },
+  {
+    "name": "Za'abeel",
+    "lat": 25.22536,
+    "lon": 55.305
+  },
+  {
+    "name": "Oud Metha",
+    "lat": 25.23685,
+    "lon": 55.31419
+  },
+  {
+    "name": "Bur Dubai",
+    "lat": 25.26038,
+    "lon": 55.29891
+  },
+  {
+    "name": "Khalifah A City",
+    "lat": 24.42588,
+    "lon": 54.605
+  },
+  {
+    "name": "Shakhbout City",
+    "lat": 24.36727,
+    "lon": 54.63721
+  },
+  {
+    "name": "Mirdif",
+    "lat": 25.22443,
+    "lon": 55.41412
+  },
+  {
+    "name": "Hawr al ‘Anz",
+    "lat": 25.27744,
+    "lon": 55.33675
+  },
+  {
+    "name": "Mankhūl",
+    "lat": 25.24612,
+    "lon": 55.29222
+  },
+  {
+    "name": "Būr Sa‘īd",
+    "lat": 25.261,
+    "lon": 55.33016
+  },
+  {
+    "name": "Nāyf",
+    "lat": 25.27139,
+    "lon": 55.30323
+  },
+  {
+    "name": "Al Murar al Qadīm",
+    "lat": 25.27576,
+    "lon": 55.30738
+  },
+  {
+    "name": "Ar Riqqah",
+    "lat": 25.26797,
+    "lon": 55.31272
+  },
+  {
+    "name": "Al Warqaa",
+    "lat": 25.19272,
+    "lon": 55.42013
+  },
+  {
+    "name": "International City",
+    "lat": 25.16383,
+    "lon": 55.40987
+  },
+  {
+    "name": "Dubai Marina",
+    "lat": 25.08525,
+    "lon": 55.14646
+  },
+  {
+    "name": "Dubai Sports City",
+    "lat": 25.03878,
+    "lon": 55.21725
+  },
+  {
+    "name": "Dubai Internet City",
+    "lat": 25.09538,
+    "lon": 55.16171
+  },
+  {
+    "name": "Al Sufouh",
+    "lat": 25.12015,
+    "lon": 55.18285
+  },
+  {
+    "name": "Al Safa",
+    "lat": 25.17047,
+    "lon": 55.23336
+  },
+  {
+    "name": "Ar Rumaylah",
+    "lat": 25.40338,
+    "lon": 55.4334
+  },
+  {
+    "name": "Mushayrif",
+    "lat": 25.40977,
+    "lon": 55.47106
+  },
+  {
+    "name": "Al Jurf",
+    "lat": 25.41814,
+    "lon": 55.50791
+  },
+  {
+    "name": "Al Majaz",
+    "lat": 25.32354,
+    "lon": 55.38774
+  },
+  {
+    "name": "As Saţwah Sharq",
+    "lat": 25.23796,
+    "lon": 55.28678
+  },
+  {
+    "name": "Dubai Festival City",
+    "lat": 25.22177,
+    "lon": 55.35733
+  },
+  {
+    "name": "Dubai International Financial Centre",
+    "lat": 25.2106,
+    "lon": 55.27787
+  },
+  {
+    "name": "Downtown Dubai",
+    "lat": 25.19408,
+    "lon": 55.2781
+  },
+  {
+    "name": "Dubai Investments Park",
+    "lat": 25.00827,
+    "lon": 55.15682
+  },
+  {
+    "name": "Jebel Ali",
+    "lat": 25.00255,
+    "lon": 55.10811
+  },
+  {
+    "name": "Bani Yas City",
+    "lat": 24.30978,
+    "lon": 54.62944
+  },
+  {
+    "name": "Musaffah",
+    "lat": 24.35893,
+    "lon": 54.48267
+  },
+  {
+    "name": "Al Shamkhah City",
+    "lat": 24.39268,
+    "lon": 54.70779
+  },
+  {
+    "name": "Reef Al Fujairah City",
+    "lat": 25.14479,
+    "lon": 56.24764
+  },
+  {
+    "name": "Al Wiqan",
+    "lat": 23.75355,
+    "lon": 55.32739
+  },
+  {
+    "name": "Al Faqaa",
+    "lat": 24.71242,
+    "lon": 55.67048
+  },
+  {
+    "name": "Sha'biyyat Al Hiyar",
+    "lat": 24.58242,
+    "lon": 55.7467
+  },
+  {
+    "name": "Sha'biyyat Milе̄hah",
+    "lat": 25.13518,
+    "lon": 55.8843
+  },
+  {
+    "name": "Umm Al Sheif",
+    "lat": 25.13227,
+    "lon": 55.20567
+  },
+  {
+    "name": "Al Bada'a",
+    "lat": 25.22462,
+    "lon": 55.26888
+  },
+  {
+    "name": "Al Muteena",
+    "lat": 25.27375,
+    "lon": 55.32265
+  },
+  {
+    "name": "Al Mizhar First",
+    "lat": 25.24805,
+    "lon": 55.44128
+  },
+  {
+    "name": "Al Mizhar Second",
+    "lat": 25.24332,
+    "lon": 55.4619
+  },
+  {
+    "name": "Dubai Silicon Oasis",
+    "lat": 25.11985,
+    "lon": 55.38718
+  },
+  {
+    "name": "Dubai Motor City",
+    "lat": 25.04593,
+    "lon": 55.24102
+  },
+  {
+    "name": "DAMAC Hills",
+    "lat": 25.02924,
+    "lon": 55.25277
+  },
+  {
+    "name": "Al Furjan",
+    "lat": 25.02651,
+    "lon": 55.14565
+  },
+  {
+    "name": "Business Bay",
+    "lat": 25.18544,
+    "lon": 55.26969
+  },
+  {
+    "name": "Al Qusais 1",
+    "lat": 25.27925,
+    "lon": 55.36995
+  },
+  {
+    "name": "Al Twar 3",
+    "lat": 25.25159,
+    "lon": 55.39408
+  },
+  {
+    "name": "Al Khabaisi",
+    "lat": 25.26628,
+    "lon": 55.33379
+  },
+  {
+    "name": "Al Khawaneej 1",
+    "lat": 25.24882,
+    "lon": 55.48545
+  },
+  {
+    "name": "Halwan",
+    "lat": 25.34586,
+    "lon": 55.42165
+  },
+  {
+    "name": "Al Sajaah",
+    "lat": 25.31532,
+    "lon": 55.63211
+  },
+  {
+    "name": "Lahbab",
+    "lat": 25.03763,
+    "lon": 55.59135
+  },
+  {
+    "name": "Al Madam",
+    "lat": 24.97355,
+    "lon": 55.77781
+  },
+  {
+    "name": "Al Raafah",
+    "lat": 25.55073,
+    "lon": 55.68619
+  },
+  {
+    "name": "Mohammed Bin Zayed City",
+    "lat": 24.34794,
+    "lon": 54.55368
+  },
+  {
+    "name": "Masdar City",
+    "lat": 24.43208,
+    "lon": 54.61582
+  },
+  {
+    "name": "Zōr Kōṯ",
+    "lat": 33.54149,
+    "lon": 69.73446
+  },
+  {
+    "name": "Wulêswālī Bihsūd",
+    "lat": 34.3436,
+    "lon": 67.90567
+  },
+  {
+    "name": "Kuhsān",
+    "lat": 34.65389,
+    "lon": 61.19778
+  },
+  {
+    "name": "Lāsh",
+    "lat": 35.3782,
+    "lon": 64.77457
+  },
+  {
+    "name": "Tukzār",
+    "lat": 35.94831,
+    "lon": 66.42132
+  },
+  {
+    "name": "Bati",
+    "lat": 34.24348,
+    "lon": 70.72855
+  },
+  {
+    "name": "Mīray",
+    "lat": 33.32462,
+    "lon": 68.44068
+  },
+  {
+    "name": "Āq Kupruk",
+    "lat": 36.08352,
+    "lon": 66.84029
+  },
+  {
+    "name": "Zurmat",
+    "lat": 33.43778,
+    "lon": 69.02774
+  },
+  {
+    "name": "Zaybāk",
+    "lat": 36.52947,
+    "lon": 71.3441
+  },
+  {
+    "name": "Zīārat-e Shāh Maqşūd",
+    "lat": 31.9848,
+    "lon": 65.4736
+  },
+  {
+    "name": "Zindah Jān",
+    "lat": 34.34264,
+    "lon": 61.74675
+  },
+  {
+    "name": "Zarghūn Shahr",
+    "lat": 32.84734,
+    "lon": 68.44573
+  },
+  {
+    "name": "Zaṟah Sharan",
+    "lat": 33.14641,
+    "lon": 68.79213
+  },
+  {
+    "name": "Zaranj",
+    "lat": 30.95962,
+    "lon": 61.86037
+  },
+  {
+    "name": "Zamtō Kêlay",
+    "lat": 32.3726,
+    "lon": 66.17708
+  },
+  {
+    "name": "Yangī Qal‘ah",
+    "lat": 37.46572,
+    "lon": 69.61131
+  },
+  {
+    "name": "Bāzār-e Yakāwlang",
+    "lat": 34.73525,
+    "lon": 66.97379
+  },
+  {
+    "name": "Yaḩyá Khēl",
+    "lat": 32.93742,
+    "lon": 68.64622
+  },
+  {
+    "name": "Wāshēr",
+    "lat": 32.25122,
+    "lon": 63.85553
+  },
+  {
+    "name": "Tōrmay",
+    "lat": 33.68847,
+    "lon": 68.40205
+  },
+  {
+    "name": "Tūlak",
+    "lat": 33.97509,
+    "lon": 63.72868
+  },
+  {
+    "name": "Tītān",
+    "lat": 33.69032,
+    "lon": 63.86361
+  },
+  {
+    "name": "Tīr Pul",
+    "lat": 34.59431,
+    "lon": 61.26895
+  },
+  {
+    "name": "Taywarah",
+    "lat": 33.52118,
+    "lon": 64.42116
+  },
+  {
+    "name": "Bāzār-e Tashkān",
+    "lat": 36.88168,
+    "lon": 70.27674
+  },
+  {
+    "name": "Tarinkot",
+    "lat": 32.62998,
+    "lon": 65.87806
+  },
+  {
+    "name": "Taloqan",
+    "lat": 36.73605,
+    "lon": 69.53451
+  },
+  {
+    "name": "Tagāw-Bāy",
+    "lat": 35.69941,
+    "lon": 66.06164
+  },
+  {
+    "name": "Tagāb",
+    "lat": 34.85501,
+    "lon": 69.64917
+  },
+  {
+    "name": "Markaz-e Ḩukūmat-e Sulţān-e Bakwāh",
+    "lat": 32.24139,
+    "lon": 62.94936
+  },
+  {
+    "name": "Spīn Bōldak",
+    "lat": 31.00575,
+    "lon": 66.40001
+  },
+  {
+    "name": "Spērah",
+    "lat": 33.20204,
+    "lon": 69.5152
+  },
+  {
+    "name": "Sōzmah Qal‘ah",
+    "lat": 36.09916,
+    "lon": 66.20823
+  },
+  {
+    "name": "Siyāhgird",
+    "lat": 35.00553,
+    "lon": 68.85578
+  },
+  {
+    "name": "S̲h̲ēwah",
+    "lat": 34.57169,
+    "lon": 70.58859
+  },
+  {
+    "name": "Shīnḏanḏ",
+    "lat": 33.30294,
+    "lon": 62.1474
+  },
+  {
+    "name": "Shaykh Amīr Kêlay",
+    "lat": 33.28744,
+    "lon": 69.91283
+  },
+  {
+    "name": "Qāshqāl",
+    "lat": 35.03975,
+    "lon": 69.00685
+  },
+  {
+    "name": "Shibirghān",
+    "lat": 36.66757,
+    "lon": 65.7529
+  },
+  {
+    "name": "Shwāk",
+    "lat": 33.42386,
+    "lon": 69.37684
+  },
+  {
+    "name": "Shahr-e Şafā",
+    "lat": 31.80347,
+    "lon": 66.32376
+  },
+  {
+    "name": "Shahrān",
+    "lat": 36.97984,
+    "lon": 70.73928
+  },
+  {
+    "name": "Shahrak",
+    "lat": 34.10737,
+    "lon": 64.3052
+  },
+  {
+    "name": "‘Alāqahdārī Shāh Jōy",
+    "lat": 32.52154,
+    "lon": 67.41315
+  },
+  {
+    "name": "Wulêswālī Sayyid Karam",
+    "lat": 33.69056,
+    "lon": 69.36881
+  },
+  {
+    "name": "Markaz-e Sayyidābād",
+    "lat": 34.00037,
+    "lon": 68.71346
+  },
+  {
+    "name": "Şayād",
+    "lat": 36.13529,
+    "lon": 65.8297
+  },
+  {
+    "name": "Sidqābād",
+    "lat": 35.02298,
+    "lon": 69.35112
+  },
+  {
+    "name": "Sāyagaz",
+    "lat": 32.56521,
+    "lon": 67.03324
+  },
+  {
+    "name": "Sar-e Tayghān",
+    "lat": 33.50998,
+    "lon": 65.67632
+  },
+  {
+    "name": "Sarōbī",
+    "lat": 34.58962,
+    "lon": 69.76005
+  },
+  {
+    "name": "Sar Kāṉī",
+    "lat": 34.79023,
+    "lon": 71.10962
+  },
+  {
+    "name": "Sarfirāz Kalā",
+    "lat": 32.98333,
+    "lon": 67.96517
+  },
+  {
+    "name": "Sar-e Pul",
+    "lat": 36.21544,
+    "lon": 65.93249
+  },
+  {
+    "name": "Sar Chakān",
+    "lat": 35.70177,
+    "lon": 65.23055
+  },
+  {
+    "name": "Sangīn",
+    "lat": 32.07275,
+    "lon": 64.8359
+  },
+  {
+    "name": "Sang-e Māshah",
+    "lat": 33.1396,
+    "lon": 67.44046
+  },
+  {
+    "name": "Sang-e Chārak",
+    "lat": 35.84972,
+    "lon": 66.43694
+  },
+  {
+    "name": "Sang Atesh",
+    "lat": 35.248,
+    "lon": 63.0044
+  },
+  {
+    "name": "Sangar Sarāy",
+    "lat": 34.40744,
+    "lon": 70.63937
+  },
+  {
+    "name": "Aībak",
+    "lat": 36.26468,
+    "lon": 68.01551
+  },
+  {
+    "name": "Rū-ye Sang",
+    "lat": 35.31999,
+    "lon": 67.63387
+  },
+  {
+    "name": "Rūdbār",
+    "lat": 30.15,
+    "lon": 62.6
+  },
+  {
+    "name": "Rustāq",
+    "lat": 37.12604,
+    "lon": 69.83045
+  },
+  {
+    "name": "Rabāţ-e Sangī-ye Pā’īn",
+    "lat": 34.79951,
+    "lon": 62.13917
+  },
+  {
+    "name": "Rāmak",
+    "lat": 33.52234,
+    "lon": 68.6264
+  },
+  {
+    "name": "Qurghān",
+    "lat": 36.91939,
+    "lon": 65.0649
+  },
+  {
+    "name": "Quchanghī",
+    "lat": 34.06183,
+    "lon": 66.27801
+  },
+  {
+    "name": "Qaīşār",
+    "lat": 35.68747,
+    "lon": 64.29318
+  },
+  {
+    "name": "Qarqīn",
+    "lat": 37.41853,
+    "lon": 66.04358
+  },
+  {
+    "name": "Qarghah’ī",
+    "lat": 34.55402,
+    "lon": 70.24292
+  },
+  {
+    "name": "Qarchī Gak",
+    "lat": 37.03999,
+    "lon": 66.78891
+  },
+  {
+    "name": "Qarāwul",
+    "lat": 37.21959,
+    "lon": 68.7802
+  },
+  {
+    "name": "Qarah Bāgh",
+    "lat": 34.94023,
+    "lon": 61.77589
+  },
+  {
+    "name": "Qarah Bāgh",
+    "lat": 33.19801,
+    "lon": 68.10798
+  },
+  {
+    "name": "Qala i Naw",
+    "lat": 34.98735,
+    "lon": 63.12891
+  },
+  {
+    "name": "Qal‘ah-ye Kūf",
+    "lat": 38.04119,
+    "lon": 70.47298
+  },
+  {
+    "name": "Qal‘ah-ye Kuhnah",
+    "lat": 32.61591,
+    "lon": 63.66681
+  },
+  {
+    "name": "Qal‘ah-ye Shahr",
+    "lat": 35.54729,
+    "lon": 65.5676
+  },
+  {
+    "name": "Qalāt",
+    "lat": 32.10575,
+    "lon": 66.90833
+  },
+  {
+    "name": "Qal‘ah-ye Shāhī",
+    "lat": 34.64921,
+    "lon": 70.5914
+  },
+  {
+    "name": "Qādis",
+    "lat": 34.8085,
+    "lon": 63.43003
+  },
+  {
+    "name": "Pārūn",
+    "lat": 35.42064,
+    "lon": 70.92261
+  },
+  {
+    "name": "Pul-e Khumrī",
+    "lat": 35.94458,
+    "lon": 68.71512
+  },
+  {
+    "name": "Pul-e ‘Alam",
+    "lat": 33.99529,
+    "lon": 69.02274
+  },
+  {
+    "name": "Pasnay",
+    "lat": 35.76664,
+    "lon": 65.76486
+  },
+  {
+    "name": "Pāshmūl",
+    "lat": 31.5572,
+    "lon": 65.4343
+  },
+  {
+    "name": "Pasāband",
+    "lat": 33.68956,
+    "lon": 64.8531
+  },
+  {
+    "name": "Panjāb",
+    "lat": 34.38795,
+    "lon": 67.02327
+  },
+  {
+    "name": "Paghmān",
+    "lat": 34.58787,
+    "lon": 68.95091
+  },
+  {
+    "name": "Ōmnah",
+    "lat": 32.90029,
+    "lon": 68.79627
+  },
+  {
+    "name": "Ōbêh",
+    "lat": 34.36972,
+    "lon": 63.17639
+  },
+  {
+    "name": "Uruzgān",
+    "lat": 32.92775,
+    "lon": 66.63253
+  },
+  {
+    "name": "Urgun",
+    "lat": 32.9515,
+    "lon": 69.1828
+  },
+  {
+    "name": "Nūsay",
+    "lat": 38.4435,
+    "lon": 70.80413
+  },
+  {
+    "name": "Nūrgal",
+    "lat": 34.61341,
+    "lon": 70.76498
+  },
+  {
+    "name": "Now Zād",
+    "lat": 32.40315,
+    "lon": 64.46959
+  },
+  {
+    "name": "Nīlī",
+    "lat": 33.72178,
+    "lon": 66.13023
+  },
+  {
+    "name": "Nayak",
+    "lat": 34.73414,
+    "lon": 66.95292
+  },
+  {
+    "name": "Nāyak",
+    "lat": 32.5723,
+    "lon": 66.77403
+  },
+  {
+    "name": "Now Dahānak",
+    "lat": 35.62398,
+    "lon": 70.00511
+  },
+  {
+    "name": "Ōkak",
+    "lat": 33.89793,
+    "lon": 67.95652
+  },
+  {
+    "name": "Nāṟay",
+    "lat": 35.21995,
+    "lon": 71.52284
+  },
+  {
+    "name": "Narang",
+    "lat": 34.76009,
+    "lon": 71.04738
+  },
+  {
+    "name": "Nīkêh",
+    "lat": 33.18934,
+    "lon": 69.27179
+  },
+  {
+    "name": "Nahrīn",
+    "lat": 36.0649,
+    "lon": 69.13343
+  },
+  {
+    "name": "Ḩukūmat-e Nād ‘Alī",
+    "lat": 31.64286,
+    "lon": 64.23982
+  },
+  {
+    "name": "Mūsá Qal‘ah",
+    "lat": 32.44565,
+    "lon": 64.74486
+  },
+  {
+    "name": "Bala Murghab",
+    "lat": 35.58408,
+    "lon": 63.32886
+  },
+  {
+    "name": "Muqêr",
+    "lat": 32.82009,
+    "lon": 67.76934
+  },
+  {
+    "name": "Muḩammad Āghah Wuluswālī",
+    "lat": 34.21422,
+    "lon": 69.10026
+  },
+  {
+    "name": "Mīzān ‘Alāqahdārī",
+    "lat": 32.17635,
+    "lon": 66.51271
+  },
+  {
+    "name": "Mīr Bachah Kōṯ",
+    "lat": 34.74999,
+    "lon": 69.11899
+  },
+  {
+    "name": "Mīrān",
+    "lat": 34.22037,
+    "lon": 68.31259
+  },
+  {
+    "name": "Mīrābād",
+    "lat": 30.43624,
+    "lon": 61.8383
+  },
+  {
+    "name": "Maymana",
+    "lat": 35.92139,
+    "lon": 64.78361
+  },
+  {
+    "name": "Maīdān Khūlah",
+    "lat": 33.64916,
+    "lon": 69.7812
+  },
+  {
+    "name": "Mingajik",
+    "lat": 37.0279,
+    "lon": 66.12817
+  },
+  {
+    "name": "Mehtar Lām",
+    "lat": 34.67139,
+    "lon": 70.20944
+  },
+  {
+    "name": "Mazār-e Sharīf",
+    "lat": 36.70904,
+    "lon": 67.11087
+  },
+  {
+    "name": "Māymay",
+    "lat": 38.40856,
+    "lon": 71.03839
+  },
+  {
+    "name": "Mutā Khān",
+    "lat": 33.24001,
+    "lon": 68.8663
+  },
+  {
+    "name": "Mashhad",
+    "lat": 36.81665,
+    "lon": 70.10211
+  },
+  {
+    "name": "Mardīān",
+    "lat": 36.99252,
+    "lon": 66.29654
+  },
+  {
+    "name": "Mandōl",
+    "lat": 35.28403,
+    "lon": 70.17017
+  },
+  {
+    "name": "Māmā Khēl",
+    "lat": 34.24494,
+    "lon": 69.9968
+  },
+  {
+    "name": "Lashkar Gāh",
+    "lat": 31.59382,
+    "lon": 64.37161
+  },
+  {
+    "name": "Lāsh-e Juwayn",
+    "lat": 31.71382,
+    "lon": 61.62272
+  },
+  {
+    "name": "Larkird",
+    "lat": 35.48936,
+    "lon": 66.66409
+  },
+  {
+    "name": "La‘l",
+    "lat": 34.50141,
+    "lon": 66.27997
+  },
+  {
+    "name": "Kushk",
+    "lat": 33.29565,
+    "lon": 61.95221
+  },
+  {
+    "name": "Rāẕay Balochi",
+    "lat": 31.46404,
+    "lon": 62.69955
+  },
+  {
+    "name": "Kōṯowāl",
+    "lat": 34.10319,
+    "lon": 70.46073
+  },
+  {
+    "name": "Kushk-e Kuhnah",
+    "lat": 34.8711,
+    "lon": 62.54762
+  },
+  {
+    "name": "Kuran wa Munjan",
+    "lat": 36.02866,
+    "lon": 70.77258
+  },
+  {
+    "name": "Kunduz",
+    "lat": 36.72895,
+    "lon": 68.857
+  },
+  {
+    "name": "Khōshī",
+    "lat": 33.99916,
+    "lon": 69.21582
+  },
+  {
+    "name": "Khōshāmand",
+    "lat": 32.68567,
+    "lon": 68.23801
+  },
+  {
+    "name": "Khwājah Ghār",
+    "lat": 37.06588,
+    "lon": 69.42126
+  },
+  {
+    "name": "Khwājah Dū Kōh",
+    "lat": 36.82881,
+    "lon": 65.62432
+  },
+  {
+    "name": "Deh Khwāhān",
+    "lat": 37.88965,
+    "lon": 70.21875
+  },
+  {
+    "name": "Khulbisāt",
+    "lat": 33.4948,
+    "lon": 70.00605
+  },
+  {
+    "name": "Khūgyāṉī",
+    "lat": 31.56267,
+    "lon": 66.5814
+  },
+  {
+    "name": "Khōst",
+    "lat": 33.33951,
+    "lon": 69.92041
+  },
+  {
+    "name": "Khulm",
+    "lat": 36.69736,
+    "lon": 67.69826
+  },
+  {
+    "name": "Khudāydād Khēl",
+    "lat": 35.17835,
+    "lon": 67.68758
+  },
+  {
+    "name": "Khinjān",
+    "lat": 35.58908,
+    "lon": 68.90093
+  },
+  {
+    "name": "Khinj",
+    "lat": 35.42898,
+    "lon": 69.73482
+  },
+  {
+    "name": "Khāsh",
+    "lat": 31.52919,
+    "lon": 62.79055
+  },
+  {
+    "name": "Khān Neshīn",
+    "lat": 30.5488,
+    "lon": 63.7888
+  },
+  {
+    "name": "Khānaqāh",
+    "lat": 36.62587,
+    "lon": 69.53695
+  },
+  {
+    "name": "Chahār Bāgh",
+    "lat": 37.00108,
+    "lon": 65.22392
+  },
+  {
+    "name": "Khandūd",
+    "lat": 36.95127,
+    "lon": 72.318
+  },
+  {
+    "name": "Khānaqāh",
+    "lat": 36.86279,
+    "lon": 66.16656
+  },
+  {
+    "name": "Khanabad",
+    "lat": 36.68304,
+    "lon": 69.11279
+  },
+  {
+    "name": "Khamyāb",
+    "lat": 37.5275,
+    "lon": 65.75833
+  },
+  {
+    "name": "Khākirān",
+    "lat": 32.8385,
+    "lon": 67.07377
+  },
+  {
+    "name": "Kaz̲h̲ah",
+    "lat": 34.24088,
+    "lon": 70.18274
+  },
+  {
+    "name": "Kishk-e Nakhūd",
+    "lat": 31.62519,
+    "lon": 65.05511
+  },
+  {
+    "name": "Karukh",
+    "lat": 34.48108,
+    "lon": 62.5863
+  },
+  {
+    "name": "Kanḏay",
+    "lat": 34.9536,
+    "lon": 70.77897
+  },
+  {
+    "name": "Kandahār",
+    "lat": 31.61332,
+    "lon": 65.71013
+  },
+  {
+    "name": "Kalān Deh",
+    "lat": 33.83676,
+    "lon": 68.40233
+  },
+  {
+    "name": "Kalakān",
+    "lat": 34.78371,
+    "lon": 69.15001
+  },
+  {
+    "name": "Kalafgān",
+    "lat": 36.77226,
+    "lon": 69.94489
+  },
+  {
+    "name": "Kajrān",
+    "lat": 33.20357,
+    "lon": 65.47311
+  },
+  {
+    "name": "Kā’ī",
+    "lat": 34.12819,
+    "lon": 70.71828
+  },
+  {
+    "name": "Kabul",
+    "lat": 34.52813,
+    "lon": 69.17233
+  },
+  {
+    "name": "Jurm",
+    "lat": 36.86477,
+    "lon": 70.83421
+  },
+  {
+    "name": "Jawand",
+    "lat": 35.06361,
+    "lon": 64.14917
+  },
+  {
+    "name": "Jānī Khēl",
+    "lat": 32.76315,
+    "lon": 68.39722
+  },
+  {
+    "name": "Jalrēz",
+    "lat": 34.4708,
+    "lon": 68.65438
+  },
+  {
+    "name": "Jalālābād",
+    "lat": 34.42647,
+    "lon": 70.45153
+  },
+  {
+    "name": "Jabal os Saraj",
+    "lat": 35.11833,
+    "lon": 69.23778
+  },
+  {
+    "name": "Ḩukūmat-e Shīnkaī",
+    "lat": 31.98303,
+    "lon": 67.33558
+  },
+  {
+    "name": "Herāt",
+    "lat": 34.34817,
+    "lon": 62.19967
+  },
+  {
+    "name": "Ḩājī Khēl",
+    "lat": 35.10922,
+    "lon": 69.43341
+  },
+  {
+    "name": "Ḩāfiz̧ Moghul",
+    "lat": 37.05643,
+    "lon": 70.40061
+  },
+  {
+    "name": "Ḩāfiz̧ān",
+    "lat": 34.28665,
+    "lon": 70.37247
+  },
+  {
+    "name": "Guz̄arah",
+    "lat": 34.21223,
+    "lon": 62.21235
+  },
+  {
+    "name": "Gōshtah",
+    "lat": 34.35822,
+    "lon": 70.76264
+  },
+  {
+    "name": "Gōmal Kêlay",
+    "lat": 32.50989,
+    "lon": 68.85598
+  },
+  {
+    "name": "‘Alāqahdārī Gēlān",
+    "lat": 32.72692,
+    "lon": 67.63696
+  },
+  {
+    "name": "Ghōriyān",
+    "lat": 34.3448,
+    "lon": 61.49321
+  },
+  {
+    "name": "Ghormach",
+    "lat": 35.73062,
+    "lon": 63.78264
+  },
+  {
+    "name": "Ghurayd Gharamē",
+    "lat": 36.5222,
+    "lon": 70.79063
+  },
+  {
+    "name": "Ghazni",
+    "lat": 33.55391,
+    "lon": 68.42096
+  },
+  {
+    "name": "Gereshk",
+    "lat": 31.82089,
+    "lon": 64.57005
+  },
+  {
+    "name": "Gardez",
+    "lat": 33.59744,
+    "lon": 69.22592
+  },
+  {
+    "name": "Fayzabad",
+    "lat": 37.11664,
+    "lon": 70.58002
+  },
+  {
+    "name": "Faīẕābād",
+    "lat": 36.82091,
+    "lon": 66.45921
+  },
+  {
+    "name": "Fayẕābād",
+    "lat": 36.29111,
+    "lon": 64.86222
+  },
+  {
+    "name": "Qal‘ah-ye Fārsī",
+    "lat": 33.78529,
+    "lon": 63.24735
+  },
+  {
+    "name": "Farkhār",
+    "lat": 36.57288,
+    "lon": 69.85783
+  },
+  {
+    "name": "Farah",
+    "lat": 32.37451,
+    "lon": 62.11638
+  },
+  {
+    "name": "Istālif",
+    "lat": 34.83268,
+    "lon": 69.07756
+  },
+  {
+    "name": "Eslam Qaleh",
+    "lat": 34.66667,
+    "lon": 61.06667
+  },
+  {
+    "name": "Islām Chumgar",
+    "lat": 37.3011,
+    "lon": 66.46181
+  },
+  {
+    "name": "Injīl",
+    "lat": 34.30157,
+    "lon": 62.2465
+  },
+  {
+    "name": "Imām Şāḩib",
+    "lat": 37.18897,
+    "lon": 68.93644
+  },
+  {
+    "name": "Dōshī",
+    "lat": 35.60918,
+    "lon": 68.68473
+  },
+  {
+    "name": "Dowlatyār",
+    "lat": 34.55132,
+    "lon": 65.79302
+  },
+  {
+    "name": "Dowlat Shāh",
+    "lat": 34.9504,
+    "lon": 70.07102
+  },
+  {
+    "name": "Dowlatābād",
+    "lat": 36.98821,
+    "lon": 66.82069
+  },
+  {
+    "name": "Dowlatābād",
+    "lat": 36.43259,
+    "lon": 64.92071
+  },
+  {
+    "name": "Dū Qal‘ah",
+    "lat": 32.14237,
+    "lon": 61.4469
+  },
+  {
+    "name": "Dūāb",
+    "lat": 35.56277,
+    "lon": 67.82191
+  },
+  {
+    "name": "Dê Nārkhēl Kêlay",
+    "lat": 32.43205,
+    "lon": 65.63484
+  },
+  {
+    "name": "Dehī",
+    "lat": 35.95806,
+    "lon": 67.27998
+  },
+  {
+    "name": "Deh-e Şalāḩ",
+    "lat": 35.69031,
+    "lon": 69.31511
+  },
+  {
+    "name": "Deh-e Now",
+    "lat": 34.74767,
+    "lon": 69.04784
+  },
+  {
+    "name": "Dehdādī",
+    "lat": 36.66319,
+    "lon": 66.99339
+  },
+  {
+    "name": "Dwah Manḏay",
+    "lat": 33.28159,
+    "lon": 69.58531
+  },
+  {
+    "name": "Dasht-e Qal‘ah",
+    "lat": 37.1539,
+    "lon": 69.4435
+  },
+  {
+    "name": "Dasht-e Qal‘ah",
+    "lat": 33.02978,
+    "lon": 63.8395
+  },
+  {
+    "name": "Dasht-e Archī",
+    "lat": 37.13333,
+    "lon": 69.16667
+  },
+  {
+    "name": "Darzāb",
+    "lat": 35.97744,
+    "lon": 65.37828
+  },
+  {
+    "name": "Markaz-e Ḩukūmat-e Darwēshān",
+    "lat": 31.13231,
+    "lon": 64.1934
+  },
+  {
+    "name": "Darqad",
+    "lat": 37.38414,
+    "lon": 69.45294
+  },
+  {
+    "name": "Darāyim",
+    "lat": 36.86667,
+    "lon": 70.38333
+  },
+  {
+    "name": "Dāngām",
+    "lat": 34.99249,
+    "lon": 71.41935
+  },
+  {
+    "name": "Ḏanḏar",
+    "lat": 34.79095,
+    "lon": 69.47504
+  },
+  {
+    "name": "Ḩukūmatī Dahanah-ye Ghōrī",
+    "lat": 35.90617,
+    "lon": 68.48869
+  },
+  {
+    "name": "Tsowkêy",
+    "lat": 34.69246,
+    "lon": 70.92688
+  },
+  {
+    "name": "Chīras",
+    "lat": 35.41674,
+    "lon": 65.98234
+  },
+  {
+    "name": "Chīchkah",
+    "lat": 37.07045,
+    "lon": 69.29842
+  },
+  {
+    "name": "Chisht-e Sharīf",
+    "lat": 34.34731,
+    "lon": 63.73966
+  },
+  {
+    "name": "Chinār",
+    "lat": 32.01583,
+    "lon": 65.10721
+  },
+  {
+    "name": "Chimtāl",
+    "lat": 36.67818,
+    "lon": 66.80325
+  },
+  {
+    "name": "Charkh",
+    "lat": 33.79712,
+    "lon": 68.93749
+  },
+  {
+    "name": "Charikar",
+    "lat": 35.01361,
+    "lon": 69.17139
+  },
+  {
+    "name": "Dowr-e Rabāţ",
+    "lat": 36.69132,
+    "lon": 68.79093
+  },
+  {
+    "name": "Tsapêraī",
+    "lat": 33.83003,
+    "lon": 69.9192
+  },
+  {
+    "name": "Tsamkanī",
+    "lat": 33.80298,
+    "lon": 69.81671
+  },
+  {
+    "name": "Chakaray",
+    "lat": 34.34099,
+    "lon": 69.4377
+  },
+  {
+    "name": "Chākarān",
+    "lat": 36.91112,
+    "lon": 71.0688
+  },
+  {
+    "name": "Chahār Qal‘ah",
+    "lat": 33.55267,
+    "lon": 68.29828
+  },
+  {
+    "name": "Chahār Burj",
+    "lat": 34.24475,
+    "lon": 62.19165
+  },
+  {
+    "name": "Chāh Āb",
+    "lat": 37.39773,
+    "lon": 69.81464
+  },
+  {
+    "name": "Fayrōz Kōh",
+    "lat": 34.51952,
+    "lon": 65.25093
+  },
+  {
+    "name": "Bulōlah",
+    "lat": 34.87706,
+    "lon": 68.0879
+  },
+  {
+    "name": "Bal Chirāgh",
+    "lat": 35.84026,
+    "lon": 65.2309
+  },
+  {
+    "name": "Bāzār-e Tālah",
+    "lat": 35.39205,
+    "lon": 68.22317
+  },
+  {
+    "name": "Muhmand Dara",
+    "lat": 34.24749,
+    "lon": 70.87218
+  },
+  {
+    "name": "Būrkah",
+    "lat": 36.22242,
+    "lon": 69.15037
+  },
+  {
+    "name": "Barg-e Matāl",
+    "lat": 35.67283,
+    "lon": 71.34339
+  },
+  {
+    "name": "Barakī",
+    "lat": 33.93949,
+    "lon": 68.92201
+  },
+  {
+    "name": "Baraki Barak",
+    "lat": 33.96744,
+    "lon": 68.9492
+  },
+  {
+    "name": "Banū",
+    "lat": 35.63348,
+    "lon": 69.26019
+  },
+  {
+    "name": "Bāmyān",
+    "lat": 34.82156,
+    "lon": 67.82734
+  },
+  {
+    "name": "Balkh",
+    "lat": 36.75635,
+    "lon": 66.8972
+  },
+  {
+    "name": "Bahārak",
+    "lat": 37.00254,
+    "lon": 70.90664
+  },
+  {
+    "name": "Bagrāmī",
+    "lat": 34.49376,
+    "lon": 69.27427
+  },
+  {
+    "name": "Baghlān",
+    "lat": 36.13068,
+    "lon": 68.70829
+  },
+  {
+    "name": "Ḩukūmatī Azrah",
+    "lat": 34.17355,
+    "lon": 69.64573
+  },
+  {
+    "name": "Ārt Khwājah",
+    "lat": 37.08571,
+    "lon": 69.47958
+  },
+  {
+    "name": "‘Alāqahdārī Aṯghar",
+    "lat": 31.73506,
+    "lon": 67.3574
+  },
+  {
+    "name": "Āsmār",
+    "lat": 35.03333,
+    "lon": 71.35809
+  },
+  {
+    "name": "Ashkāsham",
+    "lat": 36.68333,
+    "lon": 71.53333
+  },
+  {
+    "name": "Asadābād",
+    "lat": 34.87311,
+    "lon": 71.14697
+  },
+  {
+    "name": "Aqcha",
+    "lat": 36.905,
+    "lon": 66.18341
+  },
+  {
+    "name": "Andkhoy",
+    "lat": 36.95293,
+    "lon": 65.12376
+  },
+  {
+    "name": "’Unābah",
+    "lat": 35.23251,
+    "lon": 69.37719
+  },
+  {
+    "name": "Anār Darah",
+    "lat": 32.7587,
+    "lon": 61.65397
+  },
+  {
+    "name": "Amānzī",
+    "lat": 30.21144,
+    "lon": 66.04765
+  },
+  {
+    "name": "‘Alāqahdārī-ye Almār",
+    "lat": 35.84616,
+    "lon": 64.53074
+  },
+  {
+    "name": "‘Alī Shēr ‘Alāqahdārī",
+    "lat": 33.4362,
+    "lon": 70.06711
+  },
+  {
+    "name": "Wuluswālī ‘Alīngār",
+    "lat": 34.83529,
+    "lon": 70.3593
+  },
+  {
+    "name": "‘Alī Khēl",
+    "lat": 33.94253,
+    "lon": 69.71908
+  },
+  {
+    "name": "‘Alāqahdārī Yōsuf Khēl",
+    "lat": 33.05195,
+    "lon": 68.65
+  },
+  {
+    "name": "‘Alāqahdārī Dīshū",
+    "lat": 30.43206,
+    "lon": 63.29802
+  },
+  {
+    "name": "Alah Sāy",
+    "lat": 34.8965,
+    "lon": 69.72049
+  },
+  {
+    "name": "Pachīr wa Āgām",
+    "lat": 34.20011,
+    "lon": 70.27806
+  },
+  {
+    "name": "Āfāqī",
+    "lat": 36.66172,
+    "lon": 69.35095
+  },
+  {
+    "name": "Adraskan",
+    "lat": 33.64573,
+    "lon": 62.26959
+  },
+  {
+    "name": "Āb-e Kamarī",
+    "lat": 35.08796,
+    "lon": 63.0678
+  },
+  {
+    "name": "Khadīr",
+    "lat": 33.92232,
+    "lon": 65.93398
+  },
+  {
+    "name": "Ghulām ‘Alī",
+    "lat": 34.95076,
+    "lon": 69.2287
+  },
+  {
+    "name": "Qarah Bāgh Bāzār",
+    "lat": 34.8529,
+    "lon": 69.17062
+  },
+  {
+    "name": "Zargarān",
+    "lat": 34.78764,
+    "lon": 69.05878
+  },
+  {
+    "name": "Surkh Bilandī",
+    "lat": 34.68474,
+    "lon": 69.02863
+  },
+  {
+    "name": "Pul-e Sangī",
+    "lat": 34.59972,
+    "lon": 69.25993
+  },
+  {
+    "name": "Langar",
+    "lat": 35.99474,
+    "lon": 68.05081
+  },
+  {
+    "name": "Bāgh-e Maīdān",
+    "lat": 35.22156,
+    "lon": 69.21397
+  },
+  {
+    "name": "Ibrāhīm Khān",
+    "lat": 35.05352,
+    "lon": 69.25654
+  },
+  {
+    "name": "Qaranghū Tōghaī",
+    "lat": 37.21528,
+    "lon": 67.63972
+  },
+  {
+    "name": "Bāzārak",
+    "lat": 35.31292,
+    "lon": 69.51519
+  },
+  {
+    "name": "Shērwānī-ye Bālā",
+    "lat": 35.01468,
+    "lon": 69.59934
+  },
+  {
+    "name": "Kirāmān",
+    "lat": 35.2973,
+    "lon": 69.68125
+  },
+  {
+    "name": "‘Alāqahdārī Saṟōbī",
+    "lat": 32.79331,
+    "lon": 69.0866
+  },
+  {
+    "name": "Zīṟūk ‘Alāqahdārī",
+    "lat": 33.15806,
+    "lon": 69.31278
+  },
+  {
+    "name": "Kushkak",
+    "lat": 32.28991,
+    "lon": 61.52194
+  },
+  {
+    "name": "Khayr Kōṯ",
+    "lat": 32.85355,
+    "lon": 68.44971
+  },
+  {
+    "name": "Chowṉêy",
+    "lat": 33.38278,
+    "lon": 66.27233
+  },
+  {
+    "name": "Wuṯahpūr",
+    "lat": 34.91914,
+    "lon": 71.09863
+  },
+  {
+    "name": "Karbōṟī",
+    "lat": 34.96597,
+    "lon": 71.2746
+  },
+  {
+    "name": "Sulţānpūr-e ‘Ulyā",
+    "lat": 34.41204,
+    "lon": 70.29634
+  },
+  {
+    "name": "Bābā Şāḩib",
+    "lat": 31.66144,
+    "lon": 65.66098
+  },
+  {
+    "name": "Chandal Bā’ī",
+    "lat": 34.58469,
+    "lon": 68.95524
+  },
+  {
+    "name": "Dahan-e Jarf",
+    "lat": 34.92891,
+    "lon": 68.46273
+  },
+  {
+    "name": "Maydanshakhr",
+    "lat": 34.39561,
+    "lon": 68.86618
+  },
+  {
+    "name": "Dū Laīnah",
+    "lat": 34.15599,
+    "lon": 64.78566
+  },
+  {
+    "name": "Qaram Qōl",
+    "lat": 36.83006,
+    "lon": 65.04299
+  },
+  {
+    "name": "Pul-e Ḩişār",
+    "lat": 35.61794,
+    "lon": 69.47134
+  },
+  {
+    "name": "Lab-Sar",
+    "lat": 36.02634,
+    "lon": 66.83799
+  },
+  {
+    "name": "Ţāqchah Khānah",
+    "lat": 36.61922,
+    "lon": 69.62805
+  },
+  {
+    "name": "March",
+    "lat": 37.52845,
+    "lon": 70.4482
+  },
+  {
+    "name": "Zīrakī",
+    "lat": 37.59233,
+    "lon": 70.55814
+  },
+  {
+    "name": "‘Alīābād",
+    "lat": 36.52115,
+    "lon": 68.89985
+  },
+  {
+    "name": "Pas Pul",
+    "lat": 37.47355,
+    "lon": 70.61617
+  },
+  {
+    "name": "Qal‘ah-ye Na‘īm",
+    "lat": 34.39951,
+    "lon": 69.16705
+  },
+  {
+    "name": "Markaz-e Woluswalī-ye Āchīn",
+    "lat": 34.12583,
+    "lon": 70.70778
+  },
+  {
+    "name": "Māṉōgay",
+    "lat": 34.99015,
+    "lon": 70.91302
+  },
+  {
+    "name": "Stêr Giyān",
+    "lat": 32.97704,
+    "lon": 69.37308
+  },
+  {
+    "name": "Sharan",
+    "lat": 33.17568,
+    "lon": 68.73045
+  },
+  {
+    "name": "Salām Khēl",
+    "lat": 33.67067,
+    "lon": 69.32983
+  },
+  {
+    "name": "Mazad",
+    "lat": 31.54576,
+    "lon": 62.73484
+  },
+  {
+    "name": "Willikies",
+    "lat": 17.08684,
+    "lon": -61.7093
+  },
+  {
+    "name": "Swetes",
+    "lat": 17.05037,
+    "lon": -61.80091
+  },
+  {
+    "name": "Saint John’s",
+    "lat": 17.12096,
+    "lon": -61.84329
+  },
+  {
+    "name": "Potters Village",
+    "lat": 17.11337,
+    "lon": -61.81962
+  },
+  {
+    "name": "Piggotts",
+    "lat": 17.11667,
+    "lon": -61.8
+  },
+  {
+    "name": "Parham",
+    "lat": 17.09682,
+    "lon": -61.77046
+  },
+  {
+    "name": "New Winthorpes",
+    "lat": 17.14575,
+    "lon": -61.81344
+  },
+  {
+    "name": "Liberta",
+    "lat": 17.04141,
+    "lon": -61.79052
+  },
+  {
+    "name": "Falmouth",
+    "lat": 17.02741,
+    "lon": -61.78136
+  },
+  {
+    "name": "Codrington",
+    "lat": 17.6394,
+    "lon": -61.82437
+  },
+  {
+    "name": "Bolands",
+    "lat": 17.06565,
+    "lon": -61.87466
+  },
+  {
+    "name": "All Saints",
+    "lat": 17.06671,
+    "lon": -61.79303
+  },
+  {
+    "name": "Sugar Factory",
+    "lat": 17.08837,
+    "lon": -61.81752
+  },
+  {
+    "name": "Jacks Hill",
+    "lat": 17.10929,
+    "lon": -61.86328
+  },
+  {
+    "name": "St. Paul Parish",
+    "lat": 17.0234,
+    "lon": -61.76928
+  },
+  {
+    "name": "Barbuda Parish",
+    "lat": 17.62403,
+    "lon": -61.77651
+  },
+  {
+    "name": "St. George Parish",
+    "lat": 17.11692,
+    "lon": -61.79561
+  },
+  {
+    "name": "St. Peter Parish",
+    "lat": 17.08487,
+    "lon": -61.71223
+  },
+  {
+    "name": "St. Mary Parish",
+    "lat": 17.07223,
+    "lon": -61.87441
+  },
+  {
+    "name": "St. Philip Parish",
+    "lat": 17.05426,
+    "lon": -61.72716
+  },
+  {
+    "name": "West End Village",
+    "lat": 18.17191,
+    "lon": -63.14941
+  },
+  {
+    "name": "The Valley",
+    "lat": 18.21704,
+    "lon": -63.05783
+  },
+  {
+    "name": "The Quarter",
+    "lat": 18.20799,
+    "lon": -63.04178
+  },
+  {
+    "name": "Farrington",
+    "lat": 18.215,
+    "lon": -63.02238
+  },
+  {
+    "name": "Stoney Ground",
+    "lat": 18.22026,
+    "lon": -63.04607
+  },
+  {
+    "name": "South Hill Village",
+    "lat": 18.19201,
+    "lon": -63.08779
+  },
+  {
+    "name": "Sandy Ground Village",
+    "lat": 18.20118,
+    "lon": -63.08998
+  },
+  {
+    "name": "North Side",
+    "lat": 18.22919,
+    "lon": -63.04401
+  },
+  {
+    "name": "North Hill Village",
+    "lat": 18.20542,
+    "lon": -63.07847
+  },
+  {
+    "name": "Island Harbour",
+    "lat": 18.25601,
+    "lon": -63.0102
+  },
+  {
+    "name": "George Hill",
+    "lat": 18.19939,
+    "lon": -63.0665
+  },
+  {
+    "name": "East End Village",
+    "lat": 18.23333,
+    "lon": -63
+  },
+  {
+    "name": "Blowing Point Village",
+    "lat": 18.17648,
+    "lon": -63.09375
+  },
+  {
+    "name": "Sandy Hill",
+    "lat": 18.22104,
+    "lon": -63.01329
+  },
+  {
+    "name": "Xarrë",
+    "lat": 39.72833,
+    "lon": 20.05444
+  },
+  {
+    "name": "Sarandë",
+    "lat": 39.87534,
+    "lon": 20.00477
+  },
+  {
+    "name": "Mesopotam",
+    "lat": 39.91028,
+    "lon": 20.09222
+  },
+  {
+    "name": "Markat",
+    "lat": 39.73278,
+    "lon": 20.19528
+  },
+  {
+    "name": "Livadhja",
+    "lat": 39.78917,
+    "lon": 20.12194
+  },
+  {
+    "name": "Konispol",
+    "lat": 39.65889,
+    "lon": 20.18139
+  },
+  {
+    "name": "Kakavijë",
+    "lat": 39.90778,
+    "lon": 20.35833
+  },
+  {
+    "name": "Finiq",
+    "lat": 39.90639,
+    "lon": 20.05833
+  },
+  {
+    "name": "Dhivër",
+    "lat": 39.83611,
+    "lon": 20.16861
+  },
+  {
+    "name": "Delvinë",
+    "lat": 39.95111,
+    "lon": 20.09778
+  },
+  {
+    "name": "Aliko",
+    "lat": 39.85861,
+    "lon": 20.07917
+  },
+  {
+    "name": "Buçimas",
+    "lat": 40.89139,
+    "lon": 20.68139
+  },
+  {
+    "name": "Zerqan",
+    "lat": 41.50222,
+    "lon": 20.36056
+  },
+  {
+    "name": "Zavalinë",
+    "lat": 40.98083,
+    "lon": 20.28083
+  },
+  {
+    "name": "Zapod",
+    "lat": 42.05056,
+    "lon": 20.5525
+  },
+  {
+    "name": "Zall-Reç",
+    "lat": 41.87611,
+    "lon": 20.32
+  },
+  {
+    "name": "Zall-Dardhë",
+    "lat": 41.80667,
+    "lon": 20.33611
+  },
+  {
+    "name": "Xibër-Murrizë",
+    "lat": 41.45472,
+    "lon": 20.02556
+  },
+  {
+    "name": "Vreshtas",
+    "lat": 40.79694,
+    "lon": 20.77694
+  },
+  {
+    "name": "Voskopojë",
+    "lat": 40.63306,
+    "lon": 20.58889
+  },
+  {
+    "name": "Voskop",
+    "lat": 40.61194,
+    "lon": 20.69028
+  },
+  {
+    "name": "Vithkuq",
+    "lat": 40.525,
+    "lon": 20.5825
+  },
+  {
+    "name": "Vithkuq",
+    "lat": 40.20472,
+    "lon": 20.25944
+  },
+  {
+    "name": "Vërtop",
+    "lat": 40.62889,
+    "lon": 20.05389
+  },
+  {
+    "name": "Vergo",
+    "lat": 40.00667,
+    "lon": 20.00889
+  },
+  {
+    "name": "Vendresha e Vogël",
+    "lat": 40.50722,
+    "lon": 20.13472
+  },
+  {
+    "name": "Velçan",
+    "lat": 40.95472,
+    "lon": 20.46222
+  },
+  {
+    "name": "Ujmisht",
+    "lat": 41.90833,
+    "lon": 20.34694
+  },
+  {
+    "name": "Udënisht",
+    "lat": 40.96333,
+    "lon": 20.63917
+  },
+  {
+    "name": "Tunjë",
+    "lat": 40.83417,
+    "lon": 20.11194
+  },
+  {
+    "name": "Tregan",
+    "lat": 41.02472,
+    "lon": 20.07833
+  },
+  {
+    "name": "Trebisht-Muçinë",
+    "lat": 41.41111,
+    "lon": 20.53556
+  },
+  {
+    "name": "Trebinjë",
+    "lat": 40.91333,
+    "lon": 20.55306
+  },
+  {
+    "name": "Topojan",
+    "lat": 40.37722,
+    "lon": 20.21333
+  },
+  {
+    "name": "Tomin",
+    "lat": 41.69083,
+    "lon": 20.42167
+  },
+  {
+    "name": "Tepelenë",
+    "lat": 40.29583,
+    "lon": 20.01917
+  },
+  {
+    "name": "Surroj",
+    "lat": 41.99222,
+    "lon": 20.34417
+  },
+  {
+    "name": "Sult",
+    "lat": 40.88472,
+    "lon": 20.09944
+  },
+  {
+    "name": "Sukë",
+    "lat": 40.37528,
+    "lon": 20.15472
+  },
+  {
+    "name": "Suç",
+    "lat": 41.57694,
+    "lon": 20.05139
+  },
+  {
+    "name": "Stravaj",
+    "lat": 41.00528,
+    "lon": 20.42306
+  },
+  {
+    "name": "Steblevë",
+    "lat": 41.33722,
+    "lon": 20.47
+  },
+  {
+    "name": "Sllovë",
+    "lat": 41.80111,
+    "lon": 20.40833
+  },
+  {
+    "name": "Skore",
+    "lat": 40.10722,
+    "lon": 20.36639
+  },
+  {
+    "name": "Skënderbegas",
+    "lat": 40.77611,
+    "lon": 20.24056
+  },
+  {
+    "name": "Shushicë",
+    "lat": 41.0975,
+    "lon": 20.14833
+  },
+  {
+    "name": "Shupenzë",
+    "lat": 41.53,
+    "lon": 20.42361
+  },
+  {
+    "name": "Shtiqën",
+    "lat": 42.04056,
+    "lon": 20.43417
+  },
+  {
+    "name": "Shishtavec",
+    "lat": 41.98,
+    "lon": 20.60583
+  },
+  {
+    "name": "Shirgjan",
+    "lat": 41.05194,
+    "lon": 20.05333
+  },
+  {
+    "name": "Shëngjin",
+    "lat": 41.92611,
+    "lon": 20.18833
+  },
+  {
+    "name": "Shënmëri",
+    "lat": 42.10417,
+    "lon": 20.23833
+  },
+  {
+    "name": "Selishtë",
+    "lat": 41.6275,
+    "lon": 20.27917
+  },
+  {
+    "name": "Saraqinishtë",
+    "lat": 40.10528,
+    "lon": 20.22944
+  },
+  {
+    "name": "Rukaj",
+    "lat": 41.68361,
+    "lon": 20.01917
+  },
+  {
+    "name": "Rajcë",
+    "lat": 41.09028,
+    "lon": 20.57639
+  },
+  {
+    "name": "Roshnik Qender",
+    "lat": 40.73278,
+    "lon": 20.03944
+  },
+  {
+    "name": "Qukës-Skënderbe",
+    "lat": 41.08389,
+    "lon": 20.43806
+  },
+  {
+    "name": "Qestorat",
+    "lat": 40.1175,
+    "lon": 20.19972
+  },
+  {
+    "name": "Qereshnik",
+    "lat": 40.76333,
+    "lon": 20.00972
+  },
+  {
+    "name": "Qafëmal",
+    "lat": 42.09333,
+    "lon": 20.09056
+  },
+  {
+    "name": "Përrenjas-Fshat",
+    "lat": 41.06667,
+    "lon": 20.53528
+  },
+  {
+    "name": "Përrenjas",
+    "lat": 41.07306,
+    "lon": 20.54889
+  },
+  {
+    "name": "Proptisht",
+    "lat": 40.98611,
+    "lon": 20.5025
+  },
+  {
+    "name": "Progër",
+    "lat": 40.69417,
+    "lon": 20.94028
+  },
+  {
+    "name": "Potom",
+    "lat": 40.48833,
+    "lon": 20.37333
+  },
+  {
+    "name": "Poroçan",
+    "lat": 40.94194,
+    "lon": 20.29861
+  },
+  {
+    "name": "Polis-Gostimë",
+    "lat": 41.13333,
+    "lon": 20.25833
+  },
+  {
+    "name": "Poliçan",
+    "lat": 40.61222,
+    "lon": 20.09806
+  },
+  {
+    "name": "Pojan",
+    "lat": 40.72583,
+    "lon": 20.8375
+  },
+  {
+    "name": "Pogradec",
+    "lat": 40.9025,
+    "lon": 20.6525
+  },
+  {
+    "name": "Pishaj",
+    "lat": 40.88111,
+    "lon": 20.18278
+  },
+  {
+    "name": "Pirg",
+    "lat": 40.785,
+    "lon": 20.70611
+  },
+  {
+    "name": "Gjinkar",
+    "lat": 40.19944,
+    "lon": 20.40611
+  },
+  {
+    "name": "Petran",
+    "lat": 40.20944,
+    "lon": 20.41833
+  },
+  {
+    "name": "Peshkopi",
+    "lat": 41.685,
+    "lon": 20.42858
+  },
+  {
+    "name": "Përmet",
+    "lat": 40.23361,
+    "lon": 20.35167
+  },
+  {
+    "name": "Ostreni i Math",
+    "lat": 41.43083,
+    "lon": 20.45556
+  },
+  {
+    "name": "Orosh",
+    "lat": 41.83333,
+    "lon": 20.08333
+  },
+  {
+    "name": "Orenjë",
+    "lat": 41.28472,
+    "lon": 20.21194
+  },
+  {
+    "name": "Odrie",
+    "lat": 40.13333,
+    "lon": 20.16667
+  },
+  {
+    "name": "Novoselë",
+    "lat": 40.76139,
+    "lon": 20.69833
+  },
+  {
+    "name": "Picar",
+    "lat": 40.16667,
+    "lon": 20.04833
+  },
+  {
+    "name": "Mollas",
+    "lat": 40.92694,
+    "lon": 20.00361
+  },
+  {
+    "name": "Mollas",
+    "lat": 40.42556,
+    "lon": 20.67444
+  },
+  {
+    "name": "Mollaj",
+    "lat": 40.56028,
+    "lon": 20.74028
+  },
+  {
+    "name": "Miras",
+    "lat": 40.50917,
+    "lon": 20.92833
+  },
+  {
+    "name": "Melan",
+    "lat": 41.65417,
+    "lon": 20.46528
+  },
+  {
+    "name": "Mborje",
+    "lat": 40.60333,
+    "lon": 20.80306
+  },
+  {
+    "name": "Martanesh",
+    "lat": 41.4,
+    "lon": 20.2
+  },
+  {
+    "name": "Maqellarë",
+    "lat": 41.58889,
+    "lon": 20.48306
+  },
+  {
+    "name": "Maliq",
+    "lat": 40.70583,
+    "lon": 20.69972
+  },
+  {
+    "name": "Macukull",
+    "lat": 41.68861,
+    "lon": 20.11028
+  },
+  {
+    "name": "Lunik",
+    "lat": 41.28917,
+    "lon": 20.32361
+  },
+  {
+    "name": "Llugaj",
+    "lat": 42.34139,
+    "lon": 20.10861
+  },
+  {
+    "name": "Lis",
+    "lat": 41.6275,
+    "lon": 20.08528
+  },
+  {
+    "name": "Liqenas",
+    "lat": 40.78667,
+    "lon": 20.90222
+  },
+  {
+    "name": "Librazhd",
+    "lat": 41.17944,
+    "lon": 20.315
+  },
+  {
+    "name": "Libonik",
+    "lat": 40.70444,
+    "lon": 20.70861
+  },
+  {
+    "name": "Libohovë",
+    "lat": 40.03111,
+    "lon": 20.26306
+  },
+  {
+    "name": "Leskovik",
+    "lat": 40.15139,
+    "lon": 20.59722
+  },
+  {
+    "name": "Leshnjë",
+    "lat": 40.53694,
+    "lon": 20.31333
+  },
+  {
+    "name": "Lenias",
+    "lat": 40.76667,
+    "lon": 20.39139
+  },
+  {
+    "name": "Lekas",
+    "lat": 40.60222,
+    "lon": 20.5125
+  },
+  {
+    "name": "Lazarat",
+    "lat": 40.04667,
+    "lon": 20.1475
+  },
+  {
+    "name": "Labinot-Mal",
+    "lat": 41.20083,
+    "lon": 20.15222
+  },
+  {
+    "name": "Labinot-Fushë",
+    "lat": 41.14056,
+    "lon": 20.14611
+  },
+  {
+    "name": "Kushovë",
+    "lat": 40.78889,
+    "lon": 20.18889
+  },
+  {
+    "name": "Kurbnesh",
+    "lat": 41.77972,
+    "lon": 20.08361
+  },
+  {
+    "name": "Kukur",
+    "lat": 40.86778,
+    "lon": 20.36361
+  },
+  {
+    "name": "Kukës",
+    "lat": 42.07694,
+    "lon": 20.42194
+  },
+  {
+    "name": "Kthella e Epërme",
+    "lat": 41.81194,
+    "lon": 20.05889
+  },
+  {
+    "name": "Krumë",
+    "lat": 42.19694,
+    "lon": 20.41333
+  },
+  {
+    "name": "Krastë",
+    "lat": 41.42278,
+    "lon": 20.205
+  },
+  {
+    "name": "Korçë",
+    "lat": 40.61861,
+    "lon": 20.78083
+  },
+  {
+    "name": "Kolsh",
+    "lat": 42.07806,
+    "lon": 20.34194
+  },
+  {
+    "name": "Kodovjat",
+    "lat": 40.80556,
+    "lon": 20.25111
+  },
+  {
+    "name": "Klos",
+    "lat": 41.50694,
+    "lon": 20.08667
+  },
+  {
+    "name": "Klos",
+    "lat": 40.94611,
+    "lon": 20.00972
+  },
+  {
+    "name": "Këlcyrë",
+    "lat": 40.31306,
+    "lon": 20.18944
+  },
+  {
+    "name": "Kastriot",
+    "lat": 41.72944,
+    "lon": 20.37722
+  },
+  {
+    "name": "Kardhiq",
+    "lat": 40.12167,
+    "lon": 20.0275
+  },
+  {
+    "name": "Kalis",
+    "lat": 41.83889,
+    "lon": 20.36667
+  },
+  {
+    "name": "Iballë",
+    "lat": 42.1875,
+    "lon": 20.0025
+  },
+  {
+    "name": "Hotolisht",
+    "lat": 41.15667,
+    "lon": 20.39722
+  },
+  {
+    "name": "Hoçisht",
+    "lat": 40.60833,
+    "lon": 20.91417
+  },
+  {
+    "name": "Gramsh",
+    "lat": 40.86972,
+    "lon": 20.18444
+  },
+  {
+    "name": "Gostimë",
+    "lat": 41.14556,
+    "lon": 20.24
+  },
+  {
+    "name": "Golaj",
+    "lat": 42.2475,
+    "lon": 20.38028
+  },
+  {
+    "name": "Gjorica e Sipërme",
+    "lat": 41.53444,
+    "lon": 20.45
+  },
+  {
+    "name": "Gjirokastër",
+    "lat": 40.07583,
+    "lon": 20.13889
+  },
+  {
+    "name": "Gjinar",
+    "lat": 41.0225,
+    "lon": 20.18889
+  },
+  {
+    "name": "Gjinaj",
+    "lat": 42.11806,
+    "lon": 20.43583
+  },
+  {
+    "name": "Gjergjan",
+    "lat": 41.04306,
+    "lon": 20.02972
+  },
+  {
+    "name": "Gjegjan",
+    "lat": 41.93778,
+    "lon": 20.01111
+  },
+  {
+    "name": "Fushë-Muhurr",
+    "lat": 41.67972,
+    "lon": 20.33139
+  },
+  {
+    "name": "Fushë-Lurë",
+    "lat": 41.80611,
+    "lon": 20.23194
+  },
+  {
+    "name": "Fushë-Çidhnë",
+    "lat": 41.76056,
+    "lon": 20.34111
+  },
+  {
+    "name": "Fushë-Bulqizë",
+    "lat": 41.52194,
+    "lon": 20.28222
+  },
+  {
+    "name": "Fushë-Arrëz",
+    "lat": 42.06222,
+    "lon": 20.01667
+  },
+  {
+    "name": "Frashër",
+    "lat": 40.36889,
+    "lon": 20.42444
+  },
+  {
+    "name": "Fierzë",
+    "lat": 42.26056,
+    "lon": 20.01694
+  },
+  {
+    "name": "Fajzë",
+    "lat": 42.16694,
+    "lon": 20.35083
+  },
+  {
+    "name": "Ersekë",
+    "lat": 40.33778,
+    "lon": 20.67889
+  },
+  {
+    "name": "Elbasan",
+    "lat": 41.11138,
+    "lon": 20.08224
+  },
+  {
+    "name": "Drenovë",
+    "lat": 40.58333,
+    "lon": 20.79222
+  },
+  {
+    "name": "Dishnicë",
+    "lat": 40.65139,
+    "lon": 20.81361
+  },
+  {
+    "name": "Derjan",
+    "lat": 41.67361,
+    "lon": 20.05833
+  },
+  {
+    "name": "Gjerbës",
+    "lat": 40.62917,
+    "lon": 20.25111
+  },
+  {
+    "name": "Çorovodë",
+    "lat": 40.50417,
+    "lon": 20.22722
+  },
+  {
+    "name": "Çlirim",
+    "lat": 40.4175,
+    "lon": 20.55028
+  },
+  {
+    "name": "Cerava",
+    "lat": 40.85139,
+    "lon": 20.725
+  },
+  {
+    "name": "Çepan",
+    "lat": 40.42056,
+    "lon": 20.26056
+  },
+  {
+    "name": "Çarshovë",
+    "lat": 40.11806,
+    "lon": 20.54083
+  },
+  {
+    "name": "Kokaj",
+    "lat": 41.87833,
+    "lon": 20.50472
+  },
+  {
+    "name": "Buz",
+    "lat": 40.445,
+    "lon": 20.00472
+  },
+  {
+    "name": "Bushtricë",
+    "lat": 41.87861,
+    "lon": 20.42194
+  },
+  {
+    "name": "Burrel",
+    "lat": 41.61028,
+    "lon": 20.00889
+  },
+  {
+    "name": "Bulqizë",
+    "lat": 41.49167,
+    "lon": 20.22194
+  },
+  {
+    "name": "Bujan",
+    "lat": 42.32639,
+    "lon": 20.07639
+  },
+  {
+    "name": "Bradashesh",
+    "lat": 41.105,
+    "lon": 20.0225
+  },
+  {
+    "name": "Blinisht",
+    "lat": 41.86139,
+    "lon": 20
+  },
+  {
+    "name": "Blerim",
+    "lat": 42.16056,
+    "lon": 20.19194
+  },
+  {
+    "name": "Bilisht",
+    "lat": 40.6275,
+    "lon": 20.99
+  },
+  {
+    "name": "Bicaj",
+    "lat": 41.99472,
+    "lon": 20.4125
+  },
+  {
+    "name": "Dardhas",
+    "lat": 40.84583,
+    "lon": 20.65722
+  },
+  {
+    "name": "Barmash",
+    "lat": 40.27778,
+    "lon": 20.61833
+  },
+  {
+    "name": "Ballaban",
+    "lat": 40.41667,
+    "lon": 20.13444
+  },
+  {
+    "name": "Arrën",
+    "lat": 41.91306,
+    "lon": 20.28833
+  },
+  {
+    "name": "Arras",
+    "lat": 41.73583,
+    "lon": 20.32417
+  },
+  {
+    "name": "Bytyç",
+    "lat": 42.31,
+    "lon": 20.20278
+  },
+  {
+    "name": "Librazhd-Qendër",
+    "lat": 41.19694,
+    "lon": 20.33556
+  },
+  {
+    "name": "Funarë",
+    "lat": 41.19639,
+    "lon": 20.05972
+  },
+  {
+    "name": "Moglicë",
+    "lat": 40.71806,
+    "lon": 20.43806
+  },
+  {
+    "name": "Bogovë",
+    "lat": 40.57111,
+    "lon": 20.15
+  },
+  {
+    "name": "Piskovë",
+    "lat": 40.27917,
+    "lon": 20.2725
+  },
+  {
+    "name": "Lukovë",
+    "lat": 39.99222,
+    "lon": 19.91389
+  },
+  {
+    "name": "Ksamil",
+    "lat": 39.76889,
+    "lon": 19.99972
+  },
+  {
+    "name": "Zharrëz",
+    "lat": 40.70917,
+    "lon": 19.64972
+  },
+  {
+    "name": "Zejmen",
+    "lat": 41.70778,
+    "lon": 19.68917
+  },
+  {
+    "name": "Zall-Herr",
+    "lat": 41.38944,
+    "lon": 19.8275
+  },
+  {
+    "name": "Zall-Bastar",
+    "lat": 41.42972,
+    "lon": 19.93028
+  },
+  {
+    "name": "Xhafzotaj",
+    "lat": 41.34444,
+    "lon": 19.5475
+  },
+  {
+    "name": "Vukatanë",
+    "lat": 42.02806,
+    "lon": 19.54778
+  },
+  {
+    "name": "Vrap",
+    "lat": 41.1475,
+    "lon": 19.7875
+  },
+  {
+    "name": "Vranisht",
+    "lat": 40.20972,
+    "lon": 19.69083
+  },
+  {
+    "name": "Vorë",
+    "lat": 41.39083,
+    "lon": 19.655
+  },
+  {
+    "name": "Vlorë",
+    "lat": 40.4696,
+    "lon": 19.48379
+  },
+  {
+    "name": "Velipojë",
+    "lat": 41.87833,
+    "lon": 19.40556
+  },
+  {
+    "name": "Velabisht",
+    "lat": 40.70167,
+    "lon": 19.93222
+  },
+  {
+    "name": "Vaqarr",
+    "lat": 41.29917,
+    "lon": 19.74417
+  },
+  {
+    "name": "Uznovë",
+    "lat": 40.69722,
+    "lon": 19.98028
+  },
+  {
+    "name": "Ura Vajgurore",
+    "lat": 40.76889,
+    "lon": 19.87778
+  },
+  {
+    "name": "Ungrej",
+    "lat": 41.87528,
+    "lon": 19.79472
+  },
+  {
+    "name": "Ulëz",
+    "lat": 41.68278,
+    "lon": 19.89333
+  },
+  {
+    "name": "Topojë",
+    "lat": 40.76306,
+    "lon": 19.43278
+  },
+  {
+    "name": "Tirana",
+    "lat": 41.32744,
+    "lon": 19.81866
+  },
+  {
+    "name": "Thumanë",
+    "lat": 41.5475,
+    "lon": 19.67778
+  },
+  {
+    "name": "Tërbuf",
+    "lat": 41.04,
+    "lon": 19.61417
+  },
+  {
+    "name": "Tapi",
+    "lat": 40.79361,
+    "lon": 19.88028
+  },
+  {
+    "name": "Synej",
+    "lat": 41.18,
+    "lon": 19.5425
+  },
+  {
+    "name": "Sukth",
+    "lat": 41.38056,
+    "lon": 19.53778
+  },
+  {
+    "name": "Strum",
+    "lat": 40.75111,
+    "lon": 19.7375
+  },
+  {
+    "name": "Starovë",
+    "lat": 40.71722,
+    "lon": 19.91778
+  },
+  {
+    "name": "Sinjë",
+    "lat": 40.64679,
+    "lon": 19.86924
+  },
+  {
+    "name": "Sinaballaj",
+    "lat": 41.06889,
+    "lon": 19.69944
+  },
+  {
+    "name": "Shkodër",
+    "lat": 42.06828,
+    "lon": 19.51258
+  },
+  {
+    "name": "Shijak",
+    "lat": 41.34556,
+    "lon": 19.56722
+  },
+  {
+    "name": "Shezë",
+    "lat": 41.02417,
+    "lon": 19.81611
+  },
+  {
+    "name": "Shënkoll",
+    "lat": 41.69083,
+    "lon": 19.65333
+  },
+  {
+    "name": "Shëngjin",
+    "lat": 41.81361,
+    "lon": 19.59389
+  },
+  {
+    "name": "Shëngjergj",
+    "lat": 41.18333,
+    "lon": 19.53333
+  },
+  {
+    "name": "Shalës",
+    "lat": 40.99861,
+    "lon": 19.94778
+  },
+  {
+    "name": "Nicaj-Shalë",
+    "lat": 42.29944,
+    "lon": 19.805
+  },
+  {
+    "name": "Sevaster",
+    "lat": 40.39639,
+    "lon": 19.72972
+  },
+  {
+    "name": "Selitë",
+    "lat": 41.63528,
+    "lon": 19.755
+  },
+  {
+    "name": "Valbonë",
+    "lat": 42.45139,
+    "lon": 19.89167
+  },
+  {
+    "name": "Selenicë",
+    "lat": 40.53056,
+    "lon": 19.63583
+  },
+  {
+    "name": "Samaticë",
+    "lat": 40.80591,
+    "lon": 19.7516
+  },
+  {
+    "name": "Ruzhdie",
+    "lat": 40.67083,
+    "lon": 19.69833
+  },
+  {
+    "name": "Rubik",
+    "lat": 41.77444,
+    "lon": 19.78611
+  },
+  {
+    "name": "Rrogozhinë",
+    "lat": 41.07639,
+    "lon": 19.66528
+  },
+  {
+    "name": "Rrëshen",
+    "lat": 41.7675,
+    "lon": 19.87556
+  },
+  {
+    "name": "Rrashbull",
+    "lat": 41.32278,
+    "lon": 19.51028
+  },
+  {
+    "name": "Rrasa e Sipërme",
+    "lat": 40.96778,
+    "lon": 19.82111
+  },
+  {
+    "name": "Rrapë",
+    "lat": 42.04444,
+    "lon": 19.97056
+  },
+  {
+    "name": "Roskovec",
+    "lat": 40.7375,
+    "lon": 19.70222
+  },
+  {
+    "name": "Remas",
+    "lat": 40.88639,
+    "lon": 19.51139
+  },
+  {
+    "name": "Qerret",
+    "lat": 42.05306,
+    "lon": 19.83722
+  },
+  {
+    "name": "Qelëz",
+    "lat": 42.08972,
+    "lon": 19.895
+  },
+  {
+    "name": "Pukë",
+    "lat": 42.04444,
+    "lon": 19.89972
+  },
+  {
+    "name": "Progonat",
+    "lat": 40.21333,
+    "lon": 19.94472
+  },
+  {
+    "name": "Prezë",
+    "lat": 41.42722,
+    "lon": 19.67278
+  },
+  {
+    "name": "Poshnjë",
+    "lat": 40.78028,
+    "lon": 19.84417
+  },
+  {
+    "name": "Portëz",
+    "lat": 40.69917,
+    "lon": 19.57444
+  },
+  {
+    "name": "Pobrat",
+    "lat": 40.76713,
+    "lon": 19.78608
+  },
+  {
+    "name": "Peza e Madhe",
+    "lat": 41.2175,
+    "lon": 19.69611
+  },
+  {
+    "name": "Petrelë",
+    "lat": 41.25306,
+    "lon": 19.85306
+  },
+  {
+    "name": "Përparim",
+    "lat": 41.05,
+    "lon": 19.79917
+  },
+  {
+    "name": "Perondi",
+    "lat": 40.77889,
+    "lon": 19.92306
+  },
+  {
+    "name": "Peqin",
+    "lat": 41.04611,
+    "lon": 19.75111
+  },
+  {
+    "name": "Patos Fshat",
+    "lat": 40.64278,
+    "lon": 19.65083
+  },
+  {
+    "name": "Patos",
+    "lat": 40.68333,
+    "lon": 19.61944
+  },
+  {
+    "name": "Paskuqan",
+    "lat": 41.35389,
+    "lon": 19.80667
+  },
+  {
+    "name": "Papër",
+    "lat": 41.05167,
+    "lon": 19.96083
+  },
+  {
+    "name": "Pajovë",
+    "lat": 41.05472,
+    "lon": 19.8375
+  },
+  {
+    "name": "Otllak",
+    "lat": 40.74389,
+    "lon": 19.93528
+  },
+  {
+    "name": "Orikum",
+    "lat": 40.32528,
+    "lon": 19.47139
+  },
+  {
+    "name": "Novoselë",
+    "lat": 40.625,
+    "lon": 19.46694
+  },
+  {
+    "name": "Nikël",
+    "lat": 41.44417,
+    "lon": 19.74833
+  },
+  {
+    "name": "Nicaj-Shosh",
+    "lat": 42.24444,
+    "lon": 19.75806
+  },
+  {
+    "name": "Ngraçan",
+    "lat": 40.64444,
+    "lon": 19.7925
+  },
+  {
+    "name": "Ndroq",
+    "lat": 41.26389,
+    "lon": 19.65583
+  },
+  {
+    "name": "Moravë",
+    "lat": 40.75972,
+    "lon": 19.90417
+  },
+  {
+    "name": "Milot",
+    "lat": 41.68389,
+    "lon": 19.71556
+  },
+  {
+    "name": "Memaliaj",
+    "lat": 40.35167,
+    "lon": 19.98028
+  },
+  {
+    "name": "Mbrostar-Urë",
+    "lat": 40.75361,
+    "lon": 19.57944
+  },
+  {
+    "name": "Manzë",
+    "lat": 41.42861,
+    "lon": 19.59306
+  },
+  {
+    "name": "Mamurras",
+    "lat": 41.5775,
+    "lon": 19.69222
+  },
+  {
+    "name": "Maminas",
+    "lat": 41.37917,
+    "lon": 19.6075
+  },
+  {
+    "name": "Magjatë",
+    "lat": 40.79167,
+    "lon": 19.92889
+  },
+  {
+    "name": "Luzi i Vogël",
+    "lat": 41.1275,
+    "lon": 19.57389
+  },
+  {
+    "name": "Lushnjë",
+    "lat": 40.94194,
+    "lon": 19.705
+  },
+  {
+    "name": "Luftinjë",
+    "lat": 40.44278,
+    "lon": 19.95444
+  },
+  {
+    "name": "Libofshë",
+    "lat": 40.83444,
+    "lon": 19.55222
+  },
+  {
+    "name": "Lezhë",
+    "lat": 41.78361,
+    "lon": 19.64361
+  },
+  {
+    "name": "Levan",
+    "lat": 40.67611,
+    "lon": 19.48972
+  },
+  {
+    "name": "Lekbibaj",
+    "lat": 42.29472,
+    "lon": 19.93167
+  },
+  {
+    "name": "Lekaj",
+    "lat": 41.11444,
+    "lon": 19.60972
+  },
+  {
+    "name": "Lapardha Një",
+    "lat": 40.75472,
+    "lon": 19.94806
+  },
+  {
+    "name": "Laç",
+    "lat": 41.63556,
+    "lon": 19.71306
+  },
+  {
+    "name": "Kutë",
+    "lat": 40.47333,
+    "lon": 19.76639
+  },
+  {
+    "name": "Kutalli",
+    "lat": 40.78389,
+    "lon": 19.78667
+  },
+  {
+    "name": "Kurjan",
+    "lat": 40.7175,
+    "lon": 19.74556
+  },
+  {
+    "name": "Kuman",
+    "lat": 40.72667,
+    "lon": 19.68667
+  },
+  {
+    "name": "Kuçovë",
+    "lat": 40.80028,
+    "lon": 19.91667
+  },
+  {
+    "name": "Kuç",
+    "lat": 42.03972,
+    "lon": 19.52528
+  },
+  {
+    "name": "Kryevidh",
+    "lat": 41.10056,
+    "lon": 19.5275
+  },
+  {
+    "name": "Krutja e Poshtme",
+    "lat": 40.87194,
+    "lon": 19.68083
+  },
+  {
+    "name": "Krujë",
+    "lat": 41.50917,
+    "lon": 19.79278
+  },
+  {
+    "name": "Krrabë",
+    "lat": 41.21556,
+    "lon": 19.97139
+  },
+  {
+    "name": "Krahës",
+    "lat": 40.43861,
+    "lon": 19.84444
+  },
+  {
+    "name": "Kozarë",
+    "lat": 40.83083,
+    "lon": 19.90056
+  },
+  {
+    "name": "Kotë",
+    "lat": 40.38944,
+    "lon": 19.60222
+  },
+  {
+    "name": "Kopliku i Siperm",
+    "lat": 42.22833,
+    "lon": 19.46667
+  },
+  {
+    "name": "Koplik",
+    "lat": 42.21361,
+    "lon": 19.43639
+  },
+  {
+    "name": "Kombësi",
+    "lat": 41.58167,
+    "lon": 19.98556
+  },
+  {
+    "name": "Kolonjë",
+    "lat": 40.82417,
+    "lon": 19.60389
+  },
+  {
+    "name": "Kolç",
+    "lat": 41.78667,
+    "lon": 19.67611
+  },
+  {
+    "name": "Kavajë",
+    "lat": 41.18556,
+    "lon": 19.55694
+  },
+  {
+    "name": "Katundi i Ri",
+    "lat": 41.40306,
+    "lon": 19.51806
+  },
+  {
+    "name": "Kastrat",
+    "lat": 42.3525,
+    "lon": 19.48917
+  },
+  {
+    "name": "Kashar",
+    "lat": 41.34972,
+    "lon": 19.71028
+  },
+  {
+    "name": "Karinë",
+    "lat": 41.06306,
+    "lon": 19.71611
+  },
+  {
+    "name": "Karbunara e Vogël",
+    "lat": 40.92194,
+    "lon": 19.71778
+  },
+  {
+    "name": "Kamëz",
+    "lat": 41.38167,
+    "lon": 19.76028
+  },
+  {
+    "name": "Kallmeti i Madh",
+    "lat": 41.84889,
+    "lon": 19.68694
+  },
+  {
+    "name": "Kallmet",
+    "lat": 41.41806,
+    "lon": 19.82139
+  },
+  {
+    "name": "Kalenjë",
+    "lat": 40.59,
+    "lon": 19.77833
+  },
+  {
+    "name": "Kajan",
+    "lat": 40.91417,
+    "lon": 19.88944
+  },
+  {
+    "name": "Kaçinar",
+    "lat": 41.89333,
+    "lon": 19.89861
+  },
+  {
+    "name": "Ishëm",
+    "lat": 41.54528,
+    "lon": 19.6
+  },
+  {
+    "name": "Hysgjokaj",
+    "lat": 40.97167,
+    "lon": 19.78972
+  },
+  {
+    "name": "Hot",
+    "lat": 42.36194,
+    "lon": 19.44417
+  },
+  {
+    "name": "Himarë",
+    "lat": 40.10167,
+    "lon": 19.74472
+  },
+  {
+    "name": "Helmas",
+    "lat": 41.18028,
+    "lon": 19.60694
+  },
+  {
+    "name": "Hekal",
+    "lat": 40.56194,
+    "lon": 19.73583
+  },
+  {
+    "name": "Havaleas",
+    "lat": 40.82028,
+    "lon": 19.89694
+  },
+  {
+    "name": "Hasan",
+    "lat": 41.48278,
+    "lon": 19.69972
+  },
+  {
+    "name": "Hajmel",
+    "lat": 41.95306,
+    "lon": 19.63778
+  },
+  {
+    "name": "Gurra e Vogël",
+    "lat": 41.53611,
+    "lon": 19.99083
+  },
+  {
+    "name": "Guri i Zi",
+    "lat": 42.045,
+    "lon": 19.57472
+  },
+  {
+    "name": "Gruemirë",
+    "lat": 42.15917,
+    "lon": 19.51889
+  },
+  {
+    "name": "Greshicë",
+    "lat": 40.55194,
+    "lon": 19.77833
+  },
+  {
+    "name": "Grekan",
+    "lat": 40.92944,
+    "lon": 19.9475
+  },
+  {
+    "name": "Gradishtë",
+    "lat": 40.88806,
+    "lon": 19.58583
+  },
+  {
+    "name": "Gracen",
+    "lat": 41.15194,
+    "lon": 19.96361
+  },
+  {
+    "name": "Grabjan",
+    "lat": 40.95306,
+    "lon": 19.58083
+  },
+  {
+    "name": "Gosë e Madhe",
+    "lat": 41.09056,
+    "lon": 19.62472
+  },
+  {
+    "name": "Çlirim",
+    "lat": 40.80951,
+    "lon": 19.78419
+  },
+  {
+    "name": "Goraj",
+    "lat": 40.81194,
+    "lon": 19.9475
+  },
+  {
+    "name": "Golem",
+    "lat": 40.96778,
+    "lon": 19.68528
+  },
+  {
+    "name": "Gjoçaj",
+    "lat": 41.02556,
+    "lon": 19.72389
+  },
+  {
+    "name": "Gjepalaj",
+    "lat": 41.33306,
+    "lon": 19.57806
+  },
+  {
+    "name": "Gjadër, Dajc",
+    "lat": 41.88,
+    "lon": 19.59139
+  },
+  {
+    "name": "Gegë",
+    "lat": 40.83694,
+    "lon": 19.92611
+  },
+  {
+    "name": "Fushëkuqe",
+    "lat": 41.65028,
+    "lon": 19.62
+  },
+  {
+    "name": "Fushë-Krujë",
+    "lat": 41.47833,
+    "lon": 19.71778
+  },
+  {
+    "name": "Fratar",
+    "lat": 40.5,
+    "lon": 19.81667
+  },
+  {
+    "name": "Frakulla e Madhe",
+    "lat": 40.65583,
+    "lon": 19.5025
+  },
+  {
+    "name": "Fier-Shegan",
+    "lat": 40.86722,
+    "lon": 19.78528
+  },
+  {
+    "name": "Fier-Çifçi",
+    "lat": 40.71667,
+    "lon": 19.56667
+  },
+  {
+    "name": "Fier",
+    "lat": 40.7251,
+    "lon": 19.55823
+  },
+  {
+    "name": "Farka e Madhe",
+    "lat": 41.31191,
+    "lon": 19.87072
+  },
+  {
+    "name": "Dushnik",
+    "lat": 40.73194,
+    "lon": 19.95278
+  },
+  {
+    "name": "Durrës",
+    "lat": 41.32355,
+    "lon": 19.45469
+  },
+  {
+    "name": "Duhanas",
+    "lat": 40.72111,
+    "lon": 19.99333
+  },
+  {
+    "name": "Drenovicë",
+    "lat": 40.79183,
+    "lon": 19.7685
+  },
+  {
+    "name": "Drenovë",
+    "lat": 40.60056,
+    "lon": 19.70083
+  },
+  {
+    "name": "Divjakë",
+    "lat": 40.99667,
+    "lon": 19.52944
+  },
+  {
+    "name": "Dhërmi",
+    "lat": 40.15139,
+    "lon": 19.63889
+  },
+  {
+    "name": "Dërmënas",
+    "lat": 40.74556,
+    "lon": 19.49389
+  },
+  {
+    "name": "Vau i Dejës",
+    "lat": 42.01,
+    "lon": 19.62472
+  },
+  {
+    "name": "Dajt",
+    "lat": 41.39361,
+    "lon": 19.91583
+  },
+  {
+    "name": "Dajç",
+    "lat": 41.99167,
+    "lon": 19.41056
+  },
+  {
+    "name": "Dajç",
+    "lat": 41.91556,
+    "lon": 19.60444
+  },
+  {
+    "name": "Cukalat",
+    "lat": 40.73028,
+    "lon": 19.79056
+  },
+  {
+    "name": "Cudhi Zall",
+    "lat": 41.50944,
+    "lon": 19.84583
+  },
+  {
+    "name": "Cërrik",
+    "lat": 41.03167,
+    "lon": 19.97583
+  },
+  {
+    "name": "Cakran",
+    "lat": 40.60333,
+    "lon": 19.62611
+  },
+  {
+    "name": "Bushat",
+    "lat": 42.11944,
+    "lon": 19.89972
+  },
+  {
+    "name": "Bubullimë",
+    "lat": 40.81806,
+    "lon": 19.64083
+  },
+  {
+    "name": "Bubq",
+    "lat": 41.47417,
+    "lon": 19.65167
+  },
+  {
+    "name": "Brataj",
+    "lat": 40.26778,
+    "lon": 19.66917
+  },
+  {
+    "name": "Bërzhitë",
+    "lat": 41.24528,
+    "lon": 19.90111
+  },
+  {
+    "name": "Bërxull",
+    "lat": 41.38,
+    "lon": 19.6875
+  },
+  {
+    "name": "Bërdica e Madhe",
+    "lat": 42.01528,
+    "lon": 19.48167
+  },
+  {
+    "name": "Berat",
+    "lat": 40.70583,
+    "lon": 19.95222
+  },
+  {
+    "name": "Belsh",
+    "lat": 40.975,
+    "lon": 19.88194
+  },
+  {
+    "name": "Baz",
+    "lat": 41.63194,
+    "lon": 19.92917
+  },
+  {
+    "name": "Ballsh",
+    "lat": 40.59889,
+    "lon": 19.73472
+  },
+  {
+    "name": "Ballagat",
+    "lat": 40.99528,
+    "lon": 19.76528
+  },
+  {
+    "name": "Baldushk",
+    "lat": 41.21389,
+    "lon": 19.79694
+  },
+  {
+    "name": "Armen",
+    "lat": 40.53639,
+    "lon": 19.59611
+  },
+  {
+    "name": "Aranitas",
+    "lat": 40.59444,
+    "lon": 19.80667
+  },
+  {
+    "name": "Allkaj",
+    "lat": 40.8575,
+    "lon": 19.75528
+  },
+  {
+    "name": "Allambres",
+    "lat": 40.7025,
+    "lon": 19.8025
+  },
+  {
+    "name": "Golem",
+    "lat": 41.24583,
+    "lon": 19.53472
+  },
+  {
+    "name": "Balldreni i Ri",
+    "lat": 41.81917,
+    "lon": 19.64028
+  },
+  {
+    "name": "Aliaj",
+    "lat": 42.25667,
+    "lon": 19.4275
+  },
+  {
+    "name": "Grudë-Fushë",
+    "lat": 42.16222,
+    "lon": 19.49667
+  },
+  {
+    "name": "Kodër-Vorë",
+    "lat": 41.38306,
+    "lon": 19.66028
+  },
+  {
+    "name": "Fierzë",
+    "lat": 40.92056,
+    "lon": 19.84694
+  },
+  {
+    "name": "Lapardha Dy",
+    "lat": 40.7625,
+    "lon": 19.96139
+  },
+  {
+    "name": "Dushk",
+    "lat": 40.72667,
+    "lon": 19.75722
+  },
+  {
+    "name": "Selitë",
+    "lat": 40.5475,
+    "lon": 19.84806
+  },
+  {
+    "name": "Vllahinë",
+    "lat": 40.45694,
+    "lon": 19.64361
+  },
+  {
+    "name": "Bajram Curri",
+    "lat": 42.35734,
+    "lon": 20.07679
+  },
+  {
+    "name": "Lumas",
+    "lat": 40.8182,
+    "lon": 19.99378
+  },
+  {
+    "name": "Qendër Skrapar",
+    "lat": 40.5082,
+    "lon": 20.23419
+  },
+  {
+    "name": "Zaritap",
+    "lat": 39.63892,
+    "lon": 45.51111
+  },
+  {
+    "name": "Zangakatun",
+    "lat": 39.82233,
+    "lon": 45.04169
+  },
+  {
+    "name": "Goravan",
+    "lat": 39.90539,
+    "lon": 44.73131
+  },
+  {
+    "name": "Yeghegnavan",
+    "lat": 39.83893,
+    "lon": 44.61951
+  },
+  {
+    "name": "Yeghegnadzor",
+    "lat": 39.7644,
+    "lon": 45.33268
+  },
+  {
+    "name": "Vostan",
+    "lat": 39.96515,
+    "lon": 44.55937
+  },
+  {
+    "name": "Vosketap",
+    "lat": 39.88114,
+    "lon": 44.64917
+  },
+  {
+    "name": "Vernashen",
+    "lat": 39.79236,
+    "lon": 45.36389
+  },
+  {
+    "name": "Verishen",
+    "lat": 39.53117,
+    "lon": 46.31829
+  },
+  {
+    "name": "Vedi",
+    "lat": 39.91291,
+    "lon": 44.72083
+  },
+  {
+    "name": "Vayk",
+    "lat": 39.69026,
+    "lon": 45.46919
+  },
+  {
+    "name": "Tegh",
+    "lat": 39.55826,
+    "lon": 46.48054
+  },
+  {
+    "name": "Vanashen",
+    "lat": 39.90008,
+    "lon": 44.6889
+  },
+  {
+    "name": "Surenavan",
+    "lat": 39.79449,
+    "lon": 44.77508
+  },
+  {
+    "name": "Sisian",
+    "lat": 39.52191,
+    "lon": 46.02696
+  },
+  {
+    "name": "Sisavan",
+    "lat": 39.90802,
+    "lon": 44.66721
+  },
+  {
+    "name": "Shinuhayr",
+    "lat": 39.4367,
+    "lon": 46.31787
+  },
+  {
+    "name": "Lusarat",
+    "lat": 39.87403,
+    "lon": 44.58678
+  },
+  {
+    "name": "Shahumyan",
+    "lat": 39.94171,
+    "lon": 44.57233
+  },
+  {
+    "name": "Shatin",
+    "lat": 39.83612,
+    "lon": 45.30292
+  },
+  {
+    "name": "Shaki",
+    "lat": 39.56499,
+    "lon": 45.99861
+  },
+  {
+    "name": "Rind",
+    "lat": 39.76111,
+    "lon": 45.17792
+  },
+  {
+    "name": "Noyakert",
+    "lat": 39.83069,
+    "lon": 44.66949
+  },
+  {
+    "name": "Nor Kyank",
+    "lat": 39.902,
+    "lon": 44.63
+  },
+  {
+    "name": "Mrgavan",
+    "lat": 39.97251,
+    "lon": 44.53565
+  },
+  {
+    "name": "Meghri",
+    "lat": 38.90123,
+    "lon": 46.24308
+  },
+  {
+    "name": "Malishka",
+    "lat": 39.73787,
+    "lon": 45.39058
+  },
+  {
+    "name": "Kornidzor",
+    "lat": 39.54763,
+    "lon": 46.53046
+  },
+  {
+    "name": "Pokr Vedi",
+    "lat": 39.90289,
+    "lon": 44.6029
+  },
+  {
+    "name": "Khndzoresk",
+    "lat": 39.51325,
+    "lon": 46.43141
+  },
+  {
+    "name": "Karahunj",
+    "lat": 39.47383,
+    "lon": 46.35963
+  },
+  {
+    "name": "Kapan",
+    "lat": 39.20762,
+    "lon": 46.40678
+  },
+  {
+    "name": "Kaghtsrashen",
+    "lat": 39.98053,
+    "lon": 44.62512
+  },
+  {
+    "name": "Kajaran",
+    "lat": 39.15091,
+    "lon": 46.15673
+  },
+  {
+    "name": "Jermuk",
+    "lat": 39.83948,
+    "lon": 45.67112
+  },
+  {
+    "name": "Taperakan",
+    "lat": 39.92511,
+    "lon": 44.59729
+  },
+  {
+    "name": "Goris",
+    "lat": 39.51111,
+    "lon": 46.34168
+  },
+  {
+    "name": "Gladzor",
+    "lat": 39.7807,
+    "lon": 45.34729
+  },
+  {
+    "name": "Getap",
+    "lat": 39.76392,
+    "lon": 45.30829
+  },
+  {
+    "name": "Yelpin",
+    "lat": 39.80832,
+    "lon": 45.10985
+  },
+  {
+    "name": "Dalar",
+    "lat": 39.97539,
+    "lon": 44.52784
+  },
+  {
+    "name": "Burastan",
+    "lat": 39.98907,
+    "lon": 44.49785
+  },
+  {
+    "name": "Akner",
+    "lat": 39.53491,
+    "lon": 46.30732
+  },
+  {
+    "name": "Brnakot",
+    "lat": 39.49742,
+    "lon": 45.97241
+  },
+  {
+    "name": "Berkanush",
+    "lat": 39.97729,
+    "lon": 44.52127
+  },
+  {
+    "name": "Baghramyan",
+    "lat": 39.98053,
+    "lon": 44.51392
+  },
+  {
+    "name": "Azatavan",
+    "lat": 39.98608,
+    "lon": 44.50568
+  },
+  {
+    "name": "Aygezard",
+    "lat": 39.95436,
+    "lon": 44.60229
+  },
+  {
+    "name": "Aygepat",
+    "lat": 39.95565,
+    "lon": 44.59181
+  },
+  {
+    "name": "Aygavan",
+    "lat": 39.87327,
+    "lon": 44.66984
+  },
+  {
+    "name": "Avshar",
+    "lat": 39.85388,
+    "lon": 44.68016
+  },
+  {
+    "name": "Artashat",
+    "lat": 39.95484,
+    "lon": 44.54874
+  },
+  {
+    "name": "Armash",
+    "lat": 39.76672,
+    "lon": 44.8111
+  },
+  {
+    "name": "Areni",
+    "lat": 39.72205,
+    "lon": 45.18392
+  },
+  {
+    "name": "Ararat",
+    "lat": 39.85494,
+    "lon": 44.6947
+  },
+  {
+    "name": "Ararat village",
+    "lat": 39.83166,
+    "lon": 44.70489
+  },
+  {
+    "name": "Angeghakot",
+    "lat": 39.56952,
+    "lon": 45.94452
+  },
+  {
+    "name": "Aghavnadzor",
+    "lat": 39.78197,
+    "lon": 45.22708
+  },
+  {
+    "name": "Agarakadzor",
+    "lat": 39.73608,
+    "lon": 45.35553
+  },
+  {
+    "name": "Agarak",
+    "lat": 38.86506,
+    "lon": 46.19463
+  },
+  {
+    "name": "Arpi",
+    "lat": 39.73889,
+    "lon": 45.26672
+  },
+  {
+    "name": "Aralez",
+    "lat": 39.90005,
+    "lon": 44.65086
+  },
+  {
+    "name": "Urtsadzor",
+    "lat": 39.91949,
+    "lon": 44.82507
+  },
+  {
+    "name": "Karmirgyugh",
+    "lat": 40.33103,
+    "lon": 45.14598
+  },
+  {
+    "name": "Horom",
+    "lat": 40.65973,
+    "lon": 43.89032
+  },
+  {
+    "name": "Margara",
+    "lat": 40.03332,
+    "lon": 44.18048
+  },
+  {
+    "name": "Zovaber",
+    "lat": 40.56671,
+    "lon": 44.79028
+  },
+  {
+    "name": "Zorak",
+    "lat": 40.09168,
+    "lon": 44.39447
+  },
+  {
+    "name": "Zolakar",
+    "lat": 40.12512,
+    "lon": 45.38068
+  },
+  {
+    "name": "Zar",
+    "lat": 40.25848,
+    "lon": 44.73328
+  },
+  {
+    "name": "Yerevan",
+    "lat": 40.17765,
+    "lon": 44.5126
+  },
+  {
+    "name": "Yerazgavors",
+    "lat": 40.70288,
+    "lon": 43.77649
+  },
+  {
+    "name": "Yeraskhahun",
+    "lat": 40.07233,
+    "lon": 44.21948
+  },
+  {
+    "name": "Yeranos",
+    "lat": 40.20428,
+    "lon": 45.19209
+  },
+  {
+    "name": "Yeghegnut",
+    "lat": 40.08893,
+    "lon": 44.16669
+  },
+  {
+    "name": "Vagharshapat",
+    "lat": 40.16557,
+    "lon": 44.29462
+  },
+  {
+    "name": "Yeghvard",
+    "lat": 40.32293,
+    "lon": 44.48418
+  },
+  {
+    "name": "Voskevaz",
+    "lat": 40.27508,
+    "lon": 44.30011
+  },
+  {
+    "name": "Voskevan",
+    "lat": 41.12081,
+    "lon": 45.06381
+  },
+  {
+    "name": "Voskehat",
+    "lat": 40.27789,
+    "lon": 44.27508
+  },
+  {
+    "name": "Voskehask",
+    "lat": 40.76426,
+    "lon": 43.77474
+  },
+  {
+    "name": "Verin Karmiraghbyur",
+    "lat": 40.88044,
+    "lon": 45.44159
+  },
+  {
+    "name": "Verin Getashen",
+    "lat": 40.13068,
+    "lon": 45.25293
+  },
+  {
+    "name": "Verin Dvin",
+    "lat": 40.02393,
+    "lon": 44.5924
+  },
+  {
+    "name": "Verin Artashat",
+    "lat": 39.99731,
+    "lon": 44.58893
+  },
+  {
+    "name": "Varser",
+    "lat": 40.55548,
+    "lon": 44.90832
+  },
+  {
+    "name": "Vardenis",
+    "lat": 40.1827,
+    "lon": 45.73156
+  },
+  {
+    "name": "Vardenik",
+    "lat": 40.13722,
+    "lon": 45.42914
+  },
+  {
+    "name": "Vardanashen",
+    "lat": 40.05242,
+    "lon": 44.19014
+  },
+  {
+    "name": "Vaghashen",
+    "lat": 40.13611,
+    "lon": 45.33069
+  },
+  {
+    "name": "Vahagni",
+    "lat": 40.90698,
+    "lon": 44.60873
+  },
+  {
+    "name": "Ushi",
+    "lat": 40.34729,
+    "lon": 44.37512
+  },
+  {
+    "name": "Ujan",
+    "lat": 40.29671,
+    "lon": 44.205
+  },
+  {
+    "name": "Ttujur",
+    "lat": 40.64644,
+    "lon": 45.31586
+  },
+  {
+    "name": "Tumanyan",
+    "lat": 41.0019,
+    "lon": 44.6494
+  },
+  {
+    "name": "Tsovinar",
+    "lat": 40.15959,
+    "lon": 45.46786
+  },
+  {
+    "name": "Tsovazard",
+    "lat": 40.4751,
+    "lon": 45.05011
+  },
+  {
+    "name": "Tsovak",
+    "lat": 40.18254,
+    "lon": 45.63286
+  },
+  {
+    "name": "Tsovagyugh",
+    "lat": 40.63348,
+    "lon": 44.96112
+  },
+  {
+    "name": "Tsakkar",
+    "lat": 40.17354,
+    "lon": 45.22201
+  },
+  {
+    "name": "Tsaghkunk",
+    "lat": 40.57788,
+    "lon": 44.87793
+  },
+  {
+    "name": "Tsaghkunk",
+    "lat": 40.18048,
+    "lon": 44.27228
+  },
+  {
+    "name": "Tsaghkahovit",
+    "lat": 40.63883,
+    "lon": 44.22252
+  },
+  {
+    "name": "Tsaghkaber",
+    "lat": 40.79849,
+    "lon": 44.10144
+  },
+  {
+    "name": "Tsaghkadzor",
+    "lat": 40.5325,
+    "lon": 44.72323
+  },
+  {
+    "name": "Tavush",
+    "lat": 40.91763,
+    "lon": 45.40528
+  },
+  {
+    "name": "Tsovasar",
+    "lat": 40.1382,
+    "lon": 45.19096
+  },
+  {
+    "name": "Tashir",
+    "lat": 41.11922,
+    "lon": 44.28649
+  },
+  {
+    "name": "Tandzut",
+    "lat": 40.06952,
+    "lon": 44.07788
+  },
+  {
+    "name": "Talin",
+    "lat": 40.39172,
+    "lon": 43.87793
+  },
+  {
+    "name": "Getahovit",
+    "lat": 40.89523,
+    "lon": 45.1355
+  },
+  {
+    "name": "Stepanavan",
+    "lat": 41.00995,
+    "lon": 44.38531
+  },
+  {
+    "name": "Spitak",
+    "lat": 40.83131,
+    "lon": 44.27019
+  },
+  {
+    "name": "Spandaryan",
+    "lat": 40.66105,
+    "lon": 44.01551
+  },
+  {
+    "name": "Nubarashen",
+    "lat": 40.09075,
+    "lon": 44.5519
+  },
+  {
+    "name": "Alashkert",
+    "lat": 40.10712,
+    "lon": 44.05108
+  },
+  {
+    "name": "Solak",
+    "lat": 40.46252,
+    "lon": 44.70709
+  },
+  {
+    "name": "Sis",
+    "lat": 40.05829,
+    "lon": 44.38892
+  },
+  {
+    "name": "Mushavan",
+    "lat": 40.14584,
+    "lon": 44.56638
+  },
+  {
+    "name": "Shnogh",
+    "lat": 41.14693,
+    "lon": 44.84043
+  },
+  {
+    "name": "Shirak",
+    "lat": 40.84042,
+    "lon": 43.91582
+  },
+  {
+    "name": "Shenavan",
+    "lat": 40.48328,
+    "lon": 44.38348
+  },
+  {
+    "name": "Shenavan",
+    "lat": 40.05548,
+    "lon": 43.93048
+  },
+  {
+    "name": "Shahumyan",
+    "lat": 40.21393,
+    "lon": 44.30011
+  },
+  {
+    "name": "Shamiram",
+    "lat": 40.27654,
+    "lon": 44.09846
+  },
+  {
+    "name": "Sevkar",
+    "lat": 41.01599,
+    "lon": 45.14185
+  },
+  {
+    "name": "Sevan",
+    "lat": 40.548,
+    "lon": 44.95314
+  },
+  {
+    "name": "Sarukhan",
+    "lat": 40.29169,
+    "lon": 45.13068
+  },
+  {
+    "name": "Sarnaghbyur",
+    "lat": 40.52368,
+    "lon": 43.91248
+  },
+  {
+    "name": "Sarigyugh",
+    "lat": 41.03531,
+    "lon": 45.14486
+  },
+  {
+    "name": "Sarchapet",
+    "lat": 41.196,
+    "lon": 44.38432
+  },
+  {
+    "name": "Saratak",
+    "lat": 40.6709,
+    "lon": 43.87231
+  },
+  {
+    "name": "Saramej",
+    "lat": 40.77487,
+    "lon": 44.2222
+  },
+  {
+    "name": "Saralanj",
+    "lat": 40.62116,
+    "lon": 44.02041
+  },
+  {
+    "name": "Sarahart",
+    "lat": 40.87043,
+    "lon": 44.21407
+  },
+  {
+    "name": "Geghakert",
+    "lat": 40.18516,
+    "lon": 44.24493
+  },
+  {
+    "name": "Geghashen",
+    "lat": 40.22754,
+    "lon": 44.72464
+  },
+  {
+    "name": "Ranchpar",
+    "lat": 40.02789,
+    "lon": 44.36951
+  },
+  {
+    "name": "Ptghni",
+    "lat": 40.25681,
+    "lon": 44.58195
+  },
+  {
+    "name": "Ptghunk",
+    "lat": 40.16388,
+    "lon": 44.36389
+  },
+  {
+    "name": "Pshatavan",
+    "lat": 40.03888,
+    "lon": 44.06671
+  },
+  {
+    "name": "Proshyan",
+    "lat": 40.24731,
+    "lon": 44.41949
+  },
+  {
+    "name": "Pokr Mantash",
+    "lat": 40.64026,
+    "lon": 44.04666
+  },
+  {
+    "name": "Zoravan",
+    "lat": 40.35553,
+    "lon": 44.52228
+  },
+  {
+    "name": "Pemzashen",
+    "lat": 40.58612,
+    "lon": 43.94311
+  },
+  {
+    "name": "Parpi",
+    "lat": 40.32231,
+    "lon": 44.31141
+  },
+  {
+    "name": "Paravakar",
+    "lat": 40.98248,
+    "lon": 45.36696
+  },
+  {
+    "name": "Parakar",
+    "lat": 40.16388,
+    "lon": 44.4057
+  },
+  {
+    "name": "Panik",
+    "lat": 40.66388,
+    "lon": 43.97089
+  },
+  {
+    "name": "Oshakan",
+    "lat": 40.26392,
+    "lon": 44.31671
+  },
+  {
+    "name": "Sardarapat",
+    "lat": 40.13206,
+    "lon": 44.00969
+  },
+  {
+    "name": "Ohanavan",
+    "lat": 40.3485,
+    "lon": 44.38717
+  },
+  {
+    "name": "Odzun",
+    "lat": 41.05321,
+    "lon": 44.61341
+  },
+  {
+    "name": "Noyemberyan",
+    "lat": 41.17319,
+    "lon": 44.99851
+  },
+  {
+    "name": "Nor Kyank",
+    "lat": 40.65832,
+    "lon": 43.93189
+  },
+  {
+    "name": "Nor Kharberd",
+    "lat": 40.09168,
+    "lon": 44.48053
+  },
+  {
+    "name": "Nor Gyugh",
+    "lat": 40.26494,
+    "lon": 44.65471
+  },
+  {
+    "name": "Nor Geghi",
+    "lat": 40.31668,
+    "lon": 44.57785
+  },
+  {
+    "name": "Norashen",
+    "lat": 40.87683,
+    "lon": 45.45722
+  },
+  {
+    "name": "Norashen",
+    "lat": 40.65722,
+    "lon": 44.07702
+  },
+  {
+    "name": "Norashen",
+    "lat": 40.0013,
+    "lon": 44.59296
+  },
+  {
+    "name": "Nor Armavir",
+    "lat": 40.08612,
+    "lon": 43.99451
+  },
+  {
+    "name": "Noramarg",
+    "lat": 40.02228,
+    "lon": 44.42511
+  },
+  {
+    "name": "Norakert",
+    "lat": 40.19733,
+    "lon": 44.3501
+  },
+  {
+    "name": "Noratus",
+    "lat": 40.37793,
+    "lon": 45.18048
+  },
+  {
+    "name": "Nor Hachn",
+    "lat": 40.30296,
+    "lon": 44.58314
+  },
+  {
+    "name": "Nerkin Sasnashen",
+    "lat": 40.35553,
+    "lon": 43.9917
+  },
+  {
+    "name": "Nerkin Getashen",
+    "lat": 40.14172,
+    "lon": 45.27087
+  },
+  {
+    "name": "Nerkin Bazmaberd",
+    "lat": 40.33893,
+    "lon": 44.01392
+  },
+  {
+    "name": "Artsvanist",
+    "lat": 40.14857,
+    "lon": 45.50874
+  },
+  {
+    "name": "Navur",
+    "lat": 40.86695,
+    "lon": 45.34179
+  },
+  {
+    "name": "Nalbandyan",
+    "lat": 40.0639,
+    "lon": 43.98889
+  },
+  {
+    "name": "Shirakamut",
+    "lat": 40.85287,
+    "lon": 44.16366
+  },
+  {
+    "name": "Basen",
+    "lat": 40.75767,
+    "lon": 43.99274
+  },
+  {
+    "name": "Mughni",
+    "lat": 40.31198,
+    "lon": 44.36671
+  },
+  {
+    "name": "Hovtamej",
+    "lat": 40.18249,
+    "lon": 44.25383
+  },
+  {
+    "name": "Mrgastan",
+    "lat": 40.20007,
+    "lon": 44.27789
+  },
+  {
+    "name": "Mrgashen",
+    "lat": 40.28607,
+    "lon": 44.54449
+  },
+  {
+    "name": "Mrgashat",
+    "lat": 40.12283,
+    "lon": 44.06578
+  },
+  {
+    "name": "Mrganush",
+    "lat": 40.02642,
+    "lon": 44.55953
+  },
+  {
+    "name": "Movses",
+    "lat": 40.90534,
+    "lon": 45.48838
+  },
+  {
+    "name": "Mkhchyan",
+    "lat": 40.02228,
+    "lon": 44.4917
+  },
+  {
+    "name": "Mets Parni",
+    "lat": 40.83472,
+    "lon": 44.11108
+  },
+  {
+    "name": "Mets Masrik",
+    "lat": 40.21948,
+    "lon": 45.76391
+  },
+  {
+    "name": "Mets Mantash",
+    "lat": 40.64376,
+    "lon": 44.05653
+  },
+  {
+    "name": "Metsavan",
+    "lat": 41.20156,
+    "lon": 44.22877
+  },
+  {
+    "name": "Metsamor",
+    "lat": 40.07246,
+    "lon": 44.2905
+  },
+  {
+    "name": "Merdzavan",
+    "lat": 40.1814,
+    "lon": 44.40033
+  },
+  {
+    "name": "Melikgyugh",
+    "lat": 40.66545,
+    "lon": 44.35358
+  },
+  {
+    "name": "Meghrashen",
+    "lat": 40.67017,
+    "lon": 43.95652
+  },
+  {
+    "name": "Meghradzor",
+    "lat": 40.6068,
+    "lon": 44.64158
+  },
+  {
+    "name": "Mayakovski",
+    "lat": 40.24419,
+    "lon": 44.6341
+  },
+  {
+    "name": "Mastara",
+    "lat": 40.4471,
+    "lon": 43.8817
+  },
+  {
+    "name": "Masis",
+    "lat": 40.06595,
+    "lon": 44.43669
+  },
+  {
+    "name": "Martuni",
+    "lat": 40.14028,
+    "lon": 45.30232
+  },
+  {
+    "name": "Marmarashen",
+    "lat": 40.05829,
+    "lon": 44.47229
+  },
+  {
+    "name": "Marmashen",
+    "lat": 40.83486,
+    "lon": 43.7779
+  },
+  {
+    "name": "Margahovit",
+    "lat": 40.73381,
+    "lon": 44.68474
+  },
+  {
+    "name": "Maralik",
+    "lat": 40.57595,
+    "lon": 43.87059
+  },
+  {
+    "name": "Mayisyan",
+    "lat": 40.84715,
+    "lon": 43.83938
+  },
+  {
+    "name": "Madina",
+    "lat": 40.07637,
+    "lon": 45.25507
+  },
+  {
+    "name": "Lusaghbyur",
+    "lat": 40.86137,
+    "lon": 44.03489
+  },
+  {
+    "name": "Lusagyugh",
+    "lat": 40.08893,
+    "lon": 44.26947
+  },
+  {
+    "name": "Lukashin",
+    "lat": 40.18726,
+    "lon": 44.0039
+  },
+  {
+    "name": "Lichk",
+    "lat": 40.15933,
+    "lon": 45.23467
+  },
+  {
+    "name": "Lernavan",
+    "lat": 40.7882,
+    "lon": 44.16024
+  },
+  {
+    "name": "Lernapat",
+    "lat": 40.81538,
+    "lon": 44.39344
+  },
+  {
+    "name": "Lernantsk",
+    "lat": 40.79532,
+    "lon": 44.27435
+  },
+  {
+    "name": "Lernanist",
+    "lat": 40.46676,
+    "lon": 44.79249
+  },
+  {
+    "name": "Lernakert",
+    "lat": 40.5625,
+    "lon": 43.9389
+  },
+  {
+    "name": "Lermontovo",
+    "lat": 40.75843,
+    "lon": 44.63401
+  },
+  {
+    "name": "Khoronk",
+    "lat": 40.13611,
+    "lon": 44.24731
+  },
+  {
+    "name": "Lchashen",
+    "lat": 40.51947,
+    "lon": 44.93048
+  },
+  {
+    "name": "Lchap",
+    "lat": 40.45569,
+    "lon": 45.07507
+  },
+  {
+    "name": "Lanjaghbyur",
+    "lat": 40.26947,
+    "lon": 45.14447
+  },
+  {
+    "name": "Kurtan",
+    "lat": 40.95719,
+    "lon": 44.55623
+  },
+  {
+    "name": "Kuchak",
+    "lat": 40.51915,
+    "lon": 44.39119
+  },
+  {
+    "name": "Koti",
+    "lat": 41.13243,
+    "lon": 45.1295
+  },
+  {
+    "name": "Kotayk",
+    "lat": 40.27789,
+    "lon": 44.66388
+  },
+  {
+    "name": "Kosh",
+    "lat": 40.29995,
+    "lon": 44.15252
+  },
+  {
+    "name": "Koghb",
+    "lat": 41.18184,
+    "lon": 44.97608
+  },
+  {
+    "name": "Vanadzor",
+    "lat": 40.8074,
+    "lon": 44.49704
+  },
+  {
+    "name": "Hnaberd",
+    "lat": 40.63721,
+    "lon": 44.14058
+  },
+  {
+    "name": "Khashtarak",
+    "lat": 40.93668,
+    "lon": 45.1821
+  },
+  {
+    "name": "Khachpar",
+    "lat": 40.12512,
+    "lon": 44.4057
+  },
+  {
+    "name": "Khachaghbyur",
+    "lat": 40.16808,
+    "lon": 45.69259
+  },
+  {
+    "name": "Katnaghbyur",
+    "lat": 40.38068,
+    "lon": 43.94733
+  },
+  {
+    "name": "Katnajur",
+    "lat": 40.82323,
+    "lon": 44.14137
+  },
+  {
+    "name": "Karchaghbyur",
+    "lat": 40.17048,
+    "lon": 45.57785
+  },
+  {
+    "name": "Karbi",
+    "lat": 40.33069,
+    "lon": 44.37793
+  },
+  {
+    "name": "Karanlukh",
+    "lat": 40.10444,
+    "lon": 45.28972
+  },
+  {
+    "name": "Karakert",
+    "lat": 40.24451,
+    "lon": 43.82233
+  },
+  {
+    "name": "Karaberd",
+    "lat": 40.54309,
+    "lon": 43.83331
+  },
+  {
+    "name": "Kaputan",
+    "lat": 40.32507,
+    "lon": 44.70007
+  },
+  {
+    "name": "Kanakeravan",
+    "lat": 40.24739,
+    "lon": 44.53511
+  },
+  {
+    "name": "Kanachut",
+    "lat": 40.0095,
+    "lon": 44.54531
+  },
+  {
+    "name": "Kamo",
+    "lat": 40.82572,
+    "lon": 43.95071
+  },
+  {
+    "name": "Gavar",
+    "lat": 40.35398,
+    "lon": 45.12386
+  },
+  {
+    "name": "Kaghsi",
+    "lat": 40.47196,
+    "lon": 44.73744
+  },
+  {
+    "name": "Kakavadzor",
+    "lat": 40.35406,
+    "lon": 44.05435
+  },
+  {
+    "name": "Isahakyan",
+    "lat": 40.61564,
+    "lon": 43.72643
+  },
+  {
+    "name": "Mayisyan",
+    "lat": 40.15701,
+    "lon": 44.09192
+  },
+  {
+    "name": "Shahumyan",
+    "lat": 40.77482,
+    "lon": 44.54596
+  },
+  {
+    "name": "Ijevan",
+    "lat": 40.88037,
+    "lon": 45.14776
+  },
+  {
+    "name": "Hrazdan",
+    "lat": 40.5169,
+    "lon": 44.75591
+  },
+  {
+    "name": "Armavir",
+    "lat": 40.15553,
+    "lon": 44.0388
+  },
+  {
+    "name": "Hayanist",
+    "lat": 40.11995,
+    "lon": 44.37298
+  },
+  {
+    "name": "Hatsik",
+    "lat": 40.17143,
+    "lon": 43.94993
+  },
+  {
+    "name": "Haghartsin",
+    "lat": 40.77614,
+    "lon": 44.96847
+  },
+  {
+    "name": "Gyumri",
+    "lat": 40.79305,
+    "lon": 43.84635
+  },
+  {
+    "name": "Gyulagarak",
+    "lat": 40.96528,
+    "lon": 44.47128
+  },
+  {
+    "name": "Kamaris",
+    "lat": 40.23694,
+    "lon": 44.69153
+  },
+  {
+    "name": "Ghukasavan",
+    "lat": 40.12394,
+    "lon": 44.41556
+  },
+  {
+    "name": "Geghamasar",
+    "lat": 40.31091,
+    "lon": 45.67924
+  },
+  {
+    "name": "Gugark",
+    "lat": 40.8046,
+    "lon": 44.54025
+  },
+  {
+    "name": "Tsiatsan",
+    "lat": 40.1861,
+    "lon": 44.26947
+  },
+  {
+    "name": "Gosh",
+    "lat": 40.73053,
+    "lon": 45.00012
+  },
+  {
+    "name": "Goght",
+    "lat": 40.1347,
+    "lon": 44.78332
+  },
+  {
+    "name": "Gogaran",
+    "lat": 40.89255,
+    "lon": 44.19915
+  },
+  {
+    "name": "Getazat",
+    "lat": 40.03844,
+    "lon": 44.56369
+  },
+  {
+    "name": "Getashen",
+    "lat": 40.04449,
+    "lon": 43.94171
+  },
+  {
+    "name": "Gargar",
+    "lat": 40.9577,
+    "lon": 44.44161
+  },
+  {
+    "name": "Geghanist",
+    "lat": 40.68467,
+    "lon": 44.02333
+  },
+  {
+    "name": "Geghanist",
+    "lat": 40.14587,
+    "lon": 44.43048
+  },
+  {
+    "name": "Gegharkunik",
+    "lat": 40.25568,
+    "lon": 45.14728
+  },
+  {
+    "name": "Geghamavan",
+    "lat": 40.5625,
+    "lon": 44.88892
+  },
+  {
+    "name": "Garni",
+    "lat": 40.11931,
+    "lon": 44.73442
+  },
+  {
+    "name": "Gagarin",
+    "lat": 40.54026,
+    "lon": 44.86962
+  },
+  {
+    "name": "Fioletovo",
+    "lat": 40.72365,
+    "lon": 44.71664
+  },
+  {
+    "name": "Dzoraghbyur",
+    "lat": 40.2004,
+    "lon": 44.63438
+  },
+  {
+    "name": "Dzorakap",
+    "lat": 40.56811,
+    "lon": 43.88068
+  },
+  {
+    "name": "Dzoragyugh",
+    "lat": 40.16817,
+    "lon": 45.1945
+  },
+  {
+    "name": "Dzithankov",
+    "lat": 40.50848,
+    "lon": 43.82092
+  },
+  {
+    "name": "Jrvezh",
+    "lat": 40.18889,
+    "lon": 44.62414
+  },
+  {
+    "name": "Jrashen",
+    "lat": 40.79028,
+    "lon": 44.18664
+  },
+  {
+    "name": "Jrashen",
+    "lat": 40.05275,
+    "lon": 44.51259
+  },
+  {
+    "name": "Jrarat",
+    "lat": 40.73817,
+    "lon": 44.02776
+  },
+  {
+    "name": "Jrarat",
+    "lat": 40.07214,
+    "lon": 44.27137
+  },
+  {
+    "name": "Jrahovit",
+    "lat": 40.0473,
+    "lon": 44.4751
+  },
+  {
+    "name": "Janfida",
+    "lat": 40.04449,
+    "lon": 44.02789
+  },
+  {
+    "name": "Dvin",
+    "lat": 40.01984,
+    "lon": 44.58376
+  },
+  {
+    "name": "Dsegh",
+    "lat": 40.9617,
+    "lon": 44.65003
+  },
+  {
+    "name": "Doghs",
+    "lat": 40.22229,
+    "lon": 44.27228
+  },
+  {
+    "name": "Dilijan",
+    "lat": 40.74037,
+    "lon": 44.86344
+  },
+  {
+    "name": "Ddmashen",
+    "lat": 40.57013,
+    "lon": 44.81609
+  },
+  {
+    "name": "Davtashen",
+    "lat": 40.21642,
+    "lon": 44.48088
+  },
+  {
+    "name": "Dasht",
+    "lat": 40.2279,
+    "lon": 44.30011
+  },
+  {
+    "name": "Darpas",
+    "lat": 40.83674,
+    "lon": 44.42494
+  },
+  {
+    "name": "Darbnik",
+    "lat": 40.10828,
+    "lon": 44.37793
+  },
+  {
+    "name": "Dalarik",
+    "lat": 40.22648,
+    "lon": 43.8719
+  },
+  {
+    "name": "Chochkan",
+    "lat": 41.18118,
+    "lon": 44.83217
+  },
+  {
+    "name": "Charentsavan",
+    "lat": 40.40289,
+    "lon": 44.64447
+  },
+  {
+    "name": "Chambarak",
+    "lat": 40.59655,
+    "lon": 45.35498
+  },
+  {
+    "name": "Bjni",
+    "lat": 40.45382,
+    "lon": 44.64841
+  },
+  {
+    "name": "Byureghavan",
+    "lat": 40.31335,
+    "lon": 44.59685
+  },
+  {
+    "name": "Byurakan",
+    "lat": 40.33894,
+    "lon": 44.27275
+  },
+  {
+    "name": "Buzhakan",
+    "lat": 40.45569,
+    "lon": 44.51947
+  },
+  {
+    "name": "Berdavan",
+    "lat": 41.20503,
+    "lon": 44.99967
+  },
+  {
+    "name": "Berd",
+    "lat": 40.88066,
+    "lon": 45.38901
+  },
+  {
+    "name": "Bazum",
+    "lat": 40.86763,
+    "lon": 44.43978
+  },
+  {
+    "name": "Bazmaghbyur",
+    "lat": 40.3295,
+    "lon": 44.319
+  },
+  {
+    "name": "Gandzak",
+    "lat": 40.32309,
+    "lon": 45.1103
+  },
+  {
+    "name": "Byuravan",
+    "lat": 40.01604,
+    "lon": 44.51889
+  },
+  {
+    "name": "Bambakashat",
+    "lat": 40.10828,
+    "lon": 44.01947
+  },
+  {
+    "name": "Balahovit",
+    "lat": 40.25153,
+    "lon": 44.60828
+  },
+  {
+    "name": "Bagratashen",
+    "lat": 41.24358,
+    "lon": 44.81737
+  },
+  {
+    "name": "Azatan",
+    "lat": 40.71959,
+    "lon": 43.82727
+  },
+  {
+    "name": "Haytagh",
+    "lat": 40.18048,
+    "lon": 44.23328
+  },
+  {
+    "name": "Ayrum",
+    "lat": 41.18826,
+    "lon": 44.90404
+  },
+  {
+    "name": "Haykavan",
+    "lat": 40.80312,
+    "lon": 43.75173
+  },
+  {
+    "name": "Haykavan",
+    "lat": 40.08893,
+    "lon": 44.03888
+  },
+  {
+    "name": "Aygestan",
+    "lat": 40.00293,
+    "lon": 44.55829
+  },
+  {
+    "name": "Aygeshat",
+    "lat": 40.23608,
+    "lon": 44.28888
+  },
+  {
+    "name": "Aygeshat",
+    "lat": 40.07507,
+    "lon": 44.0611
+  },
+  {
+    "name": "Aknalich",
+    "lat": 40.14728,
+    "lon": 44.16669
+  },
+  {
+    "name": "Aygehovit",
+    "lat": 40.97951,
+    "lon": 45.25033
+  },
+  {
+    "name": "Aygedzor",
+    "lat": 40.83121,
+    "lon": 45.54483
+  },
+  {
+    "name": "Metsadzor",
+    "lat": 40.38036,
+    "lon": 44.04591
+  },
+  {
+    "name": "Avan",
+    "lat": 40.21436,
+    "lon": 44.57846
+  },
+  {
+    "name": "Artimet",
+    "lat": 40.15008,
+    "lon": 44.26672
+  },
+  {
+    "name": "Astghadzor",
+    "lat": 40.12231,
+    "lon": 45.35553
+  },
+  {
+    "name": "Ashtarak",
+    "lat": 40.2976,
+    "lon": 44.36152
+  },
+  {
+    "name": "Ashotsk",
+    "lat": 41.0377,
+    "lon": 43.85843
+  },
+  {
+    "name": "Ashnak",
+    "lat": 40.33069,
+    "lon": 43.91669
+  },
+  {
+    "name": "Arzni",
+    "lat": 40.29636,
+    "lon": 44.5958
+  },
+  {
+    "name": "Arzakan",
+    "lat": 40.45007,
+    "lon": 44.60828
+  },
+  {
+    "name": "Artik",
+    "lat": 40.61918,
+    "lon": 43.97207
+  },
+  {
+    "name": "Arteni",
+    "lat": 40.2973,
+    "lon": 43.76672
+  },
+  {
+    "name": "Hartavan",
+    "lat": 40.4779,
+    "lon": 44.40008
+  },
+  {
+    "name": "Artashar",
+    "lat": 40.11108,
+    "lon": 44.18329
+  },
+  {
+    "name": "Hartagyugh",
+    "lat": 40.8346,
+    "lon": 44.04614
+  },
+  {
+    "name": "Arshaluys",
+    "lat": 40.16949,
+    "lon": 44.21393
+  },
+  {
+    "name": "Arinj",
+    "lat": 40.23356,
+    "lon": 44.58209
+  },
+  {
+    "name": "Harich",
+    "lat": 40.60947,
+    "lon": 44.00308
+  },
+  {
+    "name": "Argel",
+    "lat": 40.37116,
+    "lon": 44.59618
+  },
+  {
+    "name": "Argavand",
+    "lat": 40.15289,
+    "lon": 44.4389
+  },
+  {
+    "name": "Argavand",
+    "lat": 40.0611,
+    "lon": 44.09448
+  },
+  {
+    "name": "Arevshat",
+    "lat": 40.65345,
+    "lon": 44.04419
+  },
+  {
+    "name": "Arevshat",
+    "lat": 40.03963,
+    "lon": 44.54179
+  },
+  {
+    "name": "Arevik",
+    "lat": 40.7417,
+    "lon": 43.9043
+  },
+  {
+    "name": "Arevik",
+    "lat": 40.1001,
+    "lon": 44.09448
+  },
+  {
+    "name": "Arevashogh",
+    "lat": 40.86039,
+    "lon": 44.27438
+  },
+  {
+    "name": "Arevashat",
+    "lat": 40.13984,
+    "lon": 44.3744
+  },
+  {
+    "name": "Arjut",
+    "lat": 40.86118,
+    "lon": 44.37587
+  },
+  {
+    "name": "Archis",
+    "lat": 41.16351,
+    "lon": 44.87631
+  },
+  {
+    "name": "Arbat",
+    "lat": 40.13892,
+    "lon": 44.40289
+  },
+  {
+    "name": "Arazap",
+    "lat": 40.04169,
+    "lon": 44.14728
+  },
+  {
+    "name": "Arapi",
+    "lat": 40.78276,
+    "lon": 43.80583
+  },
+  {
+    "name": "Aramus",
+    "lat": 40.25095,
+    "lon": 44.66351
+  },
+  {
+    "name": "Araks",
+    "lat": 40.05548,
+    "lon": 44.30292
+  },
+  {
+    "name": "Aragyugh",
+    "lat": 40.40289,
+    "lon": 44.54449
+  },
+  {
+    "name": "Aragats",
+    "lat": 40.48889,
+    "lon": 44.3529
+  },
+  {
+    "name": "Aragatsavan",
+    "lat": 40.32121,
+    "lon": 43.66205
+  },
+  {
+    "name": "Aragats",
+    "lat": 40.21948,
+    "lon": 44.23328
+  },
+  {
+    "name": "Aparan",
+    "lat": 40.59297,
+    "lon": 44.35945
+  },
+  {
+    "name": "Apaga",
+    "lat": 40.09729,
+    "lon": 44.25293
+  },
+  {
+    "name": "Anushavan",
+    "lat": 40.65008,
+    "lon": 43.98053
+  },
+  {
+    "name": "Amasia",
+    "lat": 40.08331,
+    "lon": 43.96668
+  },
+  {
+    "name": "Amasia",
+    "lat": 40.95566,
+    "lon": 43.78379
+  },
+  {
+    "name": "Alaverdi",
+    "lat": 41.09766,
+    "lon": 44.67316
+  },
+  {
+    "name": "Alapars",
+    "lat": 40.4223,
+    "lon": 44.63348
+  },
+  {
+    "name": "Alagyaz",
+    "lat": 40.68082,
+    "lon": 44.28797
+  },
+  {
+    "name": "Akunk",
+    "lat": 40.26672,
+    "lon": 44.6861
+  },
+  {
+    "name": "Akunk",
+    "lat": 40.16056,
+    "lon": 45.72707
+  },
+  {
+    "name": "Akori",
+    "lat": 41.08976,
+    "lon": 44.6173
+  },
+  {
+    "name": "Akhuryan",
+    "lat": 40.78081,
+    "lon": 43.90037
+  },
+  {
+    "name": "Akhurik",
+    "lat": 40.74212,
+    "lon": 43.77674
+  },
+  {
+    "name": "Haghtanak",
+    "lat": 41.2172,
+    "lon": 44.91376
+  },
+  {
+    "name": "Akhtala",
+    "lat": 41.14952,
+    "lon": 44.78168
+  },
+  {
+    "name": "Aghavnatun",
+    "lat": 40.2333,
+    "lon": 44.25295
+  },
+  {
+    "name": "Aghavnadzor",
+    "lat": 40.57848,
+    "lon": 44.69948
+  },
+  {
+    "name": "Aghdzk",
+    "lat": 40.3139,
+    "lon": 44.25568
+  },
+  {
+    "name": "Tsaghkalanj",
+    "lat": 40.20007,
+    "lon": 44.23053
+  },
+  {
+    "name": "Gandzakar",
+    "lat": 40.84291,
+    "lon": 45.16132
+  },
+  {
+    "name": "Agarak",
+    "lat": 41.01072,
+    "lon": 44.46845
+  },
+  {
+    "name": "Agarakavan",
+    "lat": 40.33069,
+    "lon": 44.07233
+  },
+  {
+    "name": "Agarak",
+    "lat": 40.30191,
+    "lon": 44.27923
+  },
+  {
+    "name": "Vardadzor",
+    "lat": 40.1875,
+    "lon": 45.19389
+  },
+  {
+    "name": "Achajur",
+    "lat": 40.98781,
+    "lon": 45.14952
+  },
+  {
+    "name": "Abovyan",
+    "lat": 40.2717,
+    "lon": 44.63342
+  },
+  {
+    "name": "Abovyan",
+    "lat": 40.04851,
+    "lon": 44.54742
+  },
+  {
+    "name": "Vardablur",
+    "lat": 40.97083,
+    "lon": 44.50889
+  },
+  {
+    "name": "Bardzrashen",
+    "lat": 40.08533,
+    "lon": 44.57957
+  },
+  {
+    "name": "Nshavan",
+    "lat": 40.02787,
+    "lon": 44.52565
+  },
+  {
+    "name": "Norabats",
+    "lat": 40.10553,
+    "lon": 44.43329
+  },
+  {
+    "name": "Azatamut",
+    "lat": 40.98847,
+    "lon": 45.2067
+  },
+  {
+    "name": "Teghut",
+    "lat": 40.77851,
+    "lon": 44.93838
+  },
+  {
+    "name": "Artsvaberd",
+    "lat": 40.83947,
+    "lon": 45.47033
+  },
+  {
+    "name": "Lernagog",
+    "lat": 40.24011,
+    "lon": 43.87102
+  },
+  {
+    "name": "Aruch",
+    "lat": 40.28749,
+    "lon": 44.07798
+  },
+  {
+    "name": "Nor Yerznka",
+    "lat": 40.30011,
+    "lon": 44.38892
+  },
+  {
+    "name": "Sasunik",
+    "lat": 40.25012,
+    "lon": 44.34448
+  },
+  {
+    "name": "Zovuni",
+    "lat": 40.23307,
+    "lon": 44.51129
+  },
+  {
+    "name": "Kasakh",
+    "lat": 40.23555,
+    "lon": 44.45162
+  },
+  {
+    "name": "Baghramyan",
+    "lat": 40.19608,
+    "lon": 43.85409
+  },
+  {
+    "name": "Myasnikyan",
+    "lat": 40.18048,
+    "lon": 43.91949
+  },
+  {
+    "name": "Hushakert",
+    "lat": 40.08331,
+    "lon": 43.93048
+  },
+  {
+    "name": "Lenughi",
+    "lat": 40.12512,
+    "lon": 43.96393
+  },
+  {
+    "name": "Zartonk",
+    "lat": 40.10828,
+    "lon": 44.16388
+  },
+  {
+    "name": "Metsamor",
+    "lat": 40.14459,
+    "lon": 44.11484
+  },
+  {
+    "name": "Gay",
+    "lat": 40.08444,
+    "lon": 44.30528
+  },
+  {
+    "name": "Baghramyan",
+    "lat": 40.19324,
+    "lon": 44.36934
+  },
+  {
+    "name": "Musaler",
+    "lat": 40.1557,
+    "lon": 44.37793
+  },
+  {
+    "name": "Darakert",
+    "lat": 40.10553,
+    "lon": 44.41388
+  },
+  {
+    "name": "Dashtavan",
+    "lat": 40.1001,
+    "lon": 44.39172
+  },
+  {
+    "name": "Nizami",
+    "lat": 40.09168,
+    "lon": 44.4057
+  },
+  {
+    "name": "Ayntap",
+    "lat": 40.09659,
+    "lon": 44.4646
+  },
+  {
+    "name": "Masis",
+    "lat": 39.99772,
+    "lon": 44.49349
+  },
+  {
+    "name": "Geghhovit",
+    "lat": 40.10479,
+    "lon": 45.2855
+  },
+  {
+    "name": "Taronik",
+    "lat": 40.13367,
+    "lon": 44.19957
+  },
+  {
+    "name": "Aratashen",
+    "lat": 40.12824,
+    "lon": 44.22803
+  },
+  {
+    "name": "Aknashen",
+    "lat": 40.09275,
+    "lon": 44.29157
+  },
+  {
+    "name": "Haykashen",
+    "lat": 40.07233,
+    "lon": 44.30829
+  },
+  {
+    "name": "Hovtashat",
+    "lat": 40.09729,
+    "lon": 44.34448
+  },
+  {
+    "name": "Sayat-Nova",
+    "lat": 40.07507,
+    "lon": 44.40008
+  },
+  {
+    "name": "Voskehat",
+    "lat": 40.14172,
+    "lon": 44.33069
+  },
+  {
+    "name": "Griboyedov",
+    "lat": 40.11307,
+    "lon": 44.27169
+  },
+  {
+    "name": "Amberd",
+    "lat": 40.24177,
+    "lon": 44.27128
+  },
+  {
+    "name": "Aygek",
+    "lat": 40.1889,
+    "lon": 44.38611
+  },
+  {
+    "name": "Ferik",
+    "lat": 40.1874,
+    "lon": 44.20952
+  },
+  {
+    "name": "Nor Yedesia",
+    "lat": 40.22229,
+    "lon": 44.13348
+  },
+  {
+    "name": "Nor Artamet",
+    "lat": 40.30046,
+    "lon": 44.55787
+  },
+  {
+    "name": "Tairov",
+    "lat": 40.16078,
+    "lon": 44.43435
+  },
+  {
+    "name": "Verin Ptghni",
+    "lat": 40.24387,
+    "lon": 44.5741
+  },
+  {
+    "name": "Hovtashen",
+    "lat": 40.02508,
+    "lon": 44.45007
+  },
+  {
+    "name": "Dimitrov",
+    "lat": 40.00848,
+    "lon": 44.4917
+  },
+  {
+    "name": "Mrgavet",
+    "lat": 40.02789,
+    "lon": 44.48328
+  },
+  {
+    "name": "Arevabuyr",
+    "lat": 40.03607,
+    "lon": 44.46948
+  },
+  {
+    "name": "Nor Kyurin",
+    "lat": 40.07386,
+    "lon": 44.49731
+  },
+  {
+    "name": "Getapnya",
+    "lat": 40.1381,
+    "lon": 44.42795
+  },
+  {
+    "name": "Lanjazat",
+    "lat": 40.06102,
+    "lon": 44.57544
+  },
+  {
+    "name": "Erebuni",
+    "lat": 40.13309,
+    "lon": 44.53009
+  },
+  {
+    "name": "Nor Nork",
+    "lat": 40.19661,
+    "lon": 44.5669
+  },
+  {
+    "name": "Nork-Marash",
+    "lat": 40.17417,
+    "lon": 44.54083
+  },
+  {
+    "name": "Ajapnyak",
+    "lat": 40.19917,
+    "lon": 44.47056
+  },
+  {
+    "name": "Lusakunk",
+    "lat": 40.1778,
+    "lon": 45.69137
+  },
+  {
+    "name": "Kanaker-Zeytun",
+    "lat": 40.22,
+    "lon": 44.53833
+  },
+  {
+    "name": "Narek",
+    "lat": 40.00041,
+    "lon": 44.66482
+  },
+  {
+    "name": "Vanand",
+    "lat": 40.10307,
+    "lon": 43.81506
+  },
+  {
+    "name": "Noravan",
+    "lat": 40.17244,
+    "lon": 44.02979
+  },
+  {
+    "name": "Khanjyan",
+    "lat": 40.18742,
+    "lon": 43.97718
+  },
+  {
+    "name": "Nor Kesaria",
+    "lat": 40.05941,
+    "lon": 43.90725
+  },
+  {
+    "name": "Malatia-Sebastia",
+    "lat": 40.17396,
+    "lon": 44.4457
+  },
+  {
+    "name": "Kentron",
+    "lat": 40.17806,
+    "lon": 44.51303
+  },
+  {
+    "name": "Shenik",
+    "lat": 40.213,
+    "lon": 43.77033
+  },
+  {
+    "name": "Aygevan",
+    "lat": 40.14172,
+    "lon": 43.9751
+  },
+  {
+    "name": "Araks",
+    "lat": 40.09729,
+    "lon": 43.95569
+  },
+  {
+    "name": "Shengavit",
+    "lat": 40.1557,
+    "lon": 44.4779
+  },
+  {
+    "name": "Arevut",
+    "lat": 40.36394,
+    "lon": 43.81025
+  },
+  {
+    "name": "Nor Artagers",
+    "lat": 40.06952,
+    "lon": 44.00568
+  },
+  {
+    "name": "Norapat",
+    "lat": 40.14172,
+    "lon": 44.03332
+  },
+  {
+    "name": "Jrarbi",
+    "lat": 40.08738,
+    "lon": 44.23995
+  },
+  {
+    "name": "Lernahovit",
+    "lat": 41.1619,
+    "lon": 44.36979
+  },
+  {
+    "name": "Armavir",
+    "lat": 40.08298,
+    "lon": 44.05777
+  },
+  {
+    "name": "Arabkir",
+    "lat": 40.20624,
+    "lon": 44.50365
+  },
+  {
+    "name": "Sombo",
+    "lat": -8.74482,
+    "lon": 20.98344
+  },
+  {
+    "name": "Saurimo",
+    "lat": -9.66078,
+    "lon": 20.39155
+  },
+  {
+    "name": "Muriege",
+    "lat": -9.90719,
+    "lon": 21.21463
+  },
+  {
+    "name": "Mona Quimbundo",
+    "lat": -9.91642,
+    "lon": 20.01095
+  },
+  {
+    "name": "Luia",
+    "lat": -8.16981,
+    "lon": 21.55164
+  },
+  {
+    "name": "Lucapa",
+    "lat": -8.41915,
+    "lon": 20.74466
+  },
+  {
+    "name": "Lóvua",
+    "lat": -7.34225,
+    "lon": 20.17227
+  },
+  {
+    "name": "Dundo",
+    "lat": -7.36643,
+    "lon": 20.81557
+  },
+  {
+    "name": "Chitato",
+    "lat": -7.34469,
+    "lon": 20.82008
+  },
+  {
+    "name": "Chitato",
+    "lat": -7.3,
+    "lon": 20.73333
+  },
+  {
+    "name": "Chiluage",
+    "lat": -9.51944,
+    "lon": 21.79553
+  },
+  {
+    "name": "Cassanguidi",
+    "lat": -7.48367,
+    "lon": 21.30339
+  },
+  {
+    "name": "Capaia",
+    "lat": -8.33569,
+    "lon": 20.21724
+  },
+  {
+    "name": "Canzar",
+    "lat": -7.62345,
+    "lon": 21.56274
+  },
+  {
+    "name": "Camissombo",
+    "lat": -8.15633,
+    "lon": 20.65638
+  },
+  {
+    "name": "Caita",
+    "lat": -7.80473,
+    "lon": 20.70008
+  },
+  {
+    "name": "Cachimo",
+    "lat": -8.35464,
+    "lon": 21.3304
+  },
+  {
+    "name": "Xamavera",
+    "lat": -17.90497,
+    "lon": 20.44034
+  },
+  {
+    "name": "Sessa",
+    "lat": -13.91287,
+    "lon": 20.79593
+  },
+  {
+    "name": "Rivungo",
+    "lat": -16.33422,
+    "lon": 22.03579
+  },
+  {
+    "name": "Ninda",
+    "lat": -14.80669,
+    "lon": 21.38364
+  },
+  {
+    "name": "Mussuma Mitete",
+    "lat": -14.20106,
+    "lon": 21.91051
+  },
+  {
+    "name": "Muié",
+    "lat": -14.35605,
+    "lon": 20.41184
+  },
+  {
+    "name": "Mucusso",
+    "lat": -18.02078,
+    "lon": 21.42566
+  },
+  {
+    "name": "Muconda",
+    "lat": -10.59236,
+    "lon": 21.31805
+  },
+  {
+    "name": "Mavinga",
+    "lat": -15.79347,
+    "lon": 20.36374
+  },
+  {
+    "name": "Macondo",
+    "lat": -12.58302,
+    "lon": 23.75759
+  },
+  {
+    "name": "Luvuei",
+    "lat": -13.07299,
+    "lon": 21.16568
+  },
+  {
+    "name": "Lutuai",
+    "lat": -12.65836,
+    "lon": 20.12994
+  },
+  {
+    "name": "Lutembo",
+    "lat": -13.48665,
+    "lon": 21.37474
+  },
+  {
+    "name": "Cameia",
+    "lat": -11.55768,
+    "lon": 20.78096
+  },
+  {
+    "name": "Lumbala",
+    "lat": -14.10165,
+    "lon": 21.43531
+  },
+  {
+    "name": "Lumbala Caquengue",
+    "lat": -12.64108,
+    "lon": 22.58716
+  },
+  {
+    "name": "Luiana",
+    "lat": -17.50846,
+    "lon": 22.72938
+  },
+  {
+    "name": "Luengue",
+    "lat": -16.70193,
+    "lon": 20.25794
+  },
+  {
+    "name": "Lucusse",
+    "lat": -12.52457,
+    "lon": 20.81903
+  },
+  {
+    "name": "Luau",
+    "lat": -10.70727,
+    "lon": 22.22466
+  },
+  {
+    "name": "Cassongo",
+    "lat": -12.11029,
+    "lon": 20.29323
+  },
+  {
+    "name": "Luacano",
+    "lat": -11.21762,
+    "lon": 21.64531
+  },
+  {
+    "name": "Lóvua do Zambeze",
+    "lat": -11.55572,
+    "lon": 23.54642
+  },
+  {
+    "name": "Léua",
+    "lat": -11.65753,
+    "lon": 20.44772
+  },
+  {
+    "name": "Lago Dilolo",
+    "lat": -11.50438,
+    "lon": 22.01459
+  },
+  {
+    "name": "Nana Candundo",
+    "lat": -11.5158,
+    "lon": 23.01579
+  },
+  {
+    "name": "Jamba",
+    "lat": -17.5,
+    "lon": 22.66667
+  },
+  {
+    "name": "Cameia",
+    "lat": -11.69055,
+    "lon": 20.83922
+  },
+  {
+    "name": "Dirico",
+    "lat": -17.98378,
+    "lon": 20.77762
+  },
+  {
+    "name": "Dala",
+    "lat": -11.03333,
+    "lon": 20.2
+  },
+  {
+    "name": "Cutuile",
+    "lat": -15.11873,
+    "lon": 20.99865
+  },
+  {
+    "name": "Cunjamba",
+    "lat": -15.37155,
+    "lon": 20.13923
+  },
+  {
+    "name": "Chiúme",
+    "lat": -15.13562,
+    "lon": 21.17598
+  },
+  {
+    "name": "Cazombo",
+    "lat": -11.89914,
+    "lon": 22.90216
+  },
+  {
+    "name": "Cazage",
+    "lat": -11.06715,
+    "lon": 20.70148
+  },
+  {
+    "name": "Cassamba",
+    "lat": -13.13401,
+    "lon": 20.29864
+  },
+  {
+    "name": "Cassai-Sul",
+    "lat": -10.58891,
+    "lon": 21.96974
+  },
+  {
+    "name": "Cangombe",
+    "lat": -14.43524,
+    "lon": 20.03532
+  },
+  {
+    "name": "Camanongue",
+    "lat": -11.4361,
+    "lon": 20.16459
+  },
+  {
+    "name": "Calunda",
+    "lat": -12.12213,
+    "lon": 23.47877
+  },
+  {
+    "name": "Caianda",
+    "lat": -11.00625,
+    "lon": 23.53118
+  },
+  {
+    "name": "Zenza do Itombe",
+    "lat": -9.28726,
+    "lon": 14.21138
+  },
+  {
+    "name": "Zala",
+    "lat": -7.83837,
+    "lon": 14.06028
+  },
+  {
+    "name": "Nzagi",
+    "lat": -8.38549,
+    "lon": 15.30126
+  },
+  {
+    "name": "Xinge",
+    "lat": -9.77609,
+    "lon": 19.13644
+  },
+  {
+    "name": "Xandel",
+    "lat": -9.3864,
+    "lon": 17.19425
+  },
+  {
+    "name": "Xá Muteba",
+    "lat": -9.52337,
+    "lon": 17.80839
+  },
+  {
+    "name": "Viana",
+    "lat": -8.90553,
+    "lon": 13.37499
+  },
+  {
+    "name": "Uíge",
+    "lat": -7.60874,
+    "lon": 15.06131
+  },
+  {
+    "name": "Úcua",
+    "lat": -8.65157,
+    "lon": 14.15653
+  },
+  {
+    "name": "Uamba",
+    "lat": -7.31992,
+    "lon": 16.1671
+  },
+  {
+    "name": "Nsosso",
+    "lat": -6.89832,
+    "lon": 15.31704
+  },
+  {
+    "name": "Tombôco",
+    "lat": -6.80517,
+    "lon": 13.33017
+  },
+  {
+    "name": "Terreiro",
+    "lat": -8.43239,
+    "lon": 15.10648
+  },
+  {
+    "name": "Tango",
+    "lat": -8.09419,
+    "lon": 15.6349
+  },
+  {
+    "name": "Tando Zinze",
+    "lat": -5.36667,
+    "lon": 12.5
+  },
+  {
+    "name": "Tabi",
+    "lat": -8.17968,
+    "lon": 13.35709
+  },
+  {
+    "name": "Soyo",
+    "lat": -6.1349,
+    "lon": 12.36894
+  },
+  {
+    "name": "Soqueco",
+    "lat": -9.26243,
+    "lon": 15.80962
+  },
+  {
+    "name": "Songo",
+    "lat": -7.35207,
+    "lon": 14.84629
+  },
+  {
+    "name": "Sanza Pombo",
+    "lat": -7.31473,
+    "lon": 16.0024
+  },
+  {
+    "name": "Milunga",
+    "lat": -6.92489,
+    "lon": 16.34934
+  },
+  {
+    "name": "Samba Lucala",
+    "lat": -8.98994,
+    "lon": 15.58408
+  },
+  {
+    "name": "Samba Cajú",
+    "lat": -8.76217,
+    "lon": 15.4078
+  },
+  {
+    "name": "Sacandica",
+    "lat": -5.97785,
+    "lon": 15.9571
+  },
+  {
+    "name": "Quixico",
+    "lat": -7.98559,
+    "lon": 14.4198
+  },
+  {
+    "name": "Quisseque",
+    "lat": -7.87903,
+    "lon": 15.21566
+  },
+  {
+    "name": "Quiquiemba",
+    "lat": -8.3377,
+    "lon": 14.9071
+  },
+  {
+    "name": "Quipedro",
+    "lat": -6.89604,
+    "lon": 15.87943
+  },
+  {
+    "name": "Quinzau",
+    "lat": -6.86869,
+    "lon": 12.7572
+  },
+  {
+    "name": "Quinguengue",
+    "lat": -7.63968,
+    "lon": 16.95752
+  },
+  {
+    "name": "Quimbele",
+    "lat": -6.52334,
+    "lon": 16.21625
+  },
+  {
+    "name": "Quilombo quía Puto",
+    "lat": -9.08299,
+    "lon": 14.71292
+  },
+  {
+    "name": "Quilombo dos Dembos",
+    "lat": -8.91023,
+    "lon": 14.7248
+  },
+  {
+    "name": "São Pedro da Quilemba",
+    "lat": -9.68346,
+    "lon": 14.79116
+  },
+  {
+    "name": "Quihuhu",
+    "lat": -7.75371,
+    "lon": 16.59221
+  },
+  {
+    "name": "Quifangondo",
+    "lat": -8.76514,
+    "lon": 13.4331
+  },
+  {
+    "name": "Quicunzo",
+    "lat": -8.18193,
+    "lon": 14.45127
+  },
+  {
+    "name": "Quiculungo",
+    "lat": -8.51929,
+    "lon": 15.31155
+  },
+  {
+    "name": "Quicabo",
+    "lat": -8.30899,
+    "lon": 13.83204
+  },
+  {
+    "name": "Quibocolo",
+    "lat": -6.27441,
+    "lon": 15.06746
+  },
+  {
+    "name": "Quibaxe",
+    "lat": -8.50055,
+    "lon": 14.58589
+  },
+  {
+    "name": "Quiangombe",
+    "lat": -9.07712,
+    "lon": 15.25318
+  },
+  {
+    "name": "Quiage",
+    "lat": -8.50671,
+    "lon": 14.94982
+  },
+  {
+    "name": "Quêssua",
+    "lat": -9.47115,
+    "lon": 16.29262
+  },
+  {
+    "name": "Quêlo",
+    "lat": -6.44463,
+    "lon": 12.7411
+  },
+  {
+    "name": "Quela",
+    "lat": -9.2625,
+    "lon": 17.07148
+  },
+  {
+    "name": "Puri",
+    "lat": -7.69468,
+    "lon": 15.65416
+  },
+  {
+    "name": "Pungo a Ndongo",
+    "lat": -9.66952,
+    "lon": 15.58926
+  },
+  {
+    "name": "Piri",
+    "lat": -8.53412,
+    "lon": 14.43555
+  },
+  {
+    "name": "Pedra do Feitiço",
+    "lat": -5.91869,
+    "lon": 12.96274
+  },
+  {
+    "name": "Pango Aluquém",
+    "lat": -8.71311,
+    "lon": 14.46292
+  },
+  {
+    "name": "N'zeto",
+    "lat": -7.228,
+    "lon": 12.86956
+  },
+  {
+    "name": "Ambiula",
+    "lat": -7.44488,
+    "lon": 14.64858
+  },
+  {
+    "name": "Nóqui",
+    "lat": -5.87503,
+    "lon": 13.4322
+  },
+  {
+    "name": "Negage",
+    "lat": -7.75938,
+    "lon": 15.2722
+  },
+  {
+    "name": "Necuto",
+    "lat": -4.95,
+    "lon": 12.61667
+  },
+  {
+    "name": "N'dalatando",
+    "lat": -9.29782,
+    "lon": 14.91162
+  },
+  {
+    "name": "Muxima",
+    "lat": -9.51994,
+    "lon": 13.95805
+  },
+  {
+    "name": "Muxaluando",
+    "lat": -8.12307,
+    "lon": 14.28838
+  },
+  {
+    "name": "Muvulege",
+    "lat": -8.98335,
+    "lon": 18.76788
+  },
+  {
+    "name": "Musserra",
+    "lat": -7.61513,
+    "lon": 13.03506
+  },
+  {
+    "name": "Mussende",
+    "lat": -10.5143,
+    "lon": 16.0199
+  },
+  {
+    "name": "Muquixe",
+    "lat": -9.5,
+    "lon": 16.65
+  },
+  {
+    "name": "Mufuma",
+    "lat": -9.10708,
+    "lon": 17.04883
+  },
+  {
+    "name": "Mucaba",
+    "lat": -7.26171,
+    "lon": 15.07825
+  },
+  {
+    "name": "Milando",
+    "lat": -8.81503,
+    "lon": 17.55458
+  },
+  {
+    "name": "Miconje",
+    "lat": -4.45,
+    "lon": 12.88333
+  },
+  {
+    "name": "Micanda",
+    "lat": -8.51445,
+    "lon": 16.36386
+  },
+  {
+    "name": "Mpala",
+    "lat": -6.13972,
+    "lon": 13.74172
+  },
+  {
+    "name": "Mbanza Kongo",
+    "lat": -6.26667,
+    "lon": 14.23833
+  },
+  {
+    "name": "Mateus",
+    "lat": -7.57289,
+    "lon": 15.12065
+  },
+  {
+    "name": "Massau",
+    "lat": -7.23056,
+    "lon": 16.92077
+  },
+  {
+    "name": "Massango",
+    "lat": -8.0338,
+    "lon": 16.3429
+  },
+  {
+    "name": "Massangano",
+    "lat": -9.6284,
+    "lon": 14.2575
+  },
+  {
+    "name": "Massabi",
+    "lat": -4.96667,
+    "lon": 12.08333
+  },
+  {
+    "name": "Marimba",
+    "lat": -8.35998,
+    "lon": 17.02277
+  },
+  {
+    "name": "Maquela do Zombo",
+    "lat": -6.05716,
+    "lon": 15.10971
+  },
+  {
+    "name": "Mangando",
+    "lat": -8.04728,
+    "lon": 17.12713
+  },
+  {
+    "name": "Malembo",
+    "lat": -5.33732,
+    "lon": 12.18759
+  },
+  {
+    "name": "Malanje",
+    "lat": -9.54015,
+    "lon": 16.34096
+  },
+  {
+    "name": "Maianga",
+    "lat": -8.84693,
+    "lon": 13.23698
+  },
+  {
+    "name": "Madimba",
+    "lat": -6.56728,
+    "lon": 14.36847
+  },
+  {
+    "name": "Macolo",
+    "lat": -7.08487,
+    "lon": 16.72908
+  },
+  {
+    "name": "Macocola",
+    "lat": -6.98306,
+    "lon": 16.13525
+  },
+  {
+    "name": "Mabubas",
+    "lat": -8.52432,
+    "lon": 13.68622
+  },
+  {
+    "name": "Mabaia",
+    "lat": -6.95808,
+    "lon": 14.79173
+  },
+  {
+    "name": "Luvo",
+    "lat": -5.84925,
+    "lon": 14.08419
+  },
+  {
+    "name": "Luvaca",
+    "lat": -5.98333,
+    "lon": 14.76667
+  },
+  {
+    "name": "Luremo",
+    "lat": -8.51504,
+    "lon": 17.82743
+  },
+  {
+    "name": "Luinga",
+    "lat": -8.46753,
+    "lon": 15.60871
+  },
+  {
+    "name": "Lufico",
+    "lat": -6.37092,
+    "lon": 13.50602
+  },
+  {
+    "name": "Lucala",
+    "lat": -9.27268,
+    "lon": 15.25206
+  },
+  {
+    "name": "Lubalo",
+    "lat": -9.15445,
+    "lon": 19.28136
+  },
+  {
+    "name": "Luangue",
+    "lat": -9.53973,
+    "lon": 19.61014
+  },
+  {
+    "name": "Luanda",
+    "lat": -8.83682,
+    "lon": 13.23432
+  },
+  {
+    "name": "Luali",
+    "lat": -5.09142,
+    "lon": 12.47432
+  },
+  {
+    "name": "Lombe",
+    "lat": -9.48718,
+    "lon": 16.15256
+  },
+  {
+    "name": "Lêmboa",
+    "lat": -6.84977,
+    "lon": 14.91941
+  },
+  {
+    "name": "Lemba",
+    "lat": -8.77452,
+    "lon": 17.2435
+  },
+  {
+    "name": "Kunda dya Baze",
+    "lat": -8.90769,
+    "lon": 17.05339
+  },
+  {
+    "name": "Quindeje",
+    "lat": -7.15648,
+    "lon": 13.63689
+  },
+  {
+    "name": "Iongo",
+    "lat": -9.20551,
+    "lon": 17.74898
+  },
+  {
+    "name": "Inhuca",
+    "lat": -4.85,
+    "lon": 12.4
+  },
+  {
+    "name": "Icoca",
+    "lat": -6.19901,
+    "lon": 16.1959
+  },
+  {
+    "name": "Benfica",
+    "lat": -8.94432,
+    "lon": 13.16431
+  },
+  {
+    "name": "Gombe",
+    "lat": -8.12439,
+    "lon": 14.29081
+  },
+  {
+    "name": "Golungo Alto",
+    "lat": -9.13333,
+    "lon": 14.76667
+  },
+  {
+    "name": "Funda",
+    "lat": -8.84379,
+    "lon": 13.54805
+  },
+  {
+    "name": "Dondo",
+    "lat": -9.68456,
+    "lon": 14.42788
+  },
+  {
+    "name": "Dondo",
+    "lat": -9.05,
+    "lon": 15.31667
+  },
+  {
+    "name": "Dombo wa Zanga",
+    "lat": -8.55624,
+    "lon": 15.88568
+  },
+  {
+    "name": "Dinge",
+    "lat": -5,
+    "lon": 12.33333
+  },
+  {
+    "name": "Dimuca",
+    "lat": -7.88705,
+    "lon": 15.5065
+  },
+  {
+    "name": "Demba Chio",
+    "lat": -9.85234,
+    "lon": 14.03739
+  },
+  {
+    "name": "Dange ya Menha",
+    "lat": -9.53172,
+    "lon": 14.65325
+  },
+  {
+    "name": "Quitexe",
+    "lat": -7.94014,
+    "lon": 15.04061
+  },
+  {
+    "name": "Dambi",
+    "lat": -7.76784,
+    "lon": 15.17279
+  },
+  {
+    "name": "Damba",
+    "lat": -6.67868,
+    "lon": 15.13128
+  },
+  {
+    "name": "Cünga diá Samba",
+    "lat": -8.09635,
+    "lon": 14.95233
+  },
+  {
+    "name": "Culamagia",
+    "lat": -9.8038,
+    "lon": 16.8967
+  },
+  {
+    "name": "Cuímba",
+    "lat": -6.12085,
+    "lon": 14.62086
+  },
+  {
+    "name": "Cuilo Pombo",
+    "lat": -7.20344,
+    "lon": 15.72256
+  },
+  {
+    "name": "Cuilo Futa",
+    "lat": -6.42505,
+    "lon": 15.72873
+  },
+  {
+    "name": "Cuilo",
+    "lat": -8.23619,
+    "lon": 19.52566
+  },
+  {
+    "name": "Cuango-Luzamba",
+    "lat": -9.14583,
+    "lon": 18.04453
+  },
+  {
+    "name": "Cuale",
+    "lat": -8.3542,
+    "lon": 16.15998
+  },
+  {
+    "name": "Coxe",
+    "lat": -8.47825,
+    "lon": 14.7902
+  },
+  {
+    "name": "Cêrca",
+    "lat": -9.05886,
+    "lon": 14.5688
+  },
+  {
+    "name": "Cazombo",
+    "lat": -8.73204,
+    "lon": 15.37124
+  },
+  {
+    "name": "Caxito",
+    "lat": -8.57848,
+    "lon": 13.66425
+  },
+  {
+    "name": "Caxinga",
+    "lat": -9.5437,
+    "lon": 17.02021
+  },
+  {
+    "name": "Cavunga",
+    "lat": -8.9233,
+    "lon": 14.65251
+  },
+  {
+    "name": "Caungula",
+    "lat": -8.4223,
+    "lon": 18.63557
+  },
+  {
+    "name": "Catete",
+    "lat": -9.10567,
+    "lon": 13.68816
+  },
+  {
+    "name": "Cateco Cangola",
+    "lat": -8.45986,
+    "lon": 15.82614
+  },
+  {
+    "name": "Cassoneca",
+    "lat": -9.24347,
+    "lon": 13.85292
+  },
+  {
+    "name": "Caribo",
+    "lat": -9.65475,
+    "lon": 16.6681
+  },
+  {
+    "name": "Cariamba",
+    "lat": -8.59871,
+    "lon": 15.19786
+  },
+  {
+    "name": "Capenda Camulemba",
+    "lat": -9.41818,
+    "lon": 18.43533
+  },
+  {
+    "name": "Canhoca",
+    "lat": -9.25,
+    "lon": 14.68333
+  },
+  {
+    "name": "Cangola",
+    "lat": -7.95934,
+    "lon": 15.86431
+  },
+  {
+    "name": "Cangandala",
+    "lat": -9.78333,
+    "lon": 16.43333
+  },
+  {
+    "name": "Canacassala",
+    "lat": -8.16263,
+    "lon": 14.11663
+  },
+  {
+    "name": "Cambondo",
+    "lat": -9.16273,
+    "lon": 14.66393
+  },
+  {
+    "name": "Cambamba",
+    "lat": -8.16579,
+    "lon": 14.76537
+  },
+  {
+    "name": "Camaxilo",
+    "lat": -8.3383,
+    "lon": 18.91055
+  },
+  {
+    "name": "Camatambo",
+    "lat": -6.5054,
+    "lon": 15.31514
+  },
+  {
+    "name": "Camame",
+    "lat": -8.98772,
+    "lon": 14.99133
+  },
+  {
+    "name": "Camabatela",
+    "lat": -8.18812,
+    "lon": 15.37495
+  },
+  {
+    "name": "Calumbo",
+    "lat": -9.14692,
+    "lon": 13.41936
+  },
+  {
+    "name": "Cuango Calumbo",
+    "lat": -7.67712,
+    "lon": 15.10682
+  },
+  {
+    "name": "Caluca",
+    "lat": -6.78315,
+    "lon": 14.1123
+  },
+  {
+    "name": "Caluango",
+    "lat": -8.26831,
+    "lon": 19.69938
+  },
+  {
+    "name": "Calandula",
+    "lat": -9.08981,
+    "lon": 15.95382
+  },
+  {
+    "name": "Caiongo",
+    "lat": -7.73927,
+    "lon": 15.91288
+  },
+  {
+    "name": "Cage Mazumbo",
+    "lat": -8.29968,
+    "lon": 14.34494
+  },
+  {
+    "name": "Cacuso",
+    "lat": -9.42102,
+    "lon": 15.74668
+  },
+  {
+    "name": "Caculo Cabaça",
+    "lat": -8.7547,
+    "lon": 15.27112
+  },
+  {
+    "name": "Caculo Cahango",
+    "lat": -9.30063,
+    "lon": 14.06824
+  },
+  {
+    "name": "Caculama",
+    "lat": -9.48333,
+    "lon": 16.85
+  },
+  {
+    "name": "Cacuaco",
+    "lat": -8.7798,
+    "lon": 13.37478
+  },
+  {
+    "name": "Cacongo",
+    "lat": -5.23864,
+    "lon": 12.14428
+  },
+  {
+    "name": "Cabuta",
+    "lat": -9.83633,
+    "lon": 14.86325
+  },
+  {
+    "name": "Cabombo",
+    "lat": -8.21012,
+    "lon": 16.63593
+  },
+  {
+    "name": "Cabo Ledo",
+    "lat": -9.65556,
+    "lon": 13.23917
+  },
+  {
+    "name": "Cabiri",
+    "lat": -8.92211,
+    "lon": 13.65878
+  },
+  {
+    "name": "Cabinda",
+    "lat": -5.56198,
+    "lon": 12.19476
+  },
+  {
+    "name": "Bungo",
+    "lat": -7.43956,
+    "lon": 15.38524
+  },
+  {
+    "name": "Bula Atumba",
+    "lat": -8.67417,
+    "lon": 14.797
+  },
+  {
+    "name": "Buenga-Sul",
+    "lat": -6.94804,
+    "lon": 15.86225
+  },
+  {
+    "name": "Nova Esperança",
+    "lat": -6.73303,
+    "lon": 15.88822
+  },
+  {
+    "name": "Buela",
+    "lat": -5.91667,
+    "lon": 14.55
+  },
+  {
+    "name": "Buco Zau",
+    "lat": -4.76667,
+    "lon": 12.55
+  },
+  {
+    "name": "Bom Jesus",
+    "lat": -9.16667,
+    "lon": 13.56667
+  },
+  {
+    "name": "Bolongongo",
+    "lat": -8.46448,
+    "lon": 15.2482
+  },
+  {
+    "name": "Bindo",
+    "lat": -8.15334,
+    "lon": 15.2099
+  },
+  {
+    "name": "Béu",
+    "lat": -6.23047,
+    "lon": 15.46687
+  },
+  {
+    "name": "Bengo",
+    "lat": -8.23577,
+    "lon": 15.88785
+  },
+  {
+    "name": "Bembe",
+    "lat": -7.02893,
+    "lon": 14.30681
+  },
+  {
+    "name": "Cambo Suinginge",
+    "lat": -8.81189,
+    "lon": 16.78557
+  },
+  {
+    "name": "Belize",
+    "lat": -4.65,
+    "lon": 12.76667
+  },
+  {
+    "name": "Bela Vista",
+    "lat": -7.81165,
+    "lon": 13.79888
+  },
+  {
+    "name": "Barra do Dande",
+    "lat": -8.47175,
+    "lon": 13.37011
+  },
+  {
+    "name": "Barra do Cuanza",
+    "lat": -9.30864,
+    "lon": 13.13714
+  },
+  {
+    "name": "Lucunga",
+    "lat": -7.56844,
+    "lon": 15.27539
+  },
+  {
+    "name": "Banza Damba",
+    "lat": -6.88831,
+    "lon": 15.01522
+  },
+  {
+    "name": "Mbanji ya Ngola",
+    "lat": -8.4381,
+    "lon": 16.66977
+  },
+  {
+    "name": "Banga",
+    "lat": -8.73013,
+    "lon": 15.1669
+  },
+  {
+    "name": "Bailundo",
+    "lat": -9.57499,
+    "lon": 15.99442
+  },
+  {
+    "name": "Ambriz",
+    "lat": -7.84632,
+    "lon": 13.10784
+  },
+  {
+    "name": "Alfândega",
+    "lat": -7.53706,
+    "lon": 15.83843
+  },
+  {
+    "name": "Aldeía Nova",
+    "lat": -8.61481,
+    "lon": 15.10991
+  },
+  {
+    "name": "Gama",
+    "lat": -8.5675,
+    "lon": 13.47639
+  },
+  {
+    "name": "Cazenga",
+    "lat": -8.83796,
+    "lon": 13.28399
+  },
+  {
+    "name": "Golfe",
+    "lat": -8.86639,
+    "lon": 13.26173
+  },
+  {
+    "name": "Camama",
+    "lat": -8.93611,
+    "lon": 13.26518
+  },
+  {
+    "name": "Mussulo",
+    "lat": -8.94474,
+    "lon": 13.07529
+  },
+  {
+    "name": "Talatona",
+    "lat": -8.91783,
+    "lon": 13.18562
+  },
+  {
+    "name": "Cambaxe",
+    "lat": -9.40488,
+    "lon": 16.48516
+  },
+  {
+    "name": "Buco",
+    "lat": -9.55833,
+    "lon": 16.14639
+  },
+  {
+    "name": "Xassengue",
+    "lat": -10.45923,
+    "lon": 18.53331
+  },
+  {
+    "name": "Xangongo",
+    "lat": -16.7444,
+    "lon": 14.97494
+  },
+  {
+    "name": "Alto Hama",
+    "lat": -12.23333,
+    "lon": 15.55
+  },
+  {
+    "name": "Waku Kungo",
+    "lat": -11.35669,
+    "lon": 15.11719
+  },
+  {
+    "name": "Virei",
+    "lat": -15.727,
+    "lon": 12.94961
+  },
+  {
+    "name": "Ussoque",
+    "lat": -12.35362,
+    "lon": 15.10222
+  },
+  {
+    "name": "Umpulo",
+    "lat": -12.70392,
+    "lon": 17.6912
+  },
+  {
+    "name": "Ucuma",
+    "lat": -12.96121,
+    "lon": 15.05958
+  },
+  {
+    "name": "Ucu Seles",
+    "lat": -11.41237,
+    "lon": 14.30663
+  },
+  {
+    "name": "Tômbua",
+    "lat": -15.80394,
+    "lon": 11.84485
+  },
+  {
+    "name": "Alto Cuito",
+    "lat": -13.43333,
+    "lon": 18.86667
+  },
+  {
+    "name": "Chinjenje",
+    "lat": -12.82494,
+    "lon": 14.92823
+  },
+  {
+    "name": "Sumbe",
+    "lat": -11.20605,
+    "lon": 13.84371
+  },
+  {
+    "name": "Soma Cuanza",
+    "lat": -13.5055,
+    "lon": 17.36439
+  },
+  {
+    "name": "Savate",
+    "lat": -16.83338,
+    "lon": 17.96231
+  },
+  {
+    "name": "Sautar",
+    "lat": -11.18552,
+    "lon": 18.44084
+  },
+  {
+    "name": "Sanga",
+    "lat": -11.12869,
+    "lon": 15.42638
+  },
+  {
+    "name": "Sande",
+    "lat": -12.30569,
+    "lon": 17.35035
+  },
+  {
+    "name": "Sambo",
+    "lat": -13.05934,
+    "lon": 16.11992
+  },
+  {
+    "name": "Rito",
+    "lat": -16.69198,
+    "lon": 19.08834
+  },
+  {
+    "name": "Ringoma",
+    "lat": -12.39902,
+    "lon": 17.54367
+  },
+  {
+    "name": "Quitapa",
+    "lat": -10.30066,
+    "lon": 18.19894
+  },
+  {
+    "name": "Quissongo",
+    "lat": -10.0425,
+    "lon": 15.07956
+  },
+  {
+    "name": "Cassanje",
+    "lat": -11.05782,
+    "lon": 14.95392
+  },
+  {
+    "name": "Quirimbo",
+    "lat": -10.67373,
+    "lon": 14.25832
+  },
+  {
+    "name": "Quirima",
+    "lat": -10.89535,
+    "lon": 18.08381
+  },
+  {
+    "name": "Quipungo",
+    "lat": -14.81909,
+    "lon": 14.53504
+  },
+  {
+    "name": "Quipeio",
+    "lat": -12.43333,
+    "lon": 15.5
+  },
+  {
+    "name": "Quimbango",
+    "lat": -10.96384,
+    "lon": 17.57469
+  },
+  {
+    "name": "Quilengues",
+    "lat": -14.07526,
+    "lon": 14.07642
+  },
+  {
+    "name": "Quilenda",
+    "lat": -11.46667,
+    "lon": 14.13333
+  },
+  {
+    "name": "Quihita",
+    "lat": -15.38022,
+    "lon": 13.96436
+  },
+  {
+    "name": "Quenha",
+    "lat": -10.14586,
+    "lon": 15.45353
+  },
+  {
+    "name": "Quicombo",
+    "lat": -11.31944,
+    "lon": 13.81671
+  },
+  {
+    "name": "Quibala",
+    "lat": -10.73366,
+    "lon": 14.97995
+  },
+  {
+    "name": "Porto Amboim",
+    "lat": -10.73251,
+    "lon": 13.76844
+  },
+  {
+    "name": "Pambangala",
+    "lat": -11.707,
+    "lon": 15.2486
+  },
+  {
+    "name": "Otchindjau",
+    "lat": -16.50253,
+    "lon": 13.92376
+  },
+  {
+    "name": "Ondjiva",
+    "lat": -17.06667,
+    "lon": 15.73333
+  },
+  {
+    "name": "Nharêa",
+    "lat": -11.47512,
+    "lon": 16.96496
+  },
+  {
+    "name": "Gangula",
+    "lat": -11.00531,
+    "lon": 13.91254
+  },
+  {
+    "name": "Nehone",
+    "lat": -16.63681,
+    "lon": 16.03045
+  },
+  {
+    "name": "Negola",
+    "lat": -14.14025,
+    "lon": 14.49384
+  },
+  {
+    "name": "Naulila",
+    "lat": -17.20189,
+    "lon": 14.68076
+  },
+  {
+    "name": "Nancova",
+    "lat": -16.38995,
+    "lon": 18.98676
+  },
+  {
+    "name": "Mossamedes",
+    "lat": -15.19611,
+    "lon": 12.15222
+  },
+  {
+    "name": "Namacunde",
+    "lat": -17.30632,
+    "lon": 15.84505
+  },
+  {
+    "name": "Mutumbo",
+    "lat": -13.18144,
+    "lon": 17.39704
+  },
+  {
+    "name": "Mupa",
+    "lat": -16.17679,
+    "lon": 15.74622
+  },
+  {
+    "name": "Munhango",
+    "lat": -12.15846,
+    "lon": 18.5555
+  },
+  {
+    "name": "Mungo",
+    "lat": -11.83268,
+    "lon": 16.23613
+  },
+  {
+    "name": "Munenga",
+    "lat": -10.02337,
+    "lon": 14.63706
+  },
+  {
+    "name": "Mumbué",
+    "lat": -13.89541,
+    "lon": 17.2974
+  },
+  {
+    "name": "Mumbondo",
+    "lat": -10.19916,
+    "lon": 14.12037
+  },
+  {
+    "name": "Mulondo",
+    "lat": -15.64289,
+    "lon": 15.19739
+  },
+  {
+    "name": "Mucope",
+    "lat": -16.38632,
+    "lon": 14.88779
+  },
+  {
+    "name": "Monte Belo",
+    "lat": -12.41869,
+    "lon": 14.39219
+  },
+  {
+    "name": "Môngua",
+    "lat": -16.72627,
+    "lon": 15.35487
+  },
+  {
+    "name": "Menongue",
+    "lat": -14.6585,
+    "lon": 17.69099
+  },
+  {
+    "name": "Maué",
+    "lat": -16.91506,
+    "lon": 19.31266
+  },
+  {
+    "name": "Matala",
+    "lat": -14.73272,
+    "lon": 15.03479
+  },
+  {
+    "name": "Mamué",
+    "lat": -13.79962,
+    "lon": 13.11829
+  },
+  {
+    "name": "Malengue",
+    "lat": -13.91978,
+    "lon": 16.81816
+  },
+  {
+    "name": "Luvemba",
+    "lat": -11.9557,
+    "lon": 15.44431
+  },
+  {
+    "name": "Luquembo",
+    "lat": -10.73912,
+    "lon": 17.71766
+  },
+  {
+    "name": "Lupire",
+    "lat": -14.64048,
+    "lon": 19.60348
+  },
+  {
+    "name": "Lunge",
+    "lat": -12.21462,
+    "lon": 16.10762
+  },
+  {
+    "name": "Luma Cassai",
+    "lat": -11.23196,
+    "lon": 19.78053
+  },
+  {
+    "name": "Luena",
+    "lat": -11.78333,
+    "lon": 19.91667
+  },
+  {
+    "name": "Lucira",
+    "lat": -13.8655,
+    "lon": 12.52481
+  },
+  {
+    "name": "Lúbia",
+    "lat": -11.02072,
+    "lon": 17.09554
+  },
+  {
+    "name": "Lubango",
+    "lat": -14.91717,
+    "lon": 13.4925
+  },
+  {
+    "name": "Luando",
+    "lat": -11.61512,
+    "lon": 18.46716
+  },
+  {
+    "name": "Longonjo",
+    "lat": -12.90795,
+    "lon": 15.24845
+  },
+  {
+    "name": "Longa",
+    "lat": -14.60564,
+    "lon": 18.47849
+  },
+  {
+    "name": "Londuimbali",
+    "lat": -12.23712,
+    "lon": 15.31697
+  },
+  {
+    "name": "Lola",
+    "lat": -14.30496,
+    "lon": 13.60725
+  },
+  {
+    "name": "Lobito",
+    "lat": -12.3644,
+    "lon": 13.53601
+  },
+  {
+    "name": "Lépi",
+    "lat": -12.87461,
+    "lon": 15.39322
+  },
+  {
+    "name": "Cuvango",
+    "lat": -14.46571,
+    "lon": 16.29246
+  },
+  {
+    "name": "Cuíto",
+    "lat": -12.38333,
+    "lon": 16.93333
+  },
+  {
+    "name": "Catchiungo",
+    "lat": -12.56598,
+    "lon": 16.22589
+  },
+  {
+    "name": "Jau",
+    "lat": -15.22321,
+    "lon": 13.51471
+  },
+  {
+    "name": "Jamba Mineira",
+    "lat": -14.68733,
+    "lon": 16.03419
+  },
+  {
+    "name": "Iona",
+    "lat": -16.88318,
+    "lon": 12.57034
+  },
+  {
+    "name": "Impulo",
+    "lat": -13.90155,
+    "lon": 13.67659
+  },
+  {
+    "name": "Humpata",
+    "lat": -15.01036,
+    "lon": 13.37661
+  },
+  {
+    "name": "Humbe",
+    "lat": -16.6864,
+    "lon": 14.90317
+  },
+  {
+    "name": "Huila",
+    "lat": -15.05041,
+    "lon": 13.54438
+  },
+  {
+    "name": "Huambo",
+    "lat": -12.77611,
+    "lon": 15.73917
+  },
+  {
+    "name": "Hoque",
+    "lat": -14.66332,
+    "lon": 13.8978
+  },
+  {
+    "name": "Hengue",
+    "lat": -11.65,
+    "lon": 15.65
+  },
+  {
+    "name": "Gungue",
+    "lat": -13.73366,
+    "lon": 15.40872
+  },
+  {
+    "name": "Gungo",
+    "lat": -11.81338,
+    "lon": 14.14867
+  },
+  {
+    "name": "Lonhe",
+    "lat": -10.82562,
+    "lon": 15.55151
+  },
+  {
+    "name": "Ganda",
+    "lat": -13.01592,
+    "lon": 14.63502
+  },
+  {
+    "name": "Gamba",
+    "lat": -11.75109,
+    "lon": 17.11153
+  },
+  {
+    "name": "Galangue",
+    "lat": -13.79443,
+    "lon": 16.10631
+  },
+  {
+    "name": "Galanga",
+    "lat": -12.06254,
+    "lon": 15.13819
+  },
+  {
+    "name": "Gabela",
+    "lat": -10.85147,
+    "lon": 14.37993
+  },
+  {
+    "name": "Evale",
+    "lat": -16.55266,
+    "lon": 15.74021
+  },
+  {
+    "name": "Ecunna",
+    "lat": -12.67889,
+    "lon": 15.50556
+  },
+  {
+    "name": "Egito Praia",
+    "lat": -11.9623,
+    "lon": 13.76438
+  },
+  {
+    "name": "Ebo",
+    "lat": -11.05,
+    "lon": 14.71667
+  },
+  {
+    "name": "Ebo",
+    "lat": -11.04501,
+    "lon": 14.69501
+  },
+  {
+    "name": "Dumbi",
+    "lat": -11.6883,
+    "lon": 14.85274
+  },
+  {
+    "name": "Dumba Cambango",
+    "lat": -10.34823,
+    "lon": 17.42602
+  },
+  {
+    "name": "Dongo",
+    "lat": -14.59525,
+    "lon": 15.71868
+  },
+  {
+    "name": "Dombe Grande",
+    "lat": -12.95167,
+    "lon": 13.1025
+  },
+  {
+    "name": "Dinde",
+    "lat": -14.2702,
+    "lon": 13.69289
+  },
+  {
+    "name": "Dando",
+    "lat": -11.24286,
+    "lon": 17.41514
+  },
+  {
+    "name": "Dala Cachibo",
+    "lat": -10.4652,
+    "lon": 14.64595
+  },
+  {
+    "name": "Dala",
+    "lat": -13.78333,
+    "lon": 16.71667
+  },
+  {
+    "name": "Cuvelai",
+    "lat": -15.66359,
+    "lon": 15.80314
+  },
+  {
+    "name": "Cutenda",
+    "lat": -14.3709,
+    "lon": 15.07324
+  },
+  {
+    "name": "Cutato",
+    "lat": -14.37334,
+    "lon": 16.49315
+  },
+  {
+    "name": "Cutato",
+    "lat": -12.38463,
+    "lon": 16.43717
+  },
+  {
+    "name": "Cusse",
+    "lat": -13.51029,
+    "lon": 15.18492
+  },
+  {
+    "name": "Cunjo",
+    "lat": -11.15782,
+    "lon": 14.56367
+  },
+  {
+    "name": "Cunhinga",
+    "lat": -12.23333,
+    "lon": 16.78333
+  },
+  {
+    "name": "Cumbira",
+    "lat": -12.17928,
+    "lon": 15.14446
+  },
+  {
+    "name": "Cuíto Cuanavale",
+    "lat": -15.16549,
+    "lon": 19.17405
+  },
+  {
+    "name": "Cuima",
+    "lat": -13.24588,
+    "lon": 15.63664
+  },
+  {
+    "name": "Cuemba",
+    "lat": -12.15,
+    "lon": 18.08333
+  },
+  {
+    "name": "Cucumbi",
+    "lat": -10.27971,
+    "lon": 19.05018
+  },
+  {
+    "name": "Cuchi",
+    "lat": -14.64978,
+    "lon": 16.89929
+  },
+  {
+    "name": "Cubal do Lumbo",
+    "lat": -12.31261,
+    "lon": 14.1265
+  },
+  {
+    "name": "Cubal",
+    "lat": -13.03865,
+    "lon": 14.2455
+  },
+  {
+    "name": "Cuanza",
+    "lat": -11.99387,
+    "lon": 17.65971
+  },
+  {
+    "name": "Cuangar",
+    "lat": -17.61055,
+    "lon": 18.62157
+  },
+  {
+    "name": "Ombala yo Mungu",
+    "lat": -17.08305,
+    "lon": 15.12694
+  },
+  {
+    "name": "Condé",
+    "lat": -10.84542,
+    "lon": 14.67635
+  },
+  {
+    "name": "Conda",
+    "lat": -11.10862,
+    "lon": 14.33621
+  },
+  {
+    "name": "Chongoroi",
+    "lat": -13.57418,
+    "lon": 13.94062
+  },
+  {
+    "name": "Chivaúlo",
+    "lat": -11.64008,
+    "lon": 16.46057
+  },
+  {
+    "name": "Chiuca",
+    "lat": -11.49715,
+    "lon": 18.55
+  },
+  {
+    "name": "Chitembo",
+    "lat": -13.55,
+    "lon": 16.63333
+  },
+  {
+    "name": "Chitado",
+    "lat": -17.31325,
+    "lon": 13.90509
+  },
+  {
+    "name": "Chissamba",
+    "lat": -12.16667,
+    "lon": 17.33333
+  },
+  {
+    "name": "Chipindo",
+    "lat": -13.81419,
+    "lon": 15.79041
+  },
+  {
+    "name": "Chipeta",
+    "lat": -12.26439,
+    "lon": 17.12919
+  },
+  {
+    "name": "Chinhama",
+    "lat": -13.10471,
+    "lon": 16.43079
+  },
+  {
+    "name": "Chinguar",
+    "lat": -12.55708,
+    "lon": 16.33805
+  },
+  {
+    "name": "Chinguanja",
+    "lat": -15.03013,
+    "lon": 16.93568
+  },
+  {
+    "name": "Chingo",
+    "lat": -14.22046,
+    "lon": 12.89616
+  },
+  {
+    "name": "Chindumbo",
+    "lat": -11.95,
+    "lon": 14.46667
+  },
+  {
+    "name": "Chila",
+    "lat": -12.06937,
+    "lon": 14.48665
+  },
+  {
+    "name": "Chiéde",
+    "lat": -17.17262,
+    "lon": 15.9938
+  },
+  {
+    "name": "Chicungo",
+    "lat": -14.87709,
+    "lon": 14.19093
+  },
+  {
+    "name": "Chicuma",
+    "lat": -12.19136,
+    "lon": 14.12648
+  },
+  {
+    "name": "Tchicuaqueia",
+    "lat": -14.61603,
+    "lon": 14.30164
+  },
+  {
+    "name": "Chicomba",
+    "lat": -14.13333,
+    "lon": 14.91667
+  },
+  {
+    "name": "Chicala",
+    "lat": -12.80289,
+    "lon": 17.059
+  },
+  {
+    "name": "Chibia",
+    "lat": -15.18315,
+    "lon": 13.69909
+  },
+  {
+    "name": "Chibemba",
+    "lat": -15.75313,
+    "lon": 14.07631
+  },
+  {
+    "name": "Chiange",
+    "lat": -15.73677,
+    "lon": 13.89179
+  },
+  {
+    "name": "Cela",
+    "lat": -11.42173,
+    "lon": 15.12345
+  },
+  {
+    "name": "Catumbela",
+    "lat": -12.43002,
+    "lon": 13.54677
+  },
+  {
+    "name": "Catengue",
+    "lat": -13.02973,
+    "lon": 13.73774
+  },
+  {
+    "name": "Catata",
+    "lat": -13.39692,
+    "lon": 15.41585
+  },
+  {
+    "name": "Catabola",
+    "lat": -12.15,
+    "lon": 17.28333
+  },
+  {
+    "name": "Cassumbe",
+    "lat": -11.14231,
+    "lon": 16.59963
+  },
+  {
+    "name": "Cassongue",
+    "lat": -11.85,
+    "lon": 15.05
+  },
+  {
+    "name": "Cassinga",
+    "lat": -15.11761,
+    "lon": 16.08639
+  },
+  {
+    "name": "Cacimbas",
+    "lat": -14.06983,
+    "lon": 13.59039
+  },
+  {
+    "name": "Cariango",
+    "lat": -10.58061,
+    "lon": 15.32969
+  },
+  {
+    "name": "Capupa",
+    "lat": -13.44249,
+    "lon": 14.27974
+  },
+  {
+    "name": "Capunda Cavilongo",
+    "lat": -14.96667,
+    "lon": 13.98333
+  },
+  {
+    "name": "Capunda",
+    "lat": -11.13333,
+    "lon": 14.46667
+  },
+  {
+    "name": "Capunda",
+    "lat": -10.67751,
+    "lon": 17.36834
+  },
+  {
+    "name": "Capolo",
+    "lat": -10.39093,
+    "lon": 13.98592
+  },
+  {
+    "name": "Capelongo",
+    "lat": -14.88495,
+    "lon": 15.08229
+  },
+  {
+    "name": "Capangombe",
+    "lat": -15.09703,
+    "lon": 13.13645
+  },
+  {
+    "name": "Cangumbe",
+    "lat": -11.95662,
+    "lon": 19.20339
+  },
+  {
+    "name": "Cangote",
+    "lat": -12.7313,
+    "lon": 16.63138
+  },
+  {
+    "name": "Cangamba",
+    "lat": -13.69775,
+    "lon": 19.85962
+  },
+  {
+    "name": "Camucuio",
+    "lat": -14.11382,
+    "lon": 13.24061
+  },
+  {
+    "name": "Cambundi Catembo",
+    "lat": -10.07531,
+    "lon": 17.55058
+  },
+  {
+    "name": "Cambândua",
+    "lat": -12.50999,
+    "lon": 17.3238
+  },
+  {
+    "name": "Camacupa",
+    "lat": -12.01667,
+    "lon": 17.48333
+  },
+  {
+    "name": "Caluquembe",
+    "lat": -13.86667,
+    "lon": 14.43333
+  },
+  {
+    "name": "Calulo",
+    "lat": -10.00055,
+    "lon": 14.89519
+  },
+  {
+    "name": "Calucinga",
+    "lat": -11.32281,
+    "lon": 16.19588
+  },
+  {
+    "name": "Calandula",
+    "lat": -13.46667,
+    "lon": 19.61667
+  },
+  {
+    "name": "Calai",
+    "lat": -17.88896,
+    "lon": 19.7706
+  },
+  {
+    "name": "Caiundo",
+    "lat": -15.70008,
+    "lon": 17.45781
+  },
+  {
+    "name": "Caitou",
+    "lat": -14.48333,
+    "lon": 13.08333
+  },
+  {
+    "name": "Cainde",
+    "lat": -15.49764,
+    "lon": 13.36999
+  },
+  {
+    "name": "Caimbambo",
+    "lat": -13.02172,
+    "lon": 14.00283
+  },
+  {
+    "name": "Caiave",
+    "lat": -12.83631,
+    "lon": 13.99039
+  },
+  {
+    "name": "Cahama",
+    "lat": -16.28556,
+    "lon": 14.30962
+  },
+  {
+    "name": "Cacula",
+    "lat": -14.49556,
+    "lon": 14.11626
+  },
+  {
+    "name": "Caconda",
+    "lat": -13.73564,
+    "lon": 15.0618
+  },
+  {
+    "name": "Cacolo",
+    "lat": -10.14503,
+    "lon": 19.26598
+  },
+  {
+    "name": "Cachingues",
+    "lat": -13.07281,
+    "lon": 16.75062
+  },
+  {
+    "name": "Bondo Caíla",
+    "lat": -17.31667,
+    "lon": 18.35
+  },
+  {
+    "name": "Caála",
+    "lat": -12.8525,
+    "lon": 15.56056
+  },
+  {
+    "name": "Botera",
+    "lat": -11.61623,
+    "lon": 14.26277
+  },
+  {
+    "name": "Bolonguera",
+    "lat": -13.54492,
+    "lon": 13.57744
+  },
+  {
+    "name": "Bocoio",
+    "lat": -12.47017,
+    "lon": 14.13688
+  },
+  {
+    "name": "Boa Entrada",
+    "lat": -10.86541,
+    "lon": 14.32964
+  },
+  {
+    "name": "Biópio",
+    "lat": -12.46672,
+    "lon": 13.73695
+  },
+  {
+    "name": "Bimbe",
+    "lat": -11.81667,
+    "lon": 15.83333
+  },
+  {
+    "name": "Bibala",
+    "lat": -14.7665,
+    "lon": 13.34912
+  },
+  {
+    "name": "Bentiaba",
+    "lat": -14.25812,
+    "lon": 12.39075
+  },
+  {
+    "name": "Benguela",
+    "lat": -12.57674,
+    "lon": 13.40268
+  },
+  {
+    "name": "Belo Horizonte",
+    "lat": -11.91357,
+    "lon": 16.89973
+  },
+  {
+    "name": "Bambi",
+    "lat": -14.0511,
+    "lon": 15.57183
+  },
+  {
+    "name": "Balombo",
+    "lat": -12.35426,
+    "lon": 14.77232
+  },
+  {
+    "name": "Baixo Longa",
+    "lat": -15.71349,
+    "lon": 18.63997
+  },
+  {
+    "name": "Bailundo",
+    "lat": -12.2,
+    "lon": 15.86667
+  },
+  {
+    "name": "Baía Farta",
+    "lat": -12.60417,
+    "lon": 13.19667
+  },
+  {
+    "name": "Babaera",
+    "lat": -12.89916,
+    "lon": 14.80476
+  },
+  {
+    "name": "Assango",
+    "lat": -10.98158,
+    "lon": 14.41069
+  },
+  {
+    "name": "Andulo",
+    "lat": -11.48676,
+    "lon": 16.69663
+  },
+  {
+    "name": "Amboíva",
+    "lat": -11.52653,
+    "lon": 14.7374
+  },
+  {
+    "name": "Alto Chicapa",
+    "lat": -10.93164,
+    "lon": 19.15132
+  },
+  {
+    "name": "Atóme",
+    "lat": -11.74828,
+    "lon": 14.49801
+  },
+  {
+    "name": "Canjala",
+    "lat": -12.00961,
+    "lon": 13.96989
+  },
+  {
+    "name": "Sacomar",
+    "lat": -15.12051,
+    "lon": 12.14925
+  },
+  {
+    "name": "Cuilo Camboso",
+    "lat": -5.91615,
+    "lon": 16.51271
+  },
+  {
+    "name": "Nzaji",
+    "lat": -7.68896,
+    "lon": 21.36201
+  },
+  {
+    "name": "Máua",
+    "lat": -8.28099,
+    "lon": 15.3122
+  },
+  {
+    "name": "Cambundi",
+    "lat": -7.46856,
+    "lon": 17.03769
+  },
+  {
+    "name": "Quivuenga",
+    "lat": -7.09214,
+    "lon": 14.8538
+  },
+  {
+    "name": "Uando Mucaba",
+    "lat": -7.04802,
+    "lon": 14.99668
+  },
+  {
+    "name": "Sequele",
+    "lat": -8.80686,
+    "lon": 13.45634
+  },
+  {
+    "name": "Kikolo",
+    "lat": -8.7815,
+    "lon": 13.33384
+  },
+  {
+    "name": "Paredes",
+    "lat": -8.60694,
+    "lon": 14.66701
+  },
+  {
+    "name": "Cassanje Calucala",
+    "lat": -8.91079,
+    "lon": 17.64378
+  },
+  {
+    "name": "Cafunfo",
+    "lat": -8.7672,
+    "lon": 17.99572
+  },
+  {
+    "name": "Cota",
+    "lat": -9.26734,
+    "lon": 16.09595
+  },
+  {
+    "name": "Quixinge",
+    "lat": -9.9607,
+    "lon": 14.4238
+  },
+  {
+    "name": "Muangueji",
+    "lat": -9.60581,
+    "lon": 20.41618
+  },
+  {
+    "name": "Santa Clara",
+    "lat": -10.19156,
+    "lon": 15.43408
+  },
+  {
+    "name": "Quilenda",
+    "lat": -10.64116,
+    "lon": 14.33579
+  },
+  {
+    "name": "Quissecula",
+    "lat": -11.39223,
+    "lon": 15.09201
+  },
+  {
+    "name": "Vista Alegre",
+    "lat": -7.60598,
+    "lon": 15.76108
+  },
+  {
+    "name": "Moma",
+    "lat": -10.35394,
+    "lon": 17.49701
+  },
+  {
+    "name": "Cunga Palanga",
+    "lat": -10.36719,
+    "lon": 17.04237
+  },
+  {
+    "name": "Casseche",
+    "lat": -7.57894,
+    "lon": 14.96352
+  },
+  {
+    "name": "Cambundi",
+    "lat": -10.89481,
+    "lon": 17.76402
+  },
+  {
+    "name": "Caiuera",
+    "lat": -11.92116,
+    "lon": 17.26422
+  },
+  {
+    "name": "Chindumbo",
+    "lat": -12.46776,
+    "lon": 14.94646
+  },
+  {
+    "name": "Lumbala Nguimbo",
+    "lat": -14.13295,
+    "lon": 21.38269
+  },
+  {
+    "name": "Mulenvos",
+    "lat": -8.86695,
+    "lon": 13.3344
+  },
+  {
+    "name": "Ucuma",
+    "lat": -12.85083,
+    "lon": 15.06429
+  },
+  {
+    "name": "Praia Bebe",
+    "lat": -12.40959,
+    "lon": 13.50349
+  },
+  {
+    "name": "Chela",
+    "lat": -12.30261,
+    "lon": 15.43358
+  },
+  {
+    "name": "Chinjenje",
+    "lat": -12.93244,
+    "lon": 14.99238
+  },
+  {
+    "name": "Kilamba",
+    "lat": -8.84861,
+    "lon": 13.275
+  },
+  {
+    "name": "Ingombota",
+    "lat": -8.81806,
+    "lon": 13.22889
+  },
+  {
+    "name": "Nova Vida",
+    "lat": -8.90552,
+    "lon": 13.22213
+  },
+  {
+    "name": "Zango",
+    "lat": -9.01212,
+    "lon": 13.38437
+  },
+  {
+    "name": "Vila Flor",
+    "lat": -8.98007,
+    "lon": 13.30781
+  },
+  {
+    "name": "Liangongo",
+    "lat": -11.65929,
+    "lon": 20.693
+  },
+  {
+    "name": "Camboio",
+    "lat": -12.92651,
+    "lon": 14.09888
+  },
+  {
+    "name": "Cacoma",
+    "lat": -12.59518,
+    "lon": 15.20776
+  },
+  {
+    "name": "Iambala",
+    "lat": -13.36569,
+    "lon": 14.503
+  },
+  {
+    "name": "Camuine",
+    "lat": -13.75981,
+    "lon": 14.34239
+  },
+  {
+    "name": "Uaba",
+    "lat": -13.87429,
+    "lon": 14.88976
+  },
+  {
+    "name": "Mundundo",
+    "lat": -13.02247,
+    "lon": 15.07358
+  },
+  {
+    "name": "Calonamba",
+    "lat": -13.77395,
+    "lon": 15.09111
+  },
+  {
+    "name": "Mauengue",
+    "lat": -14.34785,
+    "lon": 14.26148
+  },
+  {
+    "name": "Viti Vivali",
+    "lat": -14.43747,
+    "lon": 14.04122
+  },
+  {
+    "name": "Muinha",
+    "lat": -11.86434,
+    "lon": 17.51437
+  },
+  {
+    "name": "Palanca",
+    "lat": -15.04422,
+    "lon": 13.45099
+  },
+  {
+    "name": "Zone (Zona) E",
+    "lat": -12.56734,
+    "lon": 13.41132
+  },
+  {
+    "name": "Rangel",
+    "lat": -8.82644,
+    "lon": 13.26285
+  },
+  {
+    "name": "Samba",
+    "lat": -8.88001,
+    "lon": 13.19617
+  },
+  {
+    "name": "Sambizanga",
+    "lat": -8.78883,
+    "lon": 13.27506
+  },
+  {
+    "name": "Mbave",
+    "lat": -12.4447,
+    "lon": 15.89156
+  },
+  {
+    "name": "Chilata",
+    "lat": -13.26051,
+    "lon": 15.1556
+  },
+  {
+    "name": "Maca Mombolo",
+    "lat": -12.14043,
+    "lon": 14.70374
+  },
+  {
+    "name": "Navegantes",
+    "lat": -12.58997,
+    "lon": 13.39123
+  },
+  {
+    "name": "Jamba Cueio",
+    "lat": -15.42468,
+    "lon": 17.97644
+  },
+  {
+    "name": "Oncócua",
+    "lat": -16.65574,
+    "lon": 13.42341
+  },
+  {
+    "name": "Xipundo",
+    "lat": -16.67089,
+    "lon": 22.22069
+  },
+  {
+    "name": "Kima Kieza",
+    "lat": -8.83411,
+    "lon": 13.29517
+  },
+  {
+    "name": "Mussungue",
+    "lat": -7.41428,
+    "lon": 20.79124
+  },
+  {
+    "name": "Sachinemuna",
+    "lat": -11.651,
+    "lon": 17.974
+  },
+  {
+    "name": "Caieie",
+    "lat": -12.20889,
+    "lon": 16.99261
+  },
+  {
+    "name": "Viangombe",
+    "lat": -13.032,
+    "lon": 14.12639
+  },
+  {
+    "name": "Canhamela",
+    "lat": -13.25761,
+    "lon": 14.08789
+  },
+  {
+    "name": "Tchimporo-Yonde",
+    "lat": -16.32056,
+    "lon": 16.69633
+  },
+  {
+    "name": "Chissuata",
+    "lat": -15.34711,
+    "lon": 16.88137
+  },
+  {
+    "name": "Vissati",
+    "lat": -14.20704,
+    "lon": 16.74095
+  },
+  {
+    "name": "Mavengue",
+    "lat": -17.14034,
+    "lon": 19.61844
+  },
+  {
+    "name": "Liambo",
+    "lat": -5.55709,
+    "lon": 12.28254
+  },
+  {
+    "name": "Sende",
+    "lat": -5.64469,
+    "lon": 12.21272
+  },
+  {
+    "name": "Serra de Canda",
+    "lat": -6.29888,
+    "lon": 14.78761
+  },
+  {
+    "name": "Quibala Norte",
+    "lat": -7.18714,
+    "lon": 13.86032
+  },
+  {
+    "name": "Cazuangongo",
+    "lat": -8.19239,
+    "lon": 14.47169
+  },
+  {
+    "name": "Panguíla",
+    "lat": -8.69335,
+    "lon": 13.44914
+  },
+  {
+    "name": "Cabolombo",
+    "lat": -8.99414,
+    "lon": 13.18104
+  },
+  {
+    "name": "Ramiros",
+    "lat": -9.06259,
+    "lon": 13.0456
+  },
+  {
+    "name": "Hoji ya Henda",
+    "lat": -8.80523,
+    "lon": 13.2897
+  },
+  {
+    "name": "Caxicane",
+    "lat": -9.22098,
+    "lon": 13.72536
+  },
+  {
+    "name": "Kiwaba Nzoji",
+    "lat": -8.94592,
+    "lon": 16.50846
+  },
+  {
+    "name": "Cassengo",
+    "lat": -9.68199,
+    "lon": 20.40373
+  },
+  {
+    "name": "Chitembo",
+    "lat": -13.51393,
+    "lon": 16.75666
+  },
+  {
+    "name": "Cunje",
+    "lat": -12.34199,
+    "lon": 16.9542
+  },
+  {
+    "name": "Calima",
+    "lat": -12.88136,
+    "lon": 15.83187
+  },
+  {
+    "name": "Cambuengo",
+    "lat": -11.61129,
+    "lon": 16.08556
+  },
+  {
+    "name": "Chiaca",
+    "lat": -12.70946,
+    "lon": 14.84234
+  },
+  {
+    "name": "Samboto",
+    "lat": -13.32172,
+    "lon": 16.01016
+  },
+  {
+    "name": "Caluquembe",
+    "lat": -13.78712,
+    "lon": 14.6887
+  },
+  {
+    "name": "Zárate",
+    "lat": -34.09584,
+    "lon": -59.02423
+  },
+  {
+    "name": "Yatayti Calle",
+    "lat": -29.02831,
+    "lon": -58.9123
+  },
+  {
+    "name": "Yapeyú",
+    "lat": -29.46907,
+    "lon": -56.81837
+  },
+  {
+    "name": "Colonia Wanda",
+    "lat": -25.97337,
+    "lon": -54.56304
+  },
+  {
+    "name": "Villa Paranacito",
+    "lat": -33.71381,
+    "lon": -58.65844
+  },
+  {
+    "name": "Villa Ortúzar",
+    "lat": -34.57973,
+    "lon": -58.46829
+  },
+  {
+    "name": "Villa Ocampo",
+    "lat": -28.48726,
+    "lon": -59.35421
+  },
+  {
+    "name": "María Grande",
+    "lat": -31.66503,
+    "lon": -59.89969
+  },
+  {
+    "name": "Villa Mantero",
+    "lat": -32.39837,
+    "lon": -58.74607
+  },
+  {
+    "name": "Villa Lugano",
+    "lat": -34.67907,
+    "lon": -58.47263
+  },
+  {
+    "name": "Villa Hernandarias",
+    "lat": -31.23097,
+    "lon": -59.98464
+  },
+  {
+    "name": "Villaguay",
+    "lat": -31.86767,
+    "lon": -59.02701
+  },
+  {
+    "name": "Villa Gesell",
+    "lat": -37.26394,
+    "lon": -56.97304
+  },
+  {
+    "name": "Villa Escolar",
+    "lat": -26.62272,
+    "lon": -58.66983
+  },
+  {
+    "name": "Villa Elisa",
+    "lat": -32.1632,
+    "lon": -58.40082
+  },
+  {
+    "name": "Villa de Mayo",
+    "lat": -34.5108,
+    "lon": -58.68059
+  },
+  {
+    "name": "Villa del Rosario",
+    "lat": -30.7957,
+    "lon": -57.91234
+  },
+  {
+    "name": "Verónica",
+    "lat": -35.38732,
+    "lon": -57.33839
+  },
+  {
+    "name": "Veinticinco de Mayo",
+    "lat": -27.37796,
+    "lon": -54.74505
+  },
+  {
+    "name": "Urdinarrain",
+    "lat": -32.69104,
+    "lon": -58.88842
+  },
+  {
+    "name": "Ubajay",
+    "lat": -31.79514,
+    "lon": -58.31509
+  },
+  {
+    "name": "Tristán Suárez",
+    "lat": -34.88982,
+    "lon": -58.56761
+  },
+  {
+    "name": "Tres Capones",
+    "lat": -28.00431,
+    "lon": -55.60935
+  },
+  {
+    "name": "Tortuguitas",
+    "lat": -34.47513,
+    "lon": -58.75367
+  },
+  {
+    "name": "Tigre",
+    "lat": -34.42603,
+    "lon": -58.57962
+  },
+  {
+    "name": "Tandil",
+    "lat": -37.3287,
+    "lon": -59.1369
+  },
+  {
+    "name": "Tacuarendí",
+    "lat": -28.41265,
+    "lon": -59.26
+  },
+  {
+    "name": "Tabossi",
+    "lat": -31.80231,
+    "lon": -59.93557
+  },
+  {
+    "name": "Suipacha",
+    "lat": -34.76881,
+    "lon": -59.68683
+  },
+  {
+    "name": "Sauce de Luna",
+    "lat": -31.23955,
+    "lon": -59.21753
+  },
+  {
+    "name": "Sauce",
+    "lat": -30.08552,
+    "lon": -58.78733
+  },
+  {
+    "name": "San Vicente",
+    "lat": -35.0249,
+    "lon": -58.42409
+  },
+  {
+    "name": "San Vicente",
+    "lat": -26.61667,
+    "lon": -54.13333
+  },
+  {
+    "name": "Santo Tomé",
+    "lat": -28.55104,
+    "lon": -56.04125
+  },
+  {
+    "name": "Santos Lugares",
+    "lat": -34.60306,
+    "lon": -58.54074
+  },
+  {
+    "name": "Santo Pipó",
+    "lat": -27.14147,
+    "lon": -55.40945
+  },
+  {
+    "name": "Santa Teresita",
+    "lat": -36.54059,
+    "lon": -56.69294
+  },
+  {
+    "name": "Santa Rosa",
+    "lat": -28.26572,
+    "lon": -58.12053
+  },
+  {
+    "name": "Santa María",
+    "lat": -27.9349,
+    "lon": -55.40742
+  },
+  {
+    "name": "Santa Lucía",
+    "lat": -28.98984,
+    "lon": -59.10076
+  },
+  {
+    "name": "Santa Elena",
+    "lat": -30.94432,
+    "lon": -59.78832
+  },
+  {
+    "name": "Santa Anita",
+    "lat": -32.17387,
+    "lon": -58.78526
+  },
+  {
+    "name": "Santa Ana",
+    "lat": -30.90069,
+    "lon": -57.93194
+  },
+  {
+    "name": "Santa Ana",
+    "lat": -27.36924,
+    "lon": -55.58167
+  },
+  {
+    "name": "San Salvador",
+    "lat": -31.62494,
+    "lon": -58.50517
+  },
+  {
+    "name": "San Roque",
+    "lat": -28.57385,
+    "lon": -58.7095
+  },
+  {
+    "name": "San Pedro",
+    "lat": -33.67918,
+    "lon": -59.66633
+  },
+  {
+    "name": "San Pedro",
+    "lat": -26.6218,
+    "lon": -54.10902
+  },
+  {
+    "name": "San Miguel del Monte",
+    "lat": -35.43922,
+    "lon": -58.80741
+  },
+  {
+    "name": "San Miguel",
+    "lat": -27.99833,
+    "lon": -57.58735
+  },
+  {
+    "name": "San Luis del Palmar",
+    "lat": -27.50766,
+    "lon": -58.55625
+  },
+  {
+    "name": "San Lorenzo",
+    "lat": -28.13442,
+    "lon": -58.76685
+  },
+  {
+    "name": "San Justo",
+    "lat": -34.68107,
+    "lon": -58.56379
+  },
+  {
+    "name": "Villa San Justo",
+    "lat": -32.44569,
+    "lon": -58.43541
+  },
+  {
+    "name": "San José de Feliciano",
+    "lat": -30.38546,
+    "lon": -58.75025
+  },
+  {
+    "name": "San José",
+    "lat": -27.76916,
+    "lon": -55.78033
+  },
+  {
+    "name": "San Javier",
+    "lat": -30.58072,
+    "lon": -59.92962
+  },
+  {
+    "name": "San Javier",
+    "lat": -27.87398,
+    "lon": -55.13485
+  },
+  {
+    "name": "San Isidro",
+    "lat": -34.46971,
+    "lon": -58.52111
+  },
+  {
+    "name": "San Ignacio",
+    "lat": -27.25865,
+    "lon": -55.53897
+  },
+  {
+    "name": "San Gustavo",
+    "lat": -30.68979,
+    "lon": -59.39881
+  },
+  {
+    "name": "San Francisco de Laishi",
+    "lat": -26.24399,
+    "lon": -58.62962
+  },
+  {
+    "name": "San Cosme",
+    "lat": -27.37137,
+    "lon": -58.51112
+  },
+  {
+    "name": "San Clemente del Tuyú",
+    "lat": -36.35419,
+    "lon": -56.72568
+  },
+  {
+    "name": "San Cayetano",
+    "lat": -38.34677,
+    "lon": -59.60938
+  },
+  {
+    "name": "San Carlos",
+    "lat": -27.74706,
+    "lon": -55.89639
+  },
+  {
+    "name": "San Bernardo del Tuyú",
+    "lat": -36.69733,
+    "lon": -56.68293
+  },
+  {
+    "name": "San Antonio de Padua",
+    "lat": -34.66267,
+    "lon": -58.69819
+  },
+  {
+    "name": "San Antonio de Areco",
+    "lat": -34.25083,
+    "lon": -59.46944
+  },
+  {
+    "name": "San Antonio",
+    "lat": -26.05993,
+    "lon": -53.73578
+  },
+  {
+    "name": "San Andrés de Giles",
+    "lat": -34.44738,
+    "lon": -59.44442
+  },
+  {
+    "name": "Saladillo",
+    "lat": -35.63884,
+    "lon": -59.77938
+  },
+  {
+    "name": "Saladas",
+    "lat": -28.25504,
+    "lon": -58.62386
+  },
+  {
+    "name": "Ruiz de Montoya",
+    "lat": -26.97088,
+    "lon": -55.05067
+  },
+  {
+    "name": "Rosario del Tala",
+    "lat": -32.30073,
+    "lon": -59.13928
+  },
+  {
+    "name": "Roque Pérez",
+    "lat": -35.40058,
+    "lon": -59.33483
+  },
+  {
+    "name": "Riachuelo",
+    "lat": -27.58191,
+    "lon": -58.74497
+  },
+  {
+    "name": "Riacho He-He",
+    "lat": -25.36097,
+    "lon": -58.27731
+  },
+  {
+    "name": "Retiro",
+    "lat": -34.58333,
+    "lon": -58.38333
+  },
+  {
+    "name": "Resistencia",
+    "lat": -27.46363,
+    "lon": -58.98665
+  },
+  {
+    "name": "Reconquista",
+    "lat": -29.15,
+    "lon": -59.65
+  },
+  {
+    "name": "Rauch",
+    "lat": -36.77441,
+    "lon": -59.08829
+  },
+  {
+    "name": "Ranchos",
+    "lat": -35.51601,
+    "lon": -58.3188
+  },
+  {
+    "name": "Quilmes",
+    "lat": -34.72065,
+    "lon": -58.25454
+  },
+  {
+    "name": "Puerto Yeruá",
+    "lat": -31.53328,
+    "lon": -58.015
+  },
+  {
+    "name": "Puerto Vilelas",
+    "lat": -27.51083,
+    "lon": -58.94179
+  },
+  {
+    "name": "Puerto Tirol",
+    "lat": -27.37382,
+    "lon": -59.08927
+  },
+  {
+    "name": "Puerto Rico",
+    "lat": -26.8089,
+    "lon": -55.02147
+  },
+  {
+    "name": "Puerto Piray",
+    "lat": -26.46937,
+    "lon": -54.70736
+  },
+  {
+    "name": "Puerto Libertad",
+    "lat": -25.91958,
+    "lon": -54.58229
+  },
+  {
+    "name": "Puerto Leoni",
+    "lat": -26.98762,
+    "lon": -55.16569
+  },
+  {
+    "name": "Puerto Iguazú",
+    "lat": -25.59912,
+    "lon": -54.57355
+  },
+  {
+    "name": "Puerto Ibicuy",
+    "lat": -33.75305,
+    "lon": -59.17762
+  },
+  {
+    "name": "Puerto Esperanza",
+    "lat": -26.02267,
+    "lon": -54.61356
+  },
+  {
+    "name": "Puerto Eldorado",
+    "lat": -26.40843,
+    "lon": -54.69463
+  },
+  {
+    "name": "Puerto Bermejo",
+    "lat": -26.92739,
+    "lon": -58.50917
+  },
+  {
+    "name": "Pueblo Libertador",
+    "lat": -30.22009,
+    "lon": -59.38978
+  },
+  {
+    "name": "Pronunciamiento",
+    "lat": -32.3448,
+    "lon": -58.44268
+  },
+  {
+    "name": "Presidencia Roca",
+    "lat": -26.14199,
+    "lon": -59.59595
+  },
+  {
+    "name": "Presidencia de la Plaza",
+    "lat": -27.00213,
+    "lon": -59.84476
+  },
+  {
+    "name": "Posadas",
+    "lat": -27.39184,
+    "lon": -55.92379
+  },
+  {
+    "name": "Pontevedra",
+    "lat": -34.74947,
+    "lon": -58.70158
+  },
+  {
+    "name": "Pirané",
+    "lat": -25.73271,
+    "lon": -59.10989
+  },
+  {
+    "name": "Pinamar",
+    "lat": -37.11108,
+    "lon": -56.86523
+  },
+  {
+    "name": "Pilar",
+    "lat": -34.45867,
+    "lon": -58.91398
+  },
+  {
+    "name": "Pila",
+    "lat": -36.00418,
+    "lon": -58.14107
+  },
+  {
+    "name": "Piedras Blancas",
+    "lat": -31.18592,
+    "lon": -59.95181
+  },
+  {
+    "name": "Gobernador López",
+    "lat": -27.66628,
+    "lon": -55.21352
+  },
+  {
+    "name": "Perugorría",
+    "lat": -29.34077,
+    "lon": -58.60826
+  },
+  {
+    "name": "Pedro R. Fernández",
+    "lat": -28.75115,
+    "lon": -58.6549
+  },
+  {
+    "name": "Paso de los Libres",
+    "lat": -29.71251,
+    "lon": -57.08771
+  },
+  {
+    "name": "Paso de la Patria",
+    "lat": -27.31738,
+    "lon": -58.57264
+  },
+  {
+    "name": "Panambí",
+    "lat": -27.72199,
+    "lon": -54.91486
+  },
+  {
+    "name": "Pampa del Indio",
+    "lat": -26.04982,
+    "lon": -59.93728
+  },
+  {
+    "name": "Pampa Almirón",
+    "lat": -26.70039,
+    "lon": -59.12331
+  },
+  {
+    "name": "Palo Santo",
+    "lat": -25.56461,
+    "lon": -59.3378
+  },
+  {
+    "name": "Palmar Grande",
+    "lat": -27.94127,
+    "lon": -57.90102
+  },
+  {
+    "name": "Open Door",
+    "lat": -34.49113,
+    "lon": -59.07531
+  },
+  {
+    "name": "Olivos",
+    "lat": -34.50872,
+    "lon": -58.48026
+  },
+  {
+    "name": "Oberá",
+    "lat": -27.48683,
+    "lon": -55.11994
+  },
+  {
+    "name": "Nueve de Julio",
+    "lat": -28.84081,
+    "lon": -58.83019
+  },
+  {
+    "name": "Nuestra Señora del Rosario de Caá Catí",
+    "lat": -27.75215,
+    "lon": -57.622
+  },
+  {
+    "name": "Nogoyá",
+    "lat": -32.39375,
+    "lon": -59.78955
+  },
+  {
+    "name": "Necochea",
+    "lat": -38.5545,
+    "lon": -58.73961
+  },
+  {
+    "name": "Navarro",
+    "lat": -35.00587,
+    "lon": -59.27828
+  },
+  {
+    "name": "Muñiz",
+    "lat": -34.55622,
+    "lon": -58.70739
+  },
+  {
+    "name": "Morón",
+    "lat": -34.65118,
+    "lon": -58.62205
+  },
+  {
+    "name": "Monte Caseros",
+    "lat": -30.2518,
+    "lon": -57.63537
+  },
+  {
+    "name": "Montecarlo",
+    "lat": -26.56849,
+    "lon": -54.7579
+  }
+]

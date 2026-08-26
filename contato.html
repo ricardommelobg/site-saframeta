@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — SafraMeta</title>
+  <meta name="description" content="Entre em contato com a SafraMeta. Solicite informações sobre nossos serviços de monitoramento climático geoespacial para o agronegócio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-deep:        #0a0f1e;
+      --bg-dark:        #0f1729;
+      --bg-card:        rgba(8, 15, 35, 0.92);
+      --accent-main:    #f97316;
+      --accent-blue:    #38bdf8;
+      --accent-green:   #22d3ee;
+      --accent-warm:    #fbbf24;
+      --text-primary:   #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted:     #64748b;
+      --border:         rgba(255,255,255,0.09);
+      --topbar-h:       60px;
+      --t-mid:          0.25s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-deep);
+      color: var(--text-primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--bg-dark); }
+    ::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 4px; }
+
+    /* ── TOPBAR ── */
+    #topbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--topbar-h);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      padding: 0 40px;
+      background: rgba(8, 14, 30, 0.95);
+      backdrop-filter: blur(24px);
+      border-bottom: 1px solid rgba(249,115,22,0.15);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .logo-img {
+      height: 36px; width: auto;
+      filter: drop-shadow(0 0 6px rgba(0,210,170,0.3));
+      transition: filter 0.3s, transform 0.3s;
+    }
+    .logo:hover .logo-img { filter: drop-shadow(0 0 14px rgba(0,210,170,0.6)); transform: scale(1.05); }
+    .logo-text { font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 700; color: #fff; }
+    .logo-accent { color: var(--accent-main); }
+
+    nav { display: flex; align-items: center; gap: 40px; margin-left: auto; }
+    nav a {
+      position: relative;
+      padding: 6px 0;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      letter-spacing: 0.02em;
+      transition: opacity var(--t-mid);
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: var(--accent-main);
+      border-radius: 2px;
+      transform: scaleX(0);
+      transition: transform var(--t-mid);
+    }
+    nav a:hover { opacity: 0.7; }
+    nav a:hover::after, nav a.active::after { transform: scaleX(1); }
+    nav a.active { font-weight: 600; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--topbar-h) + 60px) 24px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(249,115,22,0.10) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 40% at 20% 100%, rgba(56,189,248,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%);
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      background: rgba(249,115,22,0.12);
+      border: 1px solid rgba(249,115,22,0.35);
+      border-radius: 24px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-main);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      position: relative;
+      animation: fade-up 0.6s ease both;
+    }
+    h1.hero-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(36px, 5.5vw, 60px);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.08;
+      margin-bottom: 16px;
+      position: relative;
+      animation: fade-up 0.7s 0.1s ease both;
+    }
+    h1.hero-title span {
+      background: linear-gradient(135deg, var(--accent-main), var(--accent-warm));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--text-secondary);
+      max-width: 520px;
+      line-height: 1.65;
+      position: relative;
+      animation: fade-up 0.7s 0.2s ease both;
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── LAYOUT ── */
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* ── MAIN GRID ── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* ── INFO CARDS ── */
+    .info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .info-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .info-subtitle {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 8px;
+    }
+
+    .info-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      transition: border-color var(--t-mid), transform var(--t-mid);
+      backdrop-filter: blur(10px);
+      text-decoration: none;
+    }
+    .info-card:hover {
+      border-color: rgba(249,115,22,0.35);
+      transform: translateX(4px);
+    }
+    .info-card-icon {
+      font-size: 24px;
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(249,115,22,0.10);
+      border: 1px solid rgba(249,115,22,0.2);
+      border-radius: 10px;
+    }
+    .info-card-body strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+    .info-card-body span {
+      font-size: 14.5px;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .info-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 4px 0;
+    }
+
+    .info-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      padding: 14px 16px;
+      background: rgba(34,211,238,0.05);
+      border: 1px solid rgba(34,211,238,0.15);
+      border-radius: 10px;
+    }
+    .info-note strong { color: var(--accent-green); }
+
+    /* ── FORM ── */
+    .form-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+    }
+
+    .form-header {
+      margin-bottom: 28px;
+    }
+    .form-header h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .form-header p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+    .form-group:last-of-type { margin-bottom: 24px; }
+
+    .form-group label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      padding: 12px 16px;
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      outline: none;
+      transition: border-color var(--t-mid), box-shadow var(--t-mid), background var(--t-mid);
+    }
+    .form-group select {
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6,9 12,15 18,9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 40px;
+    }
+    .form-group select option { background: #0f1729; color: var(--text-primary); }
+    .form-group textarea { resize: vertical; min-height: 130px; }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: var(--text-muted); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent-main);
+      box-shadow: 0 0 0 3px rgba(249,115,22,0.15);
+      background: rgba(255,255,255,0.07);
+    }
+
+    /* Checkbox group */
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 24px;
+      cursor: pointer;
+    }
+    .checkbox-group input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      accent-color: var(--accent-main);
+      margin-top: 2px;
+      cursor: pointer;
+    }
+    .checkbox-group span {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .checkbox-group span a { color: var(--accent-main) !important; text-decoration: none; }
+    .checkbox-group span a:hover { text-decoration: underline; }
+
+    .submit-btn {
+      width: 100%;
+      padding: 15px 24px;
+      background: linear-gradient(135deg, var(--accent-main), #e06310);
+      border: none;
+      border-radius: 12px;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 0.03em;
+      box-shadow: 0 6px 28px rgba(249,115,22,0.4);
+      transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .submit-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(249,115,22,0.55);
+    }
+    .submit-btn:active { transform: translateY(0); }
+
+    /* Success state */
+    .form-success {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      padding: 40px 20px;
+    }
+    .form-success.show { display: flex; }
+    .success-icon {
+      font-size: 56px;
+      animation: pop-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    @keyframes pop-in {
+      from { transform: scale(0); opacity: 0; }
+      to   { transform: scale(1); opacity: 1; }
+    }
+    .form-success h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .form-success p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: 340px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── RESPONSIVE ── */
+    /* Correção para mobile: menu hambúrguer */
+    .mobile-menu-btn {
+      display: none;
+      width: 36px; height: 36px;
+      align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-primary);
+      cursor: pointer;
+      margin-left: auto;
+    }
+    .mobile-menu-btn svg { width: 20px; height: 20px; }
+
+    @media (max-width: 760px) {
+      #topbar { padding: 0 16px; gap: 8px; }
+      .logo-text { display: none; }
+      .mobile-menu-btn { display: flex; }
+      nav { 
+        position: fixed;
+        top: var(--topbar-h);
+        right: -250px;
+        width: 220px;
+        height: calc(100vh - var(--topbar-h));
+        background: rgba(8, 14, 30, 0.98);
+        backdrop-filter: blur(24px);
+        border-left: 1px solid rgba(249,115,22,0.3);
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding: 32px 24px;
+        gap: 24px !important;
+        transition: right 0.3s ease;
+        z-index: 9999;
+      }
+      nav.active { right: 0; }
+      nav a { font-size: 16px; width: 100%; display: block; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 12px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .form-panel { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <header id="topbar">
+    <a href="index.html" class="logo">
+      <img src="imagens/logo-novo-semfundo.png" alt="SafraMeta" class="logo-img" />
+      <span class="logo-text">Safra<span class="logo-accent">Meta</span></span>
+    </a>
+    <div class="mobile-menu-btn" id="mobile-menu-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </div>
+    <nav id="topbar-nav">
+      <a href="index.html">Home</a>
+      <a href="quem-somos.html">Quem Somos</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="contato.html" class="active">Contatos</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">📩 &nbsp;Fale Conosco</div>
+    <h1 class="hero-title">
+      Vamos levar a <span>precisão</span><br>para a sua propriedade
+    </h1>
+    <p class="hero-sub">
+      Preencha o formulário e nossa equipe entrará em contato para apresentar como a SafraMeta pode transformar a gestão climática do seu negócio.
+    </p>
+  </div>
+
+  <!-- CONTEÚDO -->
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="info-panel">
+        <div>
+          <h2 class="info-title">Informações de Contato</h2>
+          <p class="info-subtitle">Estamos prontos para atender produtores rurais e empresas do agronegócio em todo o Brasil.</p>
+        </div>
+
+        <a href="mailto:saframeta@gmail.com" class="info-card">
+          <div class="info-card-icon">📧</div>
+          <div class="info-card-body">
+            <strong>E-mail</strong>
+            <span>saframeta@gmail.com</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/5553999990000" target="_blank" class="info-card">
+          <div class="info-card-icon">📱</div>
+          <div class="info-card-body">
+            <strong>WhatsApp</strong>
+            <span>+55 (53) 9 9999-0000</span>
+          </div>
+        </a>
+
+        <div class="info-card" style="cursor:default;">
+          <div class="info-card-icon">📍</div>
+          <div class="info-card-body">
+            <strong>Localização</strong>
+            <span>Rio Grande do Sul, Brasil</span>
+          </div>
+        </div>
+
+        <div class="info-divider"></div>
+
+        <div class="info-note">
+          <strong>⏱️ Tempo de resposta:</strong> Nossa equipe responde em até <strong>24 horas</strong> em dias úteis.
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="form-panel">
+        <div class="form-header">
+          <h2>Solicitar Informações</h2>
+          <p>Conte-nos sobre sua propriedade e como podemos ajudar. Todos os campos marcados com * são obrigatórios.</p>
+        </div>
+
+        <div class="form-success" id="form-success">
+          <div class="success-icon">✅</div>
+          <h3>Mensagem enviada!</h3>
+          <p>Obrigado pelo contato. Nossa equipe retornará em breve para <strong>saframeta@gmail.com</strong>.</p>
+        </div>
+
+        <form id="contact-form" action="https://formspree.io/f/saframeta@gmail.com" method="POST" novalidate>
+          <!-- Campo oculto para destino -->
+          <input type="hidden" name="_replyto" value="saframeta@gmail.com" />
+          <input type="hidden" name="_subject" value="Pedido de informações — SafraMeta" />
+          <input type="hidden" name="_next" value="" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+            </div>
+            <div class="form-group">
+              <label for="empresa">Empresa / Propriedade</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nome da propriedade" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="+55 (XX) 9 XXXX-XXXX" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="cultura">Cultura principal *</label>
+            <select id="cultura" name="cultura" required>
+              <option value="" disabled selected>Selecione a sua cultura</option>
+              <option value="soja">Soja</option>
+              <option value="milho">Milho</option>
+              <option value="viticultura">Viticultura / Vinhedos</option>
+              <option value="arroz">Arroz</option>
+              <option value="trigo">Trigo</option>
+              <option value="fruticultura">Fruticultura</option>
+              <option value="pecuaria">Pecuária</option>
+              <option value="multiplas">Múltiplas culturas</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="estado">Estado (UF)</label>
+            <input type="text" id="estado" name="estado" placeholder="Ex: Rio Grande do Sul" />
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem / Pedido de informações *</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Descreva sua propriedade, culturas e como podemos ajudar..." required></textarea>
+          </div>
+
+          <label class="checkbox-group">
+            <input type="checkbox" name="aceite_lgpd" required />
+            <span>Concordo com o uso dos meus dados para contato pela SafraMeta, conforme a <a href="#">Política de Privacidade</a>. *</span>
+          </label>
+
+          <button type="submit" class="submit-btn" id="submit-btn">
+            <span id="btn-text">📩 &nbsp;Enviar Pedido de Informações</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2024 SafraMeta — Tecnologia geoespacial para o agronegócio brasileiro.
+  </footer>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const successBox = document.getElementById('form-success');
+    const btn = document.getElementById('submit-btn');
+    const btnText = document.getElementById('btn-text');
+
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      // Validação básica
+      const required = form.querySelectorAll('[required]');
+      let valid = true;
+      required.forEach(field => {
+        field.style.borderColor = '';
+        if (!field.value.trim() || (field.type === 'checkbox' && !field.checked)) {
+          field.style.borderColor = '#ef4444';
+          valid = false;
+        }
+      });
+      if (!valid) return;
+
+      // Loading state
+      btn.disabled = true;
+      btnText.textContent = 'Enviando...';
+
+      // Envia via fetch para Formspree ou mailto como fallback
+      try {
+        const data = new FormData(form);
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          form.style.display = 'none';
+          successBox.classList.add('show');
+        } else {
+          // Fallback: abre cliente de email
+          fallbackMailto();
+        }
+      } catch (err) {
+        // Sem internet ou Formspree indisponível — fallback mailto
+        fallbackMailto();
+      }
+
+      btn.disabled = false;
+      btnText.innerHTML = '📩 &nbsp;Enviar Pedido de Informações';
+    });
+
+    function fallbackMailto() {
+      const nome = document.getElementById('nome').value;
+      const empresa = document.getElementById('empresa').value;
+      const email = document.getElementById('email').value;
+      const telefone = document.getElementById('telefone').value;
+      const cultura = document.getElementById('cultura').value;
+      const estado = document.getElementById('estado').value;
+      const mensagem = document.getElementById('mensagem').value;
+
+      const corpo = `Nome: ${nome}
+Empresa/Propriedade: ${empresa}
+E-mail: ${email}
+Telefone: ${telefone}
+Cultura: ${cultura}
+Estado: ${estado}
+
+Mensagem:
+${mensagem}`;
+
+      const mailtoLink = `mailto:saframeta@gmail.com?subject=Pedido de informações — SafraMeta&body=${encodeURIComponent(corpo)}`;
+      window.location.href = mailtoLink;
+
+      form.style.display = 'none';
+      successBox.classList.add('show');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('topbar-nav');
+      if(menuBtn && nav) {
+        menuBtn.addEventListener('click', () => {
+          nav.classList.toggle('active');
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
