@@ -423,10 +423,6 @@ const UI = (() => {
     initPopupClose();
     initMobileSidebar();
     initLocateButton();
-
-    // Init wind legend
-    const legendCanvas = document.getElementById('legend-canvas');
-    WindEngine.drawLegend(legendCanvas);
   }
 
   return { init, showPopup, hidePopup, updateCoords, hideLoading, setTimeHour };

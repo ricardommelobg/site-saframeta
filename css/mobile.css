@@ -40,6 +40,23 @@
     width: 100%;
   }
 
+  .legend-labels {
+    position: relative;
+    display: block;
+    height: 12px;
+    font-size: 8px;
+  }
+
+  .legend-labels span {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .legend-labels span.first { transform: none; }
+  .legend-labels span.last { transform: translateX(-100%); }
+
   .sidebar-toggle {
     display: flex;
     top: calc(var(--topbar-h) + 12px);

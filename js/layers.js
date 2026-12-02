@@ -201,6 +201,7 @@ const LayerManager = (() => {
   // ── Inicialização ──────────────────────────────────────────
   function init(leafletMap) {
     map = leafletMap;
+    updateLegend(currentLayer);
   }
 
   // ── Troca de camada ────────────────────────────────────────
@@ -397,6 +398,22 @@ const LayerManager = (() => {
   }
 
   // ── Legenda ────────────────────────────────────────────────
+  function renderLegendLabels(container, min, max, step, format = value => String(value)) {
+    const ticks = [];
+    for (let value = min; value < max; value += step) ticks.push(value);
+    ticks.push(max);
+    container.replaceChildren();
+
+    ticks.forEach((value, index) => {
+      const label = document.createElement('span');
+      label.textContent = format(value);
+      label.style.left = `${((value - min) / (max - min)) * 100}%`;
+      if (index === 0) label.classList.add('first');
+      if (index === ticks.length - 1) label.classList.add('last');
+      container.appendChild(label);
+    });
+  }
+
   function updateLegend(layerName) {
     const lc = document.getElementById('legend-canvas');
     const ll = document.getElementById('legend-labels');
@@ -407,7 +424,7 @@ const LayerManager = (() => {
 
     if (layerName === 'wind') {
       WindEngine.drawLegend(lc);
-      ll.innerHTML = '<span>0</span><span>100+</span>';
+      renderLegendLabels(ll, 0, 100, 10);
       lu.textContent = 'km/h';
       return;
     }
@@ -421,7 +438,7 @@ const LayerManager = (() => {
       });
       ctx2.fillStyle = grad;
       ctx2.fillRect(0, 0, w, h);
-      ll.innerHTML = '<span>-10°</span><span>45°</span>';
+      renderLegendLabels(ll, -10, 45, 10, value => `${value}°`);
       lu.textContent = '°C (clique no mapa)';
     } else {
       const sc = scales[layerName];
@@ -434,7 +451,7 @@ const LayerManager = (() => {
       }
       ctx2.fillStyle = grad;
       ctx2.fillRect(0, 0, w, h);
-      ll.innerHTML = `<span>${sc.min}</span><span>${sc.max}</span>`;
+      renderLegendLabels(ll, sc.min, sc.max, 10);
       lu.textContent = sc.label;
     }
   }
