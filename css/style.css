@@ -1334,10 +1334,19 @@ html, body {
     right: auto;
     bottom: calc(var(--timebar-h) + 60px);
     left: 12px;
-    width: min(var(--sidebar-w), calc(100vw - 24px));
+    width: min(168px, calc(100vw - 24px));
     max-height: min(45vh, 360px);
     overflow-y: auto;
     overscroll-behavior: contain;
+  }
+
+  #sidebar-left .sidebar-section {
+    padding-right: 6px;
+  }
+
+  #sidebar-left .layer-btn,
+  #sidebar-left .data-pill {
+    padding-right: 4px;
   }
 
   #sidebar-left.is-open {
