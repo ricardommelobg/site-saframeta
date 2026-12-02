@@ -1,0 +1,59 @@
+@media (max-width: 800px) {
+  #map-container {
+    bottom: var(--timebar-h);
+  }
+
+  #sidebar-left {
+    display: none;
+    top: auto;
+    right: auto;
+    bottom: calc(var(--timebar-h) + 60px);
+    left: 12px;
+    width: min(168px, calc(100vw - 24px));
+    max-height: min(45vh, 360px);
+    flex-direction: column;
+    gap: 8px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  #sidebar-left.is-open {
+    display: flex;
+  }
+
+  #sidebar-left .sidebar-section {
+    flex: 0 0 auto;
+    padding-right: 6px;
+  }
+
+  #sidebar-left .layer-buttons,
+  #sidebar-left .data-pills {
+    flex-direction: column;
+    overflow: visible;
+  }
+
+  #sidebar-left .layer-btn,
+  #sidebar-left .data-pill {
+    flex: 0 1 auto;
+    padding-right: 4px;
+    width: 100%;
+  }
+
+  .sidebar-toggle {
+    display: flex;
+    top: calc(var(--topbar-h) + 12px);
+    bottom: auto;
+  }
+
+  .weather-popup {
+    top: auto;
+    right: 12px;
+    bottom: calc(var(--timebar-h) + 8px);
+    left: 12px;
+    width: auto;
+    max-height: min(38vh, 320px);
+    overflow-y: auto;
+    z-index: 1050;
+  }
+}
