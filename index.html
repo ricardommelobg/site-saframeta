@@ -20,7 +20,7 @@
     rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css?v=10" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
   <style>
     /* Nav overrides — força branco independente do user-agent */
     #topbar-nav {
@@ -186,6 +186,12 @@
     <div id="map"></div>
     <canvas id="wind-canvas"></canvas>
   </div>
+
+  <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="sidebar-left"
+    aria-expanded="false">
+    <span class="sidebar-toggle-icon" aria-hidden="true">☰</span>
+    <span>Controles</span>
+  </button>
 
   <!-- ═══════════════════════════════════════════════ -->
   <!-- LEFT SIDEBAR — Layers -->
@@ -554,7 +560,7 @@
   <script src="js/wind.js?v=9"></script>
   <script src="js/layers.js?v=9"></script>
   <script src="js/map.js?v=9"></script>
-  <script src="js/ui.js?v=9"></script>
+  <script src="js/ui.js?v=10"></script>
   <script src="js/app.js?v=9"></script>
   <script>
     function navTo(page, e) {

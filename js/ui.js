@@ -372,6 +372,35 @@ const UI = (() => {
     document.getElementById('popup-close').addEventListener('click', hidePopup);
   }
 
+  function initMobileSidebar() {
+    const toggle = document.getElementById('sidebar-toggle');
+    const sidebar = document.getElementById('sidebar-left');
+    if (!toggle || !sidebar) return;
+
+    const setOpen = open => {
+      sidebar.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.querySelector('.sidebar-toggle-icon').textContent = open ? '✕' : '☰';
+      toggle.lastElementChild.textContent = open ? 'Fechar' : 'Controles';
+    };
+
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') !== 'true';
+      if (open) hidePopup();
+      setOpen(open);
+    });
+
+    document.addEventListener('click', event => {
+      if (!sidebar.classList.contains('is-open')) return;
+      if (sidebar.contains(event.target) || toggle.contains(event.target)) return;
+      setOpen(false);
+    });
+
+    sidebar.querySelectorAll('.layer-btn').forEach(button => {
+      button.addEventListener('click', () => setOpen(false));
+    });
+  }
+
   // ── Locate button ──────────────────────────────────────────
   function initLocateButton() {
     document.getElementById('btn-locate').addEventListener('click', () => {
@@ -392,6 +421,7 @@ const UI = (() => {
     initPlayButton();
     initSearch();
     initPopupClose();
+    initMobileSidebar();
     initLocateButton();
 
     // Init wind legend

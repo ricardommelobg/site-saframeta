@@ -349,6 +349,23 @@ html, body {
 }
 .pill-label { font-size: 10px; color: var(--text-muted); line-height: 1; }
 
+.sidebar-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  position: fixed;
+  top: calc(var(--topbar-h) + 12px);
+  left: 12px;
+  z-index: 1100;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font: 600 12px 'Inter', sans-serif;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+}
+
 /* ══════════════════════════════════════════════════════════
    WEATHER POPUP
    ══════════════════════════════════════════════════════════ */
@@ -1311,53 +1328,34 @@ html, body {
 }
 
 @media (max-width: 800px) {
-  #map-container {
-    bottom: calc(var(--timebar-h) + 128px);
-  }
-
   #sidebar-left {
+    display: none;
     top: auto;
-    right: 8px;
+    right: auto;
+    bottom: calc(var(--timebar-h) + 60px);
+    left: 12px;
+    width: min(var(--sidebar-w), calc(100vw - 24px));
+    max-height: min(45vh, 360px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  #sidebar-left.is-open {
+    display: flex;
+  }
+
+  .sidebar-toggle {
+    display: flex;
+  }
+
+  .weather-popup {
+    top: auto;
+    right: 12px;
     bottom: calc(var(--timebar-h) + 8px);
-    left: 8px;
+    left: 12px;
     width: auto;
-    max-height: 112px;
-    flex-direction: row;
-    align-items: stretch;
-    gap: 8px;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-width: thin;
-  }
-
-  .sidebar-section {
-    flex: 0 0 auto;
-    padding: 8px;
-  }
-
-  #sidebar-left .sidebar-section:first-child {
-    flex-basis: min(80vw, 320px);
-  }
-
-  .layer-buttons {
-    flex-direction: row;
-    overflow-x: auto;
-  }
-
-  .layer-btn {
-    flex: 0 0 auto;
-    width: auto;
-  }
-
-  #sidebar-left .sidebar-section:nth-child(2) {
-    flex-basis: 140px;
-  }
-
-  .data-pills {
-    flex-direction: row;
-  }
-
-  .data-pill {
-    flex: 0 0 86px;
+    max-height: min(38vh, 320px);
+    overflow-y: auto;
+    z-index: 1050;
   }
 }
