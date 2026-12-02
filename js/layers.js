@@ -12,6 +12,7 @@ const LayerManager = (() => {
   let rasterUrl     = null;
   let rasterLayer   = null;
   let rasterBounds  = null;
+  let imageOverlayUrl = null;
   let gridData      = [];
 
   // ── Limites da América do Sul (rectangle) ─────────────────────────────────────
@@ -173,6 +174,11 @@ const LayerManager = (() => {
     }
   }
 
+  function clearMarkerLayers() {
+    if (rainLayerGroup) rainLayerGroup.clearLayers();
+    if (cloudsLayerGroup) cloudsLayerGroup.clearLayers();
+  }
+
   function renderClouds() {
     if (!map || !gridData.length) return;
     initCloudsLayer();
@@ -201,16 +207,13 @@ const LayerManager = (() => {
   function setLayer(layerName) {
     currentLayer = layerName;
     updateLegend(layerName);
+    clearMarkerLayers();
 
     if (layerName === 'wind') {
       if (imageOverlay) imageOverlay.setOpacity(0);
       WindEngine.start();
       return;
     }
-    
-    // Clear rain and clouds layers if changing away from them
-    if (currentLayer !== 'rain' && rainLayerGroup) rainLayerGroup.clearLayers();
-    if (currentLayer !== 'clouds' && cloudsLayerGroup) cloudsLayerGroup.clearLayers();
 
     WindEngine.stop();
     WindEngine.clear();
@@ -245,12 +248,13 @@ const LayerManager = (() => {
     const boundsChanged = !currentBounds ||
       JSON.stringify(currentBounds) !== JSON.stringify(bounds);
 
-    if (imageOverlay && !boundsChanged) {
+    if (imageOverlay && !boundsChanged && imageOverlayUrl === url) {
       imageOverlay.setUrl(url);
       imageOverlay.setOpacity(opacity);
     } else {
       if (imageOverlay) map.removeLayer(imageOverlay);
       currentBounds = bounds;
+      imageOverlayUrl = url;
       imageOverlay = L.imageOverlay(url, bounds, {
         opacity,
         zIndex: 300,

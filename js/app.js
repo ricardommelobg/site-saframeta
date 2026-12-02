@@ -92,6 +92,7 @@ const App = (() => {
       const field  = (typeof WRFData !== 'undefined' && WRFData.isAvailable())
         ? await WRFData.getWindField(bounds, zoom, hourIndex)
         : await WeatherAPI.fetchHourlyGrid(bounds, zoom, hourIndex);
+      if (activeLayer !== 'wind' || hourIndex !== currentSliderHour) return;
       if (field.length) WindEngine.setWindField(field);
     } catch (e) {
       console.warn('Hourly wind error:', e);
@@ -124,6 +125,8 @@ const App = (() => {
       return;
     }
 
+    const requestedHour = currentSliderHour;
+    const requestedLayer = activeLayer;
     try {
       if (layerLats.length === 0) generateGrid();
 
@@ -139,6 +142,7 @@ const App = (() => {
       const results = await res.json();
 
       if (!Array.isArray(results)) return;
+      if (activeLayer !== requestedLayer || currentSliderHour !== requestedHour) return;
 
       layerHourlyData = results;
       updateLayerForHour(currentSliderHour);
