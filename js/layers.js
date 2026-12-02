@@ -6,7 +6,12 @@
 const LayerManager = (() => {
   let map;
   let currentLayer  = 'wind';
-  let imageOverlay  = null;   // L.imageOverlay — posicionado nos limites do Brasil
+  let imageOverlay  = null;   // L.imageOverlay — posicionado nos limites do Brasil / WRF
+  let currentBounds = null;
+  let rasterMode    = false;
+  let rasterUrl     = null;
+  let rasterLayer   = null;
+  let rasterBounds  = null;
   let gridData      = [];
   let cityLabelsData= [];
   let tempLabels    = [];
@@ -73,10 +78,27 @@ const LayerManager = (() => {
   const scales = {
     rain: {
       toRGB: v => {
-        const t = Math.min(v / 30, 1);
-        return [0, Math.round(50 + t * 100), Math.round(180 + t * 75)];
+        const stops = [
+          [ 0, [ 56, 189, 248]],
+          [ 5, [ 37,  99, 235]],
+          [15, [124,  58, 237]],
+          [30, [219,  39, 119]],
+        ];
+        const val = Math.min(Math.max(v, 0), 30);
+        for (let i = 1; i < stops.length; i++) {
+          const [t0, c0] = stops[i - 1];
+          const [t1, c1] = stops[i];
+          if (val <= t1 || i === stops.length - 1) {
+            const s = (val - t0) / (t1 - t0);
+            return [
+              Math.round(c0[0] + s * (c1[0] - c0[0])),
+              Math.round(c0[1] + s * (c1[1] - c0[1])),
+              Math.round(c0[2] + s * (c1[2] - c0[2])),
+            ];
+          }
+        }
       },
-      alpha: 200, label: 'mm', min: 0, max: 30,
+      alpha: 220, label: 'mm/h', min: 0, max: 30,
     },
     clouds: {
       toRGB: v => {
@@ -195,6 +217,15 @@ const LayerManager = (() => {
     WindEngine.stop();
     WindEngine.clear();
 
+    if (rasterMode) {
+      if (rasterLayer === layerName && rasterUrl && rasterBounds) {
+        applyImageOverlay(rasterUrl, rasterBounds, 0.85);
+      }
+      if (layerName === 'temperature') showLabels();
+      else removeLabels();
+      return;
+    }
+
     if (gridData.length) {
       if (layerName === 'rain') {
         if (imageOverlay) imageOverlay.setOpacity(0);
@@ -212,8 +243,52 @@ const LayerManager = (() => {
     }
   }
 
+  function applyImageOverlay(url, bounds, opacity = 0.85) {
+    if (!map) return;
+    const boundsChanged = !currentBounds ||
+      JSON.stringify(currentBounds) !== JSON.stringify(bounds);
+
+    if (imageOverlay && !boundsChanged) {
+      imageOverlay.setUrl(url);
+      imageOverlay.setOpacity(opacity);
+    } else {
+      if (imageOverlay) map.removeLayer(imageOverlay);
+      currentBounds = bounds;
+      imageOverlay = L.imageOverlay(url, bounds, {
+        opacity,
+        zIndex: 300,
+        interactive: false,
+        crossOrigin: true,
+      }).addTo(map);
+    }
+  }
+
+  function setRasterOverlay(url, bounds, layerName) {
+    rasterMode = Boolean(url);
+    rasterUrl = url;
+    rasterLayer = layerName || currentLayer;
+    rasterBounds = bounds;
+    if (layerName) currentLayer = layerName;
+
+    if (rainLayerGroup) rainLayerGroup.clearLayers();
+    if (cloudsLayerGroup) cloudsLayerGroup.clearLayers();
+
+    if (currentLayer === 'wind' || !url) {
+      if (imageOverlay) imageOverlay.setOpacity(0);
+      removeLabels();
+      return;
+    }
+
+    WindEngine.stop();
+    WindEngine.clear();
+    applyImageOverlay(url, bounds, 0.85);
+    if (currentLayer === 'temperature') showLabels();
+    else removeLabels();
+  }
+
   // ── Dados do grid vêm do app.js ────────────────────────────
   function setData(data) {
+    rasterMode = false;
     gridData = data || [];
     if (currentLayer !== 'wind' && gridData.length) {
       if (currentLayer === 'rain') {
@@ -326,17 +401,7 @@ const LayerManager = (() => {
     ctx.putImageData(imgData, 0, 0);
     const dataUrl = canvas.toDataURL();
 
-    if (imageOverlay) {
-      imageOverlay.setUrl(dataUrl);
-      imageOverlay.setOpacity(0.8);
-    } else {
-    imageOverlay = L.imageOverlay(dataUrl, SA_BOUNDS, {
-        opacity: 0.8,
-        zIndex: 300,
-        interactive: false,
-        crossOrigin: true,
-    }).addTo(map);
-}
+    applyImageOverlay(dataUrl, SA_BOUNDS, 0.8);
   }
 
   // ── Labels das cidades ─────────────────────────────────────
@@ -422,5 +487,5 @@ const LayerManager = (() => {
     }
   }
 
-  return { init, setLayer, setData, setCityLabels };
+  return { init, setLayer, setData, setRasterOverlay, setCityLabels };
 })();

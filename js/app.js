@@ -68,10 +68,18 @@ const App = (() => {
       refreshWindField();
     }, 800));
 
-    // 8. Carga inicial: vento + temperatura em paralelo
+    // 7.5 Verifica se há dados locais ingeridos do CPTEC WRF 07km
+    const hasWrf = typeof WRFData !== 'undefined' ? await WRFData.init() : false;
+    if (hasWrf) {
+      const meta = WRFData.getMeta();
+      console.info(`[SafraMeta] Fonte ativa: ${meta.source} (rodada ${meta.run_utc})`);
+      if (LayerManager.setCityLabels) LayerManager.setCityLabels(BR_CAPITALS);
+    }
+
+    // 8. Carga inicial: vento + camada em paralelo
     await Promise.all([
       refreshWindField(),
-      refreshLayerData(),   // pré-carrega grid de temperatura
+      refreshLayerData(),
     ]);
 
     // 9. Start wind animation
@@ -99,7 +107,9 @@ const App = (() => {
     try {
       const bounds = map.getBounds();
       const zoom   = map.getZoom();
-      const field  = await WeatherAPI.fetchHourlyGrid(bounds, zoom, hourIndex);
+      const field  = (typeof WRFData !== 'undefined' && WRFData.isAvailable())
+        ? await WRFData.getWindField(bounds, zoom, hourIndex)
+        : await WeatherAPI.fetchHourlyGrid(bounds, zoom, hourIndex);
       if (field.length) WindEngine.setWindField(field);
     } catch (e) {
       console.warn('Hourly wind error:', e);
@@ -132,6 +142,11 @@ const App = (() => {
   }
 
   async function refreshLayerData() {
+    if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
+      updateLayerForHour(currentSliderHour);
+      return;
+    }
+
     try {
       if (layerLats.length === 0) generateGrid();
 
@@ -156,6 +171,16 @@ const App = (() => {
   }
 
   function updateLayerForHour(hourIndex) {
+    if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
+      if (activeLayer === 'wind') return;
+      const url = WRFData.getOverlayUrl(activeLayer, hourIndex);
+      const bounds = WRFData.getMeta().bounds;
+      if (url && bounds && LayerManager.setRasterOverlay) {
+        LayerManager.setRasterOverlay(url, bounds, activeLayer);
+      }
+      return;
+    }
+
     if (!layerHourlyData) return;
 
     const data = layerHourlyData.map((r, i) => {
@@ -182,8 +207,9 @@ const App = (() => {
   // ── Load weather at clicked point ──────────────────────────
   async function loadWeatherAt(lat, lon) {
     try {
+      const useWrf = typeof WRFData !== 'undefined' && WRFData.isAvailable() && WRFData.hasCoverage(lat, lon);
       const [weatherData, cityName] = await Promise.all([
-        WeatherAPI.fetchPoint(lat, lon),
+        useWrf ? WRFData.fetchPointData(lat, lon, currentSliderHour) : WeatherAPI.fetchPoint(lat, lon),
         WeatherAPI.reverseGeocode(lat, lon),
       ]);
       currentWeatherData = weatherData;

@@ -192,6 +192,85 @@ const UI = (() => {
     clearInterval(playInterval);
   }
 
+  // ── Coordinate Parser ──────────────────────────────────────
+  function parseCoordinates(raw) {
+    if (!raw) return null;
+    const cleaned = raw
+      .trim()
+      .replace(/\b(?:lat(?:itude)?|lon(?:gitude)?|lng)\s*[:=]?\s*/gi, '');
+
+    // 1. Formato GMS / graus e minutos (ex: 23°33'02"S 46°38'00"W ou 23°33.5'S 46°38'O)
+    const dmsCore = `([+-]?\\d+(?:[.,]\\d+)?)\\s*°\\s*(?:(\\d+(?:[.,]\\d+)?)\\s*[′']\\s*(?:(\\d+(?:[.,]\\d+)?)\\s*(?:[″"]|'')?)?)?`;
+    const dmsPart = new RegExp(`(?:([NSEWOL])\\s*${dmsCore}|${dmsCore}(?:\\s*([NSEWOL])(?!\\d))?)`, 'gi');
+    const dmsMatches = [...cleaned.matchAll(dmsPart)];
+    if (dmsMatches.length === 2 && /[°′']/.test(cleaned)) {
+      const leftover = cleaned.replace(dmsPart, '').replace(/[\s,;\/|]+/g, '');
+      if (leftover === '') {
+        const parsed = dmsMatches.map(m => {
+          const isPrefix = m[2] !== undefined;
+          const hemi = (isPrefix ? m[1] : m[8] || '').toUpperCase();
+          const degRaw = isPrefix ? m[2] : m[5];
+          const minRaw = isPrefix ? m[3] : m[6];
+          const secRaw = isPrefix ? m[4] : m[7];
+          const degStr = degRaw.replace(',', '.');
+          const negSign = degStr.startsWith('-');
+          const deg = Math.abs(parseFloat(degStr));
+          const min = minRaw ? parseFloat(minRaw.replace(',', '.')) : 0;
+          const sec = secRaw ? parseFloat(secRaw.replace(',', '.')) : 0;
+          if (Number.isNaN(deg) || min >= 60 || sec >= 60) return null;
+          let val = deg + min / 60 + sec / 3600;
+          if (hemi === 'S' || hemi === 'W' || hemi === 'O' || (hemi === '' && negSign)) val = -val;
+          return { val, hemi };
+        });
+        if (parsed[0] && parsed[1]) {
+          let [a, b] = parsed;
+          if (['E', 'W', 'O', 'L'].includes(a.hemi) && ['N', 'S'].includes(b.hemi)) {
+            [a, b] = [b, a];
+          }
+          if (Math.abs(a.val) <= 90 && Math.abs(b.val) <= 180) {
+            return { lat: a.val, lon: b.val };
+          }
+        }
+      }
+    }
+
+    // 2. Formato decimal (ex: -23.5505, -46.6333 | -23,55 -46,63 | 23.55S 46.63O)
+    const decPart = /(?:([NSEWOL])\s*([+-]?\d+(?:[.,]\d+)?)|([+-]?\d+(?:[.,]\d+)?)(?:\s*([NSEWOL])(?!\d))?)/gi;
+    const decMatches = [...cleaned.matchAll(decPart)];
+    if (decMatches.length === 2) {
+      const leftover = cleaned.replace(decPart, '').replace(/[\s,;\/|]+/g, '');
+      if (leftover === '') {
+        const parsed = decMatches.map(m => {
+          const isPrefix = m[2] !== undefined;
+          const hemi = (isPrefix ? m[1] : m[4] || '').toUpperCase();
+          const numStr = (isPrefix ? m[2] : m[3]).replace(',', '.');
+          let val = parseFloat(numStr);
+          if (Number.isNaN(val)) return null;
+          if (hemi === 'S' || hemi === 'W' || hemi === 'O') val = -Math.abs(val);
+          else if (hemi === 'N' || hemi === 'E' || hemi === 'L') val = Math.abs(val);
+          return { val, hemi };
+        });
+        if (parsed[0] && parsed[1]) {
+          let [a, b] = parsed;
+          if (['E', 'W', 'O', 'L'].includes(a.hemi) && ['N', 'S'].includes(b.hemi)) {
+            [a, b] = [b, a];
+          }
+          if (Math.abs(a.val) <= 90 && Math.abs(b.val) <= 180) {
+            return { lat: a.val, lon: b.val };
+          }
+        }
+      }
+    }
+
+    return null;
+  }
+
+  function goToLocation(lat, lon, zoom = 11) {
+    MapController.flyTo(lat, lon, zoom);
+    MapController.setClickMarker(lat, lon);
+    App.loadWeatherAt(lat, lon);
+  }
+
   // ── Search ─────────────────────────────────────────────────
   function initSearch() {
     const input   = document.getElementById('search-input');
@@ -202,7 +281,25 @@ const UI = (() => {
       clearTimeout(debounce);
       const q = input.value.trim();
       if (q.length < 3) { results.classList.add('hidden'); return; }
+      if (parseCoordinates(q)) {
+        doSearch(q);
+        return;
+      }
       debounce = setTimeout(() => doSearch(q), 400);
+    });
+
+    input.addEventListener('keydown', e => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      clearTimeout(debounce);
+      const q = input.value.trim();
+      const coords = parseCoordinates(q);
+      if (coords) {
+        results.classList.add('hidden');
+        goToLocation(coords.lat, coords.lon, 11);
+      } else if (q.length >= 3) {
+        doSearch(q);
+      }
     });
 
     document.addEventListener('click', e => {
@@ -212,6 +309,22 @@ const UI = (() => {
 
   async function doSearch(query) {
     const results = document.getElementById('search-results');
+    const coords = parseCoordinates(query);
+
+    if (coords) {
+      results.innerHTML = '';
+      const div = document.createElement('div');
+      div.className = 'search-result-item';
+      div.innerHTML = `<span class="result-icon">🎯</span>Coordenadas: ${coords.lat.toFixed(4)}°, ${coords.lon.toFixed(4)}°`;
+      div.addEventListener('click', () => {
+        results.classList.add('hidden');
+        goToLocation(coords.lat, coords.lon, 11);
+      });
+      results.appendChild(div);
+      results.classList.remove('hidden');
+      return;
+    }
+
     results.innerHTML = '<div class="search-result-item"><span>Buscando...</span></div>';
     results.classList.remove('hidden');
 
@@ -230,8 +343,7 @@ const UI = (() => {
           results.classList.add('hidden');
           document.getElementById('search-input').value = item.display_name.split(',')[0];
           const lat = parseFloat(item.lat), lon = parseFloat(item.lon);
-          MapController.flyTo(lat, lon, 8);
-          App.loadWeatherAt(lat, lon);
+          goToLocation(lat, lon, 8);
         });
         results.appendChild(div);
       });
