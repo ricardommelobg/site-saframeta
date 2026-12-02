@@ -1298,7 +1298,6 @@ html, body {
 }
 
 @media (max-width: 600px) {
-  #sidebar-left { display: none; }
   .weather-popup { 
     width: calc(100vw - 32px); 
     right: 16px; 
@@ -1309,4 +1308,56 @@ html, body {
   .weather-popup .stat-value { font-size: 11px; }
   .weather-popup .stat-label { font-size: 8px; }
   .topbar-right .coord-display { display: none; }
+}
+
+@media (max-width: 800px) {
+  #map-container {
+    bottom: calc(var(--timebar-h) + 128px);
+  }
+
+  #sidebar-left {
+    top: auto;
+    right: 8px;
+    bottom: calc(var(--timebar-h) + 8px);
+    left: 8px;
+    width: auto;
+    max-height: 112px;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 8px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+  }
+
+  .sidebar-section {
+    flex: 0 0 auto;
+    padding: 8px;
+  }
+
+  #sidebar-left .sidebar-section:first-child {
+    flex-basis: min(80vw, 320px);
+  }
+
+  .layer-buttons {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .layer-btn {
+    flex: 0 0 auto;
+    width: auto;
+  }
+
+  #sidebar-left .sidebar-section:nth-child(2) {
+    flex-basis: 140px;
+  }
+
+  .data-pills {
+    flex-direction: row;
+  }
+
+  .data-pill {
+    flex: 0 0 86px;
+  }
 }
