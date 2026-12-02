@@ -30,7 +30,7 @@
   --border-glow:   rgba(249,115,22,0.35);
 
   /* Spacing */
-  --topbar-h:  56px;
+  --topbar-h:  80px;
   --sidebar-w: 200px;
   --timebar-h: 80px;
 
@@ -79,7 +79,7 @@ html, body {
   flex-shrink: 0;
 }
 .logo-icon-img {
-  height: 34px;
+  height: 68px;
   width: auto;
   object-fit: contain;
   filter: drop-shadow(0 0 6px rgba(0, 210, 170, 0.30));
@@ -607,11 +607,11 @@ html, body {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 180px;
-  height: 180px;
+  width: min(540px, 90vw);
+  height: min(220px, 32vh);
 }
 .loading-logo-img {
-  width: 160px;
+  width: min(480px, 82vw);
   height: auto;
   object-fit: contain;
   position: relative;
@@ -1287,6 +1287,7 @@ html, body {
 
 /* Responsive */
 @media (max-width: 800px) {
+  .logo-icon-img { height: 48px; }
   .topbar-nav { display: none; }
   .page-panel { margin: 6px 8px 0; border-radius: 14px; }
   .page-hero { padding: 28px 20px 20px; }

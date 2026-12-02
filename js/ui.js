@@ -352,7 +352,7 @@ const UI = (() => {
     }
   }
 
-  // ── Coordinates display ────────────────────────────────────
+  // ── Coordinates & hover weather readout ────────────────────
   function updateCoords(lat, lng) {
     const latStr = `${Math.abs(lat).toFixed(2)}°${lat >= 0 ? 'N' : 'S'}`;
     const lonStr = `${Math.abs(lng).toFixed(2)}°${lng >= 0 ? 'E' : 'W'}`;

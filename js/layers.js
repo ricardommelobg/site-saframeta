@@ -13,8 +13,6 @@ const LayerManager = (() => {
   let rasterLayer   = null;
   let rasterBounds  = null;
   let gridData      = [];
-  let cityLabelsData= [];
-  let tempLabels    = [];
 
   // ── Limites da América do Sul (rectangle) ─────────────────────────────────────
   const SA_BOUNDS = [[-60, -110], [15, -20]]; // South America bounds
@@ -43,19 +41,20 @@ const LayerManager = (() => {
   const HEATMAP_W = 200;  // resolução do canvas do heatmap (px)
   const HEATMAP_H = 200;
 
-  // ── Paleta de temperatura ──────────────────────────────────
+  // ── Paleta de temperatura (alto contraste para clima brasileiro) ──
   function tempToRGB(t) {
     const stops = [
-      [-25, [  0,   0, 255, 1.0]], // Azul profundo (muito frio)
-      [-10, [  0, 120, 255, 1.0]], // Azul vibrante
-      [  0, [  0, 255, 255, 1.0]], // Ciano vibrante
-      [ 10, [  0, 255, 100, 1.0]], // Verde-azulado/Menta brilhante
-      [ 18, [150, 255,   0, 0.6]], // Verde-limão vibrante
-      [ 25, [255, 255,   0, 0.25]], // Amarelo puro vibrante (25% opacidade)
-      [ 32, [255, 120,   0, 0.6]], // Laranja puro vibrante
-      [ 40, [255,   0,   0, 1.0]], // Vermelho puro vibrante
-      [ 50, [150,   0, 100, 1.0]], // Vermelho escuro/Magenta (extremo calor)
+      [-10, [  0,  70, 255, 0.85]], // Azul profundo
+      [  0, [  0, 180, 255, 0.80]], // Azul celeste
+      [ 10, [ 34, 211, 238, 0.72]], // Ciano
+      [ 16, [ 52, 211, 153, 0.68]], // Verde-menta
+      [ 22, [163, 230,  53, 0.68]], // Verde-limão
+      [ 27, [250, 204,  21, 0.72]], // Amarelo ouro
+      [ 32, [249, 115,  22, 0.78]], // Laranja vibrante
+      [ 37, [239,  68,  68, 0.85]], // Vermelho
+      [ 45, [153,  27,  80, 0.92]], // Magenta escuro
     ];
+    if (t <= stops[0][0]) return stops[0][1];
     for (let i = 1; i < stops.length; i++) {
       const [t0, c0] = stops[i - 1];
       const [t1, c1] = stops[i];
@@ -205,7 +204,6 @@ const LayerManager = (() => {
 
     if (layerName === 'wind') {
       if (imageOverlay) imageOverlay.setOpacity(0);
-      removeLabels();
       WindEngine.start();
       return;
     }
@@ -220,9 +218,9 @@ const LayerManager = (() => {
     if (rasterMode) {
       if (rasterLayer === layerName && rasterUrl && rasterBounds) {
         applyImageOverlay(rasterUrl, rasterBounds, 0.85);
+      } else if (imageOverlay) {
+        imageOverlay.setOpacity(0);
       }
-      if (layerName === 'temperature') showLabels();
-      else removeLabels();
       return;
     }
 
@@ -235,7 +233,6 @@ const LayerManager = (() => {
         renderClouds();
       } else {
         drawHeatmap();
-        if (layerName === 'temperature') showLabels();
       }
     } else {
       // Ainda sem dados — dispara carregamento
@@ -275,15 +272,12 @@ const LayerManager = (() => {
 
     if (currentLayer === 'wind' || !url) {
       if (imageOverlay) imageOverlay.setOpacity(0);
-      removeLabels();
       return;
     }
 
     WindEngine.stop();
     WindEngine.clear();
     applyImageOverlay(url, bounds, 0.85);
-    if (currentLayer === 'temperature') showLabels();
-    else removeLabels();
   }
 
   // ── Dados do grid vêm do app.js ────────────────────────────
@@ -299,14 +293,8 @@ const LayerManager = (() => {
         renderClouds();
       } else {
         drawHeatmap();
-        if (currentLayer === 'temperature') showLabels();
       }
     }
-  }
-
-  function setCityLabels(data) {
-    cityLabelsData = data || [];
-    if (currentLayer === 'temperature') showLabels();
   }
 
   // ── Renderização do Heatmap ────────────────────────────────
@@ -404,46 +392,6 @@ const LayerManager = (() => {
     applyImageOverlay(dataUrl, SA_BOUNDS, 0.8);
   }
 
-  // ── Labels das cidades ─────────────────────────────────────
-  function showLabels() {
-    removeLabels();
-    if (!cityLabelsData.length) return;
-
-    cityLabelsData.forEach(pt => {
-      if (!pt.name) return;
-
-      const icon = L.divIcon({
-        html: `<div style="
-          background: rgba(0,0,0,0.62);
-          padding: 2px 8px;
-          border-radius: 4px;
-          color: #fff;
-          font-size: 11px;
-          font-family: Inter, sans-serif;
-          font-weight: 500;
-          white-space: nowrap;
-          box-shadow: 0 1px 4px rgba(0,0,0,0.4);
-          cursor: pointer;
-        ">${pt.name}</div>`,
-        className:  '',
-        iconSize:   [110, 22],
-        iconAnchor: [55, 11],
-      });
-
-      const marker = L.marker([pt.lat, pt.lon], { icon, interactive: true }).addTo(map);
-      marker.on('click', () => {
-        if (typeof MapController !== 'undefined') MapController.setClickMarker(pt.lat, pt.lon);
-        if (typeof App !== 'undefined') App.loadWeatherAt(pt.lat, pt.lon);
-      });
-      tempLabels.push(marker);
-    });
-  }
-
-  function removeLabels() {
-    tempLabels.forEach(m => map.removeLayer(m));
-    tempLabels = [];
-  }
-
   // ── Legenda ────────────────────────────────────────────────
   function updateLegend(layerName) {
     const lc = document.getElementById('legend-canvas');
@@ -462,15 +410,15 @@ const LayerManager = (() => {
 
     if (layerName === 'temperature') {
       const grad = ctx2.createLinearGradient(0, 0, w, 0);
-      const stops2 = [[-25,0],[-10,.2],[0,.33],[10,.47],[18,.57],[25,.66],[32,.79],[40,.93],[50,1]];
+      const stops2 = [[-10,0],[0,0.18],[10,0.36],[16,0.47],[22,0.58],[27,0.67],[32,0.76],[37,0.85],[45,1]];
       stops2.forEach(([t, pos]) => {
         const [r, g, b] = tempToRGB(t);
         grad.addColorStop(pos, `rgb(${r},${g},${b})`);
       });
       ctx2.fillStyle = grad;
       ctx2.fillRect(0, 0, w, h);
-      ll.innerHTML = '<span>-25°</span><span>45°</span>';
-      lu.textContent = '°C';
+      ll.innerHTML = '<span>-10°</span><span>45°</span>';
+      lu.textContent = '°C (clique no mapa)';
     } else {
       const sc = scales[layerName];
       if (!sc) return;
@@ -487,5 +435,5 @@ const LayerManager = (() => {
     }
   }
 
-  return { init, setLayer, setData, setRasterOverlay, setCityLabels };
+  return { init, setLayer, setData, setRasterOverlay };
 })();

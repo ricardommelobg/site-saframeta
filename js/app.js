@@ -14,24 +14,6 @@ const App = (() => {
   let layerLons = [];
   let currentSliderHour = new Date().getHours();
 
-  const BR_CAPITALS = [
-    { name: 'Manaus',         lat: -3.10,  lon: -60.02 },
-    { name: 'Belém',          lat: -1.46,  lon: -48.50 },
-    { name: 'Fortaleza',      lat: -3.72,  lon: -38.54 },
-    { name: 'Recife',         lat: -8.05,  lon: -34.88 },
-    { name: 'Salvador',       lat: -12.97, lon: -38.50 },
-    { name: 'Brasília',       lat: -15.78, lon: -47.93 },
-    { name: 'Belo Horizonte', lat: -19.92, lon: -43.94 },
-    { name: 'Rio de Janeiro', lat: -22.91, lon: -43.17 },
-    { name: 'São Paulo',      lat: -23.55, lon: -46.63 },
-    { name: 'Curitiba',       lat: -25.43, lon: -49.27 },
-    { name: 'Porto Alegre',   lat: -30.03, lon: -51.23 },
-    { name: 'Goiânia',        lat: -16.68, lon: -49.26 },
-    { name: 'Campo Grande',   lat: -20.44, lon: -54.65 },
-    { name: 'Cuiabá',         lat: -15.60, lon: -56.10 },
-    { name: 'Palmas',         lat: -10.18, lon: -48.35 },
-  ];
-
   // ── Bootstrap ──────────────────────────────────────────────
   async function init() {
     try {
@@ -58,22 +40,22 @@ const App = (() => {
       loadWeatherAt(lat, lng);
     });
 
-    // 6. Map event: mousemove → update coordinate display
+    // 6. Map event: mousemove → coordenadas
     map.on('mousemove', (e) => {
       UI.updateCoords(e.latlng.lat, e.latlng.lng);
     });
 
-    // 7. Map event: moveend → atualiza vento (heatmap é fixo ao Brasil, não precisa atualizar)
+    // 7. Map event: moveend → atualiza vento
     map.on('moveend', debounce(() => {
       refreshWindField();
-    }, 800));
+    }, 500));
 
     // 7.5 Verifica se há dados locais ingeridos do CPTEC WRF 07km
     const hasWrf = typeof WRFData !== 'undefined' ? await WRFData.init() : false;
     if (hasWrf) {
       const meta = WRFData.getMeta();
       console.info(`[SafraMeta] Fonte ativa: ${meta.source} (rodada ${meta.run_utc})`);
-      if (LayerManager.setCityLabels) LayerManager.setCityLabels(BR_CAPITALS);
+      WRFData.loadHourGrid(currentSliderHour).catch(() => {});
     }
 
     // 8. Carga inicial: vento + camada em paralelo
@@ -134,11 +116,6 @@ const App = (() => {
         layerLons.push(lon.toFixed(3));
       }
     }
-
-    BR_CAPITALS.forEach(c => {
-      layerLats.push(c.lat.toFixed(3));
-      layerLons.push(c.lon.toFixed(3));
-    });
   }
 
   async function refreshLayerData() {
@@ -172,6 +149,8 @@ const App = (() => {
 
   function updateLayerForHour(hourIndex) {
     if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
+      // Pré-carrega o grid binário para consultas ao clicar no mapa
+      WRFData.loadHourGrid(hourIndex).catch(() => {});
       if (activeLayer === 'wind') return;
       const url = WRFData.getOverlayUrl(activeLayer, hourIndex);
       const bounds = WRFData.getMeta().bounds;
@@ -188,7 +167,6 @@ const App = (() => {
       return {
         lat:      parseFloat(layerLats[i]),
         lon:      parseFloat(layerLons[i]),
-        name:     i >= 81 ? BR_CAPITALS[i - 81].name : null,
         temp:     h.temperature_2m?.[hourIndex]          ?? 0,
         rain:     h.precipitation?.[hourIndex]           ?? 0,
         clouds:   h.cloud_cover?.[hourIndex]             ?? 0,
@@ -196,11 +174,7 @@ const App = (() => {
       };
     });
 
-    const gridData   = data.slice(0, 81);
-    const citiesData = data.slice(81);
-
-    if (gridData.length)   LayerManager.setData(gridData);
-    if (citiesData.length && LayerManager.setCityLabels) LayerManager.setCityLabels(citiesData);
+    if (data.length) LayerManager.setData(data);
   }
 
 
