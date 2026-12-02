@@ -4,19 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Serviços — SafraMeta</title>
-  <meta name="description" content="Serviços de precisão climática oferecidos pela SafraMeta." />
+  <meta name="description" content="Monitoramento meteorológico, inteligência agronômica e projeções climáticas personalizadas para sua propriedade." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/quem-somos.css" />
   <link rel="stylesheet" href="css/servicos.css" />
 </head>
-<body>
+<body class="services-page">
 
   <header id="topbar">
     <a href="index.html" class="logo">
-      <img src="imagens/logo-novo-semfundo.png" alt="SafraMeta" class="logo-img" />
-      <span class="logo-text">Safra<span class="logo-accent">Meta</span></span>
+      <img src="imagens/saframeta-logo.png" alt="SafraMeta - Meteorologia para o Agronegócio" class="logo-img" />
     </a>
     <div class="mobile-menu-btn" id="mobile-menu-btn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
@@ -30,86 +29,108 @@
   </header>
 
   <!-- HERO -->
-  <div class="hero" style="min-height: 300px; padding: calc(var(--topbar-h) + 40px) 24px 40px;">
-    <div class="hero-badge">Plataforma</div>
+  <div class="hero">
+    <div class="hero-badge">Serviços personalizados</div>
     <h1 class="hero-title">
-      Nossos <span>Serviços</span>
+      Monitoramento completo<br>
+      <span>do clima à decisão</span>
     </h1>
     <p class="hero-sub">
-      Soluções climáticas de precisão para o agronegócio
+      Soluções de monitoramento e inteligência preditiva entregues pelas coordenadas exatas da sua propriedade.
     </p>
   </div>
 
   <div class="container">
-    <div class="services-grid">
-      <!-- Card 1 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 20l-5.5-2.5a1 1 0 0 1-.5-.9V5.5a1 1 0 0 1 .5-.9L9 2l6 3 5.5-2.5a1 1 0 0 1 1 .5v11.1a1 1 0 0 1-.5.9L15 22l-6-3z"></path><path d="M9 2v20"></path><path d="M15 2v20"></path></svg>
+    <section class="content-section services-intro">
+      <p class="section-label">Monitoramento hiperlocalizado</p>
+      <h2 class="section-title">Soluções completas para sua propriedade</h2>
+      <p class="section-intro">Todas as entregas da <strong>SAFRAMETA</strong> são personalizadas pelas coordenadas geográficas — <strong>latitude e longitude</strong> da sua fazenda — e disponibilizadas de forma contínua por <strong>assinatura anual</strong>.</p>
+    </section>
+
+    <section class="content-section service-section">
+      <div class="service-heading">
+        <span class="service-number">01</span>
+        <div>
+          <p class="section-label">Até 16 dias</p>
+          <h2 class="section-title">Previsão meteorológica e monitoramento de solo</h2>
         </div>
-        <h3>Precisão Georreferenciada</h3>
-        <p>Monitoramos o clima <strong>exatamente nas coordenadas da sua fazenda</strong>, não na cidade mais próxima.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
       </div>
-      <!-- Card 2 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+      <p class="section-intro">Com base em dados de satélite da <strong>NOAA</strong>, você recebe relatórios precisos para orientar o manejo diário e operacional da lavoura.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">AC</span><h3>Condições atmosféricas</h3><p>Volume e distribuição de chuva, temperatura do ar, umidade relativa e velocidade/direção do vento.</p></article>
+        <article class="feature-card"><span class="feature-icon">RS</span><h3>Alertas de risco climático</h3><p>Monitoramento de temporais e risco de geada para antecipar ações de proteção e manejo.</p></article>
+        <article class="feature-card"><span class="feature-icon">DS</span><h3>Dinâmica do solo</h3><p>Acompanhamento da temperatura e da umidade do solo para operações de campo mais eficientes.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section service-section">
+      <div class="service-heading">
+        <span class="service-number">02</span>
+        <div>
+          <p class="section-label">Inteligência artificial</p>
+          <h2 class="section-title">Inteligência agronômica e fitossanitária</h2>
         </div>
-        <h3>Umidade do Solo</h3>
-        <p>Estimativas avançadas da água disponível no solo para evitar estresse hídrico na planta em estádios críticos.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
       </div>
-      <!-- Card 3 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path></svg>
+      <p class="section-intro">Algoritmos próprios cruzam os dados meteorológicos de 16 dias com parâmetros agronômicos para antecipar cenários críticos.</p>
+      <div class="feature-grid feature-grid-two">
+        <article class="feature-card"><span class="feature-icon">JP</span><h3>Janelas ideais de plantio</h3><p>Identificação dos melhores dias e condições de umidade e temperatura do solo para semeadura, otimizando germinação e estande inicial.</p></article>
+        <article class="feature-card"><span class="feature-icon">DF</span><h3>Alerta de doenças fúngicas</h3><p>Monitoramento das condições favoráveis ao desenvolvimento de fungos, baseado nos estudos da <strong>EMBRAPA</strong>, permitindo ações preventivas.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section service-section">
+      <div class="service-heading">
+        <span class="service-number">03</span>
+        <div>
+          <p class="section-label">Até 180 dias</p>
+          <h2 class="section-title">Projeções climáticas e agronômicas de longo prazo</h2>
         </div>
-        <h3>Perfil de Temperatura do Solo</h3>
-        <p>Mapeamos a temperatura na <strong>superfície, a 40cm e a 1 metro</strong> de profundidade para decisões de plantio ideais.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
       </div>
-      <!-- Card 4 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg>
+      <p class="section-intro">Combinamos <strong>80 anos de séries históricas do Instituto Europeu de Meteorologia</strong> com modelos avançados de IA para planejar safra, insumos e risco.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">TC</span><h3>Tendência de chuvas</h3><p>Projeção pluviométrica com até seis meses de antecedência para apoiar decisões estratégicas.</p></article>
+        <article class="feature-card"><span class="feature-icon">UH</span><h3>Umidade do solo em múltiplas camadas</h3><p>Estimativa da reserva hídrica em profundidade para culturas de verão, inverno ou segunda safra.</p></article>
+        <article class="feature-card"><span class="feature-icon">RF</span><h3>Risco fitossanitário</h3><p>Antecipação de cenários propícios a doenças ao longo de todo o ciclo produtivo.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section service-section">
+      <div class="service-heading">
+        <span class="service-number">04</span>
+        <div>
+          <p class="section-label">Pecuária</p>
+          <h2 class="section-title">Bem-estar e conforto animal</h2>
         </div>
-        <h3>Previsão de Doenças</h3>
-        <p>Modelos epidemiológicos que usam molhamento foliar e temperatura para prever favorabilidade de pragas e doenças.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
       </div>
-      <!-- Card 5 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-        </div>
-        <h3>Conforto Animal (THI)</h3>
-        <p>Métricas de Índice de Temperatura e Umidade (THI) para antecipar ondas de calor e garantir o manejo ideal do gado.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
+      <p class="section-intro">Soluções para pecuária de corte e leite que evitam perdas produtivas e reprodutivas causadas pelo estresse térmico.</p>
+      <div class="feature-grid feature-grid-two">
+        <article class="feature-card"><span class="feature-icon">CT</span><h3>Relatórios de conforto térmico</h3><p>Índices meteorológicos aplicados à realidade do rebanho e às condições específicas da propriedade.</p></article>
+        <article class="feature-card"><span class="feature-icon">MM</span><h3>Sugestões de manejo</h3><p>Recomendações de sombreamento, água, horários de manejo e ajustes nutricionais alinhadas às diretrizes da <strong>EMBRAPA</strong>.</p></article>
       </div>
-      <!-- Card 6 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
-        </div>
-        <h3>IA e Projeções de Longo Prazo</h3>
-        <p>Utilizamos <strong>Inteligência Artificial</strong> para realizar projeções meteorológicas de <strong>até 6 meses</strong>, baseadas em um sólido histórico de <strong>80 anos de informações</strong>.</p>
-        <a href="#" class="service-link">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg></a>
+    </section>
+
+    <section class="content-section contracting-section">
+      <p class="section-label">Como funciona</p>
+      <h2 class="section-title">Contratação simples e contínua</h2>
+      <div class="steps-grid">
+        <article class="step-card"><span>01</span><h3>Cadastro da propriedade</h3><p>Informe a <strong>latitude e longitude</strong> da fazenda ou área de produção.</p></article>
+        <article class="step-card"><span>02</span><h3>Assinatura anual</h3><p>Acesso contínuo a todos os relatórios, alertas e projeções durante o ano agrícola.</p></article>
+        <article class="step-card"><span>03</span><h3>Decisão baseada em dados</h3><p>Receba informações claras e direcionadas para agir no momento certo e proteger sua margem de lucro.</p></article>
       </div>
-    </div>
+    </section>
   </div>
 
   <!-- CTA -->
   <div class="container">
-    <div class="cta-section" style="border-top: none; padding-top: 40px;">
-      <h2>Pronto para levar a precisão ao seu campo?</h2>
-      <p>Fale com a SafraMeta e descubra como transformar dados climáticos em resultados reais para a sua propriedade.</p>
-      <a href="mailto:contato@saframeta.com.br" class="cta-btn">📩 &nbsp;Fale com a SafraMeta</a>
+    <div class="cta-section">
+      <h2>Proteja sua produção com dados precisos</h2>
+      <p>Cadastre sua propriedade e acompanhe o clima, o solo e os riscos ao longo de toda a safra.</p>
+      <a href="contato.html" class="cta-btn">Solicitar uma proposta</a>
     </div>
   </div>
 
   <footer>
-    © 2024 SafraMeta — Tecnologia geoespacial para o agronegócio brasileiro.
+    © 2026 SafraMeta — Inteligência climática para o agronegócio brasileiro.
   </footer>
 
   <script>
