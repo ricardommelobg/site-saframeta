@@ -1,17 +1,29 @@
 #!/bin/bash
+set -euo pipefail
 
-# Configura o email do git 
-git config user.email "ricardommelobg@gmail.com"
+if ! repo_root=$(git rev-parse --show-toplevel 2>/dev/null); then
+    echo "Erro: execute este script dentro de um repositório Git." >&2
+    exit 1
+fi
+
+cd "$repo_root"
+
+branch=$(git branch --show-current)
+if [[ "$branch" != "main" ]]; then
+    echo "Erro: o deploy deve ser executado no branch main (branch atual: ${branch:-desanexado})." >&2
+    exit 1
+fi
 
 echo "Iniciando deploy (push) para o GitHub..."
 
-# Adiciona todos os arquivos modificados
-git add .
+git add -A
 
-# Cria o commit com a data e hora atual
-git commit -m "Deploy: $(date +'%Y-%m-%d %H:%M:%S')"
+if git diff --cached --quiet; then
+    echo "Nenhuma alteração nova para commitar."
+else
+    git commit -m "Deploy: $(date +'%Y-%m-%d %H:%M:%S')"
+fi
 
-# Faz o push para a branch main (se a sua branch principal for master, mude 'main' para 'master' abaixo)
-git push origin main
+git push origin HEAD:main
 
-echo "Push para o GitHub finalizado!"
+echo "Push para o GitHub finalizado com sucesso."
