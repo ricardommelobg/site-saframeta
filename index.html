@@ -95,14 +95,16 @@
         position: fixed;
         top: var(--topbar-h);
         right: -250px;
-        width: 220px;
+        width: max-content;
+        min-width: 140px;
+        max-width: calc(100vw - 24px);
         height: calc(100vh - var(--topbar-h));
         background: rgba(8, 14, 30, 0.98);
         backdrop-filter: blur(24px);
         border-left: 1px solid rgba(249, 115, 22, 0.3);
         flex-direction: column !important;
         align-items: flex-start !important;
-        padding: 32px 24px;
+        padding: 32px 8px 32px 16px;
         gap: 24px !important;
         transition: right 0.3s ease;
         z-index: 9999;
