@@ -79,12 +79,12 @@ const LayerManager = (() => {
     rain: {
       toRGB: v => {
         const stops = [
-          [ 0, [ 56, 189, 248]],
+          [ 1, [ 56, 189, 248]],
           [ 5, [ 37,  99, 235]],
           [15, [124,  58, 237]],
           [30, [219,  39, 119]],
         ];
-        const val = Math.min(Math.max(v, 0), 30);
+        const val = Math.min(Math.max(v, 1), 30);
         for (let i = 1; i < stops.length; i++) {
           const [t0, c0] = stops[i - 1];
           const [t1, c1] = stops[i];
@@ -98,7 +98,7 @@ const LayerManager = (() => {
           }
         }
       },
-      alpha: 220, label: 'mm/h', min: 0, max: 30,
+      alpha: 220, label: 'mm/h', min: 1, max: 30,
     },
     clouds: {
       toRGB: v => {
@@ -150,10 +150,10 @@ const LayerManager = (() => {
     if (!map || !gridData.length) return;
     initRainLayer();
     rainLayerGroup.clearLayers();
-    const rainThreshold = 0.1; // mm/h to display
+    const rainThreshold = 1; // mm/h to display
     gridData.forEach(pt => {
       const rainVal = pt.rain ?? 0;
-      if (rainVal > rainThreshold) {
+      if (rainVal >= rainThreshold) {
         const icon = L.divIcon({
           className: 'cloud-marker',
           html: `<div style="font-size: 32px; filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.5)); text-align: center; line-height: 1;">🌧️</div>`,

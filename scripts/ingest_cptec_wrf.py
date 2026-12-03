@@ -212,16 +212,16 @@ def interpolate_stops_rgba(values: np.ndarray, stops: list, global_alpha: float)
 
 
 def render_rain_rgba(rain_mm: np.ndarray) -> np.ndarray:
-    """Renderiza chuva horária (mm/h) com transparência onde < 0.1 mm/h."""
+    """Renderiza chuva horária (mm/h) com transparência onde < 1 mm/h."""
     h, w = rain_mm.shape
     rgba = np.zeros((h, w, 4), dtype=np.uint8)
-    mask = rain_mm >= 0.1
+    mask = rain_mm >= 1.0
     if not np.any(mask):
         return rgba
 
-    # Escala radar: 0.1 mm (ciano claro) -> 5 mm (azul) -> 15 mm (roxo) -> 30+ mm (magenta)
+    # Escala radar: 1 mm (ciano claro) -> 5 mm (azul) -> 15 mm (roxo) -> 30+ mm (magenta)
     stops = [
-        (0.1, (56, 189, 248, 0.35)),
+        (1.0, (56, 189, 248, 0.35)),
         (2.0, (37, 99, 235, 0.65)),
         (10.0, (124, 58, 237, 0.85)),
         (25.0, (219, 39, 119, 0.95)),
