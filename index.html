@@ -20,7 +20,7 @@
     rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css?v=13" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
   <style>
     /* Nav overrides — força branco independente do user-agent */
     #topbar-nav {
@@ -129,7 +129,7 @@
       /* Ocultar coordenadas no mobile para dar espaço */
     }
   </style>
-  <link rel="stylesheet" href="css/mobile.css" />
+  <link rel="stylesheet" href="css/mobile.css?v=14" />
 </head>
 
 <body>
@@ -171,6 +171,8 @@
         <span id="coord-lat">--°N</span>
         <span class="coord-sep">/</span>
         <span id="coord-lon">--°E</span>
+        <span class="coord-sep hidden" id="coord-temp-sep">·</span>
+        <span id="coord-temp" class="coord-temp hidden">--°C</span>
       </div>
       <button class="btn-icon" id="btn-locate" title="Minha localização">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -188,6 +190,7 @@
   <div id="map-container">
     <div id="map"></div>
     <canvas id="wind-canvas"></canvas>
+    <div id="map-cursor-readout" class="map-cursor-readout hidden"></div>
   </div>
 
   <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="sidebar-left"
@@ -558,13 +561,13 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/wrf.js?v=9"></script>
-  <script src="js/weather.js?v=9"></script>
-  <script src="js/wind.js?v=9"></script>
-  <script src="js/layers.js?v=10"></script>
-  <script src="js/map.js?v=9"></script>
-  <script src="js/ui.js?v=10"></script>
-  <script src="js/app.js?v=9"></script>
+  <script src="js/wrf.js?v=15"></script>
+  <script src="js/weather.js?v=15"></script>
+  <script src="js/wind.js?v=15"></script>
+  <script src="js/layers.js?v=16"></script>
+  <script src="js/map.js?v=15"></script>
+  <script src="js/ui.js?v=15"></script>
+  <script src="js/app.js?v=16"></script>
   <script>
     function navTo(page, e) {
       if (e) e.preventDefault();

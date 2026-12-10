@@ -173,6 +173,32 @@ html, body {
   letter-spacing: 0.04em;
 }
 .coord-sep { color: var(--text-muted); }
+.coord-temp {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.map-cursor-readout {
+  position: absolute;
+  z-index: 650;
+  pointer-events: none;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(8, 15, 35, 0.90);
+  border: 1px solid rgba(255, 255, 255, 0.20);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.50);
+  backdrop-filter: blur(8px);
+}
+.map-cursor-readout.hidden,
+.coord-temp.hidden,
+.coord-sep.hidden {
+  display: none;
+}
 
 .btn-icon {
   width: 36px; height: 36px;

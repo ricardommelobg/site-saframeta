@@ -140,6 +140,13 @@ const WRFData = (() => {
     };
   }
 
+  function sampleCached(hourIndex, lat, lon) {
+    if (!available || !hasCoverage(lat, lon)) return null;
+    const entry = getHourEntry(hourIndex);
+    if (!entry || !gridCache.has(entry.key)) return null;
+    return sampleFromArray(gridCache.get(entry.key), lat, lon);
+  }
+
   async function getWindField(bounds, zoom, hourIndex) {
     if (!available) return [];
     const arr = await loadHourGrid(hourIndex);
@@ -244,6 +251,7 @@ const WRFData = (() => {
     getHourEntry,
     getOverlayUrl,
     loadHourGrid,
+    sampleCached,
     getWindField,
     fetchPointData,
   };

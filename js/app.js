@@ -40,9 +40,22 @@ const App = (() => {
       loadWeatherAt(lat, lng);
     });
 
-    // 6. Map event: mousemove → coordenadas
+    // 6. Map event: mousemove / mouseout → coordenadas + temperatura sob o cursor
     map.on('mousemove', (e) => {
       UI.updateCoords(e.latlng.lat, e.latlng.lng);
+      let sample = null;
+      if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
+        sample = WRFData.sampleCached(currentSliderHour, e.latlng.lat, e.latlng.lng);
+        if (!sample && WRFData.hasCoverage(e.latlng.lat, e.latlng.lng)) {
+          WRFData.loadHourGrid(currentSliderHour).catch(() => {});
+        }
+      } else if (layerHourlyData && layerLats.length) {
+        sample = sampleFallbackTemp(e.latlng.lat, e.latlng.lng, currentSliderHour);
+      }
+      if (UI.updateHoverWeather) UI.updateHoverWeather(sample, activeLayer, e.containerPoint);
+    });
+    map.on('mouseout', () => {
+      if (UI.hideHoverWeather) UI.hideHoverWeather();
     });
 
     // 7. Map event: moveend → atualiza vento
@@ -151,9 +164,23 @@ const App = (() => {
     }
   }
 
+  function sampleFallbackTemp(lat, lon, hourIndex) {
+    let wSum = 0, vSum = 0;
+    for (let i = 0; i < layerHourlyData.length; i++) {
+      const t = layerHourlyData[i]?.hourly?.temperature_2m?.[hourIndex];
+      if (t === undefined || t === null) continue;
+      const dlat = lat - parseFloat(layerLats[i]);
+      const dlon = lon - parseFloat(layerLons[i]);
+      const w = 1 / (dlat * dlat + dlon * dlon + 0.01);
+      wSum += w;
+      vSum += t * w;
+    }
+    return wSum > 0 ? { temp: vSum / wSum } : null;
+  }
+
   function updateLayerForHour(hourIndex) {
     if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
-      // Pré-carrega o grid binário para consultas ao clicar no mapa
+      // Pré-carrega o grid binário para hover e cliques instantâneos
       WRFData.loadHourGrid(hourIndex).catch(() => {});
       if (activeLayer === 'wind') return;
       const url = WRFData.getOverlayUrl(activeLayer, hourIndex);
@@ -200,8 +227,13 @@ const App = (() => {
   // ── Callbacks from UI ──────────────────────────────────────
   function onLayerChange(layer) {
     activeLayer = layer;
+    if (layer !== 'temperature' && UI.hideHoverWeather) {
+      UI.hideHoverWeather();
+    }
     if (layer === 'wind') {
       refreshWindForHour(currentSliderHour);
+    } else if (typeof WRFData !== 'undefined' && WRFData.isAvailable()) {
+      updateLayerForHour(currentSliderHour);
     } else {
       if (!layerHourlyData) {
         refreshLayerData();

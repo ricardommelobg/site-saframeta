@@ -439,7 +439,7 @@ const LayerManager = (() => {
       ctx2.fillStyle = grad;
       ctx2.fillRect(0, 0, w, h);
       renderLegendLabels(ll, -10, 45, 10, value => `${value}°`);
-      lu.textContent = '°C (clique no mapa)';
+      lu.textContent = '°C (passe o mouse)';
     } else {
       const sc = scales[layerName];
       if (!sc) return;

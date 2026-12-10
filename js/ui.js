@@ -360,6 +360,38 @@ const UI = (() => {
     document.getElementById('coord-lon').textContent = lonStr;
   }
 
+  function updateHoverWeather(sample, layerName, pt) {
+    const topSep = document.getElementById('coord-temp-sep');
+    const topVal = document.getElementById('coord-temp');
+    const badge  = document.getElementById('map-cursor-readout');
+    if (!sample || sample.temp === undefined || Number.isNaN(sample.temp)) {
+      if (topSep) topSep.classList.add('hidden');
+      if (topVal) topVal.classList.add('hidden');
+      if (badge) badge.classList.add('hidden');
+      return;
+    }
+
+    if (topSep && topVal) {
+      topVal.textContent = `${sample.temp.toFixed(1)}°C`;
+      topSep.classList.remove('hidden');
+      topVal.classList.remove('hidden');
+    }
+
+    if (badge && pt && layerName === 'temperature') {
+      badge.textContent = `🌡️ ${sample.temp.toFixed(1)}°C`;
+      badge.style.left = `${pt.x + 14}px`;
+      badge.style.top  = `${pt.y - 12}px`;
+      badge.classList.remove('hidden');
+    } else if (badge) {
+      badge.classList.add('hidden');
+    }
+  }
+
+  function hideHoverWeather() {
+    const badge = document.getElementById('map-cursor-readout');
+    if (badge) badge.classList.add('hidden');
+  }
+
   // ── Loading ────────────────────────────────────────────────
   function hideLoading() {
     const overlay = document.getElementById('loading-overlay');
@@ -425,5 +457,5 @@ const UI = (() => {
     initLocateButton();
   }
 
-  return { init, showPopup, hidePopup, updateCoords, hideLoading, setTimeHour };
+  return { init, showPopup, hidePopup, updateCoords, updateHoverWeather, hideHoverWeather, hideLoading, setTimeHour };
 })();
